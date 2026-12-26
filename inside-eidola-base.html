@@ -1,0 +1,450 @@
+<!doctype html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Inside Eidola base</title></head><body><title>Inside Eidola base</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Martian+Mono:wght@400;600&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+/* Layout: one reading column with the room's own stone-and-amber world; the seam diagram is the
+   centre of gravity, everything else is set as quiet reference around it. Dark-first, like the head. */
+:root{
+  --bg:#1b1816; --panel:#24201d; --sunk:#151311;
+  --ink:#ece6df; --ink2:#b7aea5; --ink3:#8a8078;
+  --line:rgba(236,230,223,.14); --line2:rgba(236,230,223,.24);
+  --amber:#f2b33d; --amber-soft:rgba(242,179,61,.13);
+  --ok:#62c49a; --hot:#ec8b6b;
+  --display:"Martian Mono", ui-monospace, "SF Mono", Menlo, monospace;
+  --body:"IBM Plex Sans", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  --mono:"IBM Plex Mono", ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+  color-scheme:dark;
+}
+@media (prefers-color-scheme: light){
+  :root:not([data-theme="dark"]){
+    --bg:#f5f1eb; --panel:#fffcf8; --sunk:#ece6dd;
+    --ink:#29231e; --ink2:#5b5149; --ink3:#867a70;
+    --line:rgba(41,35,30,.14); --line2:rgba(41,35,30,.26);
+    --amber:#a86400; --amber-soft:rgba(168,100,0,.10);
+    --ok:#1f7a55; --hot:#b4452a;
+    color-scheme:light;
+  }
+}
+:root[data-theme="light"]{
+  --bg:#f5f1eb; --panel:#fffcf8; --sunk:#ece6dd;
+  --ink:#29231e; --ink2:#5b5149; --ink3:#867a70;
+  --line:rgba(41,35,30,.14); --line2:rgba(41,35,30,.26);
+  --amber:#a86400; --amber-soft:rgba(168,100,0,.10);
+  --ok:#1f7a55; --hot:#b4452a;
+  color-scheme:light;
+}
+
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--body);font-size:16px;line-height:1.6;
+  -webkit-font-smoothing:antialiased}
+.page{max-width:1000px;margin:0 auto;padding-inline:20px;padding-block:44px 80px;display:flex;flex-direction:column;gap:64px}
+a{color:var(--amber)}
+a:focus-visible,button:focus-visible{outline:2px solid var(--amber);outline-offset:3px;border-radius:4px}
+code,kbd{font-family:var(--mono);font-size:.88em}
+code{color:var(--ink);background:var(--sunk);padding:.08em .38em;border-radius:4px}
+h1,h2{font-family:var(--display);font-weight:600;text-wrap:balance;letter-spacing:-.01em;margin:0}
+h1{font-size:clamp(28px,5vw,46px);line-height:1.1}
+h2{font-size:clamp(19px,2.6vw,23px);line-height:1.25}
+h3{font-family:var(--body);font-weight:600;font-size:15px;margin:0;letter-spacing:.01em}
+p{margin:0;max-width:66ch}
+.eyebrow{font-family:var(--display);font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--amber)}
+.muted{color:var(--ink2)}
+.small{font-size:14px}
+
+/* ---------- head */
+header{display:flex;flex-direction:column;gap:18px;padding-bottom:28px;border-bottom:1px solid var(--line)}
+.lede{font-size:18px;color:var(--ink2);max-width:62ch}
+.lede b{color:var(--ink);font-weight:500}
+.facts{display:flex;flex-wrap:wrap;gap:8px 22px;font-family:var(--mono);font-size:13px;color:var(--ink2);
+  font-variant-numeric:tabular-nums}
+.facts span b{color:var(--ink);font-weight:500}
+.cta{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.btn{display:inline-flex;align-items:center;gap:8px;font-family:var(--display);font-size:12px;letter-spacing:.06em;
+  text-decoration:none;color:var(--bg);background:var(--amber);padding:10px 16px;border-radius:999px}
+.btn.ghost{background:none;color:var(--amber);border:1px solid var(--line2)}
+
+section{display:flex;flex-direction:column;gap:18px}
+.sechead{display:flex;flex-direction:column;gap:8px}
+
+/* ---------- what it is */
+.caps{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr));gap:14px}
+.cap{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:16px 18px;display:flex;flex-direction:column;gap:8px;min-width:0}
+.cap h3{color:var(--amber);font-family:var(--display);font-weight:400;font-size:12px;letter-spacing:.16em;text-transform:uppercase}
+.cap p{font-size:14.5px;color:var(--ink2)}
+.cap .verbs{font-family:var(--mono);font-size:12.5px;color:var(--ink);line-height:1.7}
+
+/* ---------- the seam diagram */
+figure{margin:0;display:flex;flex-direction:column;gap:12px}
+.scroll{overflow-x:auto;-webkit-overflow-scrolling:touch;border:1px solid var(--line);border-radius:12px;background:var(--panel)}
+.scroll svg{display:block;width:100%;min-width:680px;height:auto;color:var(--ink)}
+figcaption{font-size:14px;color:var(--ink2);max-width:70ch}
+.d-panel{fill:none;stroke:currentColor;stroke-opacity:.22;stroke-width:1}
+.d-box{fill:var(--sunk);stroke:currentColor;stroke-opacity:.30;stroke-width:1}
+.d-box.gauge{fill:var(--amber-soft);stroke:var(--amber);stroke-opacity:.6}
+.d-t{fill:currentColor;font-family:var(--body);font-size:13px;font-weight:600}
+.d-s{fill:currentColor;fill-opacity:.72;font-family:var(--body);font-size:11.5px}
+.d-cap{fill:var(--amber);font-family:var(--display);font-size:10.5px;letter-spacing:.18em}
+.d-cap.dim{fill:currentColor;fill-opacity:.55}
+.d-path{fill:currentColor;fill-opacity:.55;font-family:var(--mono);font-size:11px}
+.d-arrow{stroke:currentColor;stroke-opacity:.75;stroke-width:1.3;fill:none}
+.d-arrow.hot{stroke:var(--amber);stroke-opacity:1;stroke-dasharray:5 4}
+.d-seam{stroke:var(--amber);stroke-width:1.4;stroke-dasharray:3 5}
+.d-lab{fill:currentColor;font-family:var(--mono);font-size:11px;paint-order:stroke;stroke:var(--panel);stroke-width:5px;stroke-linejoin:round}
+.d-lab.hot{fill:var(--amber)}
+.d-head{fill:currentColor;fill-opacity:.85}
+.d-head.hot{fill:var(--amber)}
+
+/* ---------- gesture table */
+.tbl{overflow-x:auto;border:1px solid var(--line);border-radius:12px;background:var(--panel)}
+table{border-collapse:collapse;width:100%;min-width:760px;font-size:14px}
+th,td{text-align:left;vertical-align:top;padding:11px 14px;border-bottom:1px solid var(--line)}
+th{font-family:var(--display);font-weight:400;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--ink3);background:var(--sunk)}
+tr:last-child td{border-bottom:none}
+td:first-child{font-family:var(--mono);font-size:13px;color:var(--ink);white-space:nowrap}
+td{color:var(--ink2)}
+.h{display:inline-block;font-family:var(--mono);font-size:11.5px;padding:2px 8px;border-radius:999px;border:1px solid var(--line2);white-space:nowrap}
+.h.still{color:var(--ok);border-color:color-mix(in srgb,var(--ok) 45%,transparent)}
+.h.moves{color:var(--amber);border-color:color-mix(in srgb,var(--amber) 45%,transparent)}
+.h.none{color:var(--ink3)}
+
+/* ---------- fixed + next */
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:26px 34px}
+.group{display:flex;flex-direction:column;gap:10px;min-width:0}
+.group h3{font-family:var(--display);font-weight:400;font-size:11.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--ink3)}
+ul.plain{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:10px}
+ul.plain li{font-size:14.5px;color:var(--ink2);padding-left:16px;position:relative}
+ul.plain li::before{content:"";position:absolute;left:0;top:.62em;width:6px;height:6px;border-radius:50%;background:var(--hot)}
+ul.plain li b{color:var(--ink);font-weight:500}
+.group.flow li::before{background:var(--amber)}
+ol.next{margin:0;padding:0;list-style:none;counter-reset:n;display:flex;flex-direction:column;gap:2px}
+ol.next li{counter-increment:n;display:grid;grid-template-columns:2.2em 1fr auto;gap:4px 12px;align-items:baseline;
+  padding:14px 0;border-bottom:1px solid var(--line)}
+ol.next li:last-child{border-bottom:none}
+ol.next li::before{content:counter(n,decimal-leading-zero);font-family:var(--display);font-size:12px;color:var(--amber)}
+ol.next li div{min-width:0;display:flex;flex-direction:column;gap:3px}
+ol.next li b{font-weight:600;font-size:15px}
+ol.next li span.why{font-size:14px;color:var(--ink2)}
+.size{font-family:var(--mono);font-size:11px;color:var(--ink3);border:1px solid var(--line2);border-radius:999px;padding:1px 9px;white-space:nowrap}
+
+.where{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:14px}
+.where div{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:14px 16px;font-size:14px;color:var(--ink2);min-width:0}
+.where b{display:block;color:var(--ink);font-weight:500;margin-bottom:4px}
+pre{margin:6px 0 0;font-family:var(--mono);font-size:12.5px;color:var(--ink);background:var(--sunk);border-radius:6px;padding:10px 12px;overflow-x:auto}
+.note{font-size:13.5px;color:var(--ink3);border-left:2px solid var(--line2);padding-left:12px;max-width:72ch}
+
+@media (prefers-reduced-motion: no-preference){
+  .btn{transition:transform .15s ease}
+  .btn:hover{transform:translateY(-1px)}
+}
+</style>
+
+<div class="page">
+
+<header>
+  <span class="eyebrow">Eidola · base · 14 Oct 2026</span>
+  <h1>Inside Eidola · base</h1>
+  <p class="lede">The head we build on: <b>a room with a horizon</b> — sky for tools, ground for work — riding a kernel that knows what a node <b>is</b> and never what it <b>does</b>. This page shows what the head is today, exactly where it touches the core, what was fixed, and what is worth doing next. <span class="muted">Names, fixed on 14 Oct: <b>core</b> is the kernel, <b>base</b> is this surface, <b>home</b> is the first suite (not built). “Horizon” is only the sky/ground layout the base borrows from Home. The old workstation is now this page's <code>inspect</code> view.</span></p>
+  <div class="facts" aria-label="Key numbers">
+    <span><b>2,816</b> lines of head (<code>eidola.ts</code>)</span>
+    <span><b>2,239</b> lines of core, 16 files</span>
+    <span><b>24</b> library leaves, <b>0</b> kernel ops in the room</span>
+    <span><b>67</b> core claims</span>
+    <span><b>210</b> browser checks</span>
+    <span>oracle: <b>bit-identical</b> over 1,000 workspaces</span>
+  </div>
+  <div class="cta">
+    <a class="btn" href="https://claude.ai/artifact/A1UAtGdQGe9MMKuSrgcL95" target="_blank" rel="noopener">Open the live head ↗</a>
+    <span class="small muted">Type <code>tour</code> for a view that shows what it can do, or start from nothing: <code>num 20</code>, <code>num 22</code>, <code>add number1 number2</code>, then drag a pane and watch nothing real change.</span>
+  </div>
+</header>
+
+<section aria-labelledby="now">
+  <div class="sechead">
+    <span class="eyebrow">01 · what it is now</span>
+    <h2 id="now">A compose surface, not a demo</h2>
+    <p class="muted">It opens empty on purpose. Everything you place is an authored unit from the library or one you write; nothing on the screen is a primitive the kernel defines.</p>
+  </div>
+  <div class="caps">
+    <div class="cap">
+      <h3>Compose</h3>
+      <p>Type into the omnibar, or double-click, drop one pane onto another, or box out empty ground to make a pane that size.</p>
+      <div class="verbs">num · text · clock · fetch · add · join · pick · total · history · <i>any library id</i></div>
+    </div>
+    <div class="cap">
+      <h3>Author</h3>
+      <p>Give any pane a body: pick a class, ask for powers, declare ports, write JavaScript. Its source is its identity.</p>
+      <div class="verbs">author · new · library › mine</div>
+    </div>
+    <div class="cap">
+      <h3>Structure</h3>
+      <p>Wrap makes a draft container whose ports are read off the wires that crossed. Go inside, look through it, expose ports by dragging to its wall, then declare it into one hashed unit.</p>
+      <div class="verbs">wrap · into · up · look · expose · declare</div>
+    </div>
+    <div class="cap">
+      <h3>Gauge</h3>
+      <p>Moving, naming, folding, zooming, lenses and switching views (free · media · systems) change the description only. The graph hash stays still.</p>
+      <div class="verbs">name · lens · fold · zoom · view · sky · ground · grid</div>
+    </div>
+    <div class="cap">
+      <h3>Keep</h3>
+      <p>Every edit autosaves: content as <code>workspace/1</code>, presentation as its own block, the model key kept apart from both. Undo covers the surface.</p>
+      <div class="verbs">save · undo · redo · reset yes</div>
+    </div>
+    <div class="cap">
+      <h3>Talk</h3>
+      <p>One gesture wires <i>you · context · join · ask · reply · it says</i>: six ordinary library units and five wires. The answer enters as a source, so a conversation replays exactly.</p>
+      <div class="verbs">ai · ai &lt;container&gt; · key</div>
+    </div>
+    <div class="cap">
+      <h3>Show itself</h3>
+      <p>One word builds a fourth view out of the same gestures: values flowing, two counters that prove watching is computing, a body written in the room, a converter wrapped, exposed, declared and placed twice, and the talking assembly scoped to it. Captions are gauge. One <code>undo</code> takes it all away.</p>
+      <div class="verbs">tour · note · note clear · const</div>
+    </div>
+  </div>
+</section>
+
+<section aria-labelledby="seam">
+  <div class="sechead">
+    <span class="eyebrow">02 · relation to the core</span>
+    <h2 id="seam">Seven arrows cross the seam</h2>
+    <p class="muted">The head holds two stores over one vertex set: the graph it hands to the core, and a presentation store the core never sees. Everything else is these arrows.</p>
+  </div>
+  <figure>
+    <div class="scroll">
+      <svg viewBox="0 0 812 592" role="img" aria-label="The head (eidola.ts) on the left and the core on the right, separated by a seam. Gestures send melt and declare to Liminal and edited graphs to the Engine; typed values enter the Engine as the journal; presentation sends only which paths are observed; the Engine returns sigma and effects; the library puts authored leaves into the Store. Below, the world: localStorage and the model API are reached only by the head; the core reaches nothing.">
+        <defs>
+          <marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+            <path d="M0 0 L10 5 L0 10 z" class="d-head"/>
+          </marker>
+          <marker id="ahh" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+            <path d="M0 0 L10 5 L0 10 z" class="d-head hot"/>
+          </marker>
+        </defs>
+
+        <!-- panels -->
+        <rect class="d-panel" x="12" y="30" width="300" height="458" rx="10"/>
+        <rect class="d-panel" x="500" y="30" width="300" height="458" rx="10"/>
+        <text class="d-cap" x="28" y="54">HEAD</text><text class="d-path" x="78" y="54">head/src/eidola.ts</text>
+        <text class="d-cap" x="516" y="54">CORE</text><text class="d-path" x="566" y="54">core/src · no DOM</text>
+
+        <!-- head boxes -->
+        <rect class="d-box" x="28" y="72" width="268" height="104" rx="6"/>
+        <text class="d-t" x="42" y="96">gestures · omnibar</text>
+        <text class="d-s" x="42" y="118">type · drag · drop on · box out</text>
+        <text class="d-s" x="42" y="136">wrap · into · up · declare</text>
+        <text class="d-s" x="42" y="154">every change goes through edit()</text>
+
+        <rect class="d-box" x="28" y="192" width="268" height="52" rx="6"/>
+        <text class="d-t" x="42" y="214">typed values</text>
+        <text class="d-s" x="42" y="233">what you put into sources, by path</text>
+
+        <rect class="d-box gauge" x="28" y="260" width="268" height="76" rx="6"/>
+        <text class="d-t" x="42" y="282">presentation · gauge</text>
+        <text class="d-s" x="42" y="302">positions · names · views · zoom · lens</text>
+        <text class="d-s" x="42" y="320">stays on this side: no hash moves</text>
+
+        <rect class="d-box" x="28" y="352" width="268" height="52" rx="6"/>
+        <text class="d-t" x="42" y="374">effects pump</text>
+        <text class="d-s" x="42" y="393">ask/1 out · the answer back as a reply</text>
+
+        <rect class="d-box" x="28" y="420" width="268" height="52" rx="6"/>
+        <text class="d-t" x="42" y="442">library.ts</text>
+        <text class="d-s" x="42" y="461">24 authored leaves · each body is its text</text>
+
+        <!-- core boxes -->
+        <rect class="d-box" x="516" y="72" width="268" height="52" rx="6"/>
+        <text class="d-t" x="530" y="94">Liminal</text>
+        <text class="d-s" x="530" y="113">melt · play in a scratch store · declare</text>
+
+        <rect class="d-box" x="516" y="140" width="268" height="264" rx="6"/>
+        <text class="d-t" x="530" y="164">Engine</text>
+        <text class="d-s" x="530" y="186">flatten: graph → leaf sites, by path</text>
+        <text class="d-s" x="530" y="206">refuses bad shapes and undelayed cycles</text>
+        <text class="d-s" x="530" y="236">tick, five passes:</text>
+        <text class="d-s" x="542" y="256">1  sources — the journal enters</text>
+        <text class="d-s" x="542" y="274">2  delay reads</text>
+        <text class="d-s" x="542" y="292">3  body, topological, memoised</text>
+        <text class="d-s" x="542" y="310">4  delay writes</text>
+        <text class="d-s" x="542" y="328">5  commit</text>
+        <text class="d-s" x="530" y="356">liveness: observed ∨ pinned ∨ upstream</text>
+        <text class="d-s" x="530" y="374">memo keyed on content, never on path</text>
+
+        <rect class="d-box" x="516" y="420" width="150" height="52" rx="6"/>
+        <text class="d-t" x="530" y="442">Store</text>
+        <text class="d-s" x="530" y="461">units · blobs · drafts</text>
+
+        <rect class="d-box" x="678" y="420" width="106" height="52" rx="6"/>
+        <text class="d-t" x="690" y="442">Hosts</text>
+        <text class="d-s" x="690" y="461">resolve(body)</text>
+        <line class="d-arrow" x1="731" y1="404" x2="731" y2="418" marker-end="url(#ah)"/>
+        <line class="d-arrow" x1="591" y1="404" x2="591" y2="418" marker-end="url(#ah)"/>
+
+        <!-- the seam -->
+        <line class="d-seam" x1="406" y1="30" x2="406" y2="490"/>
+        <text class="d-cap" x="406" y="20" text-anchor="middle">THE SEAM</text>
+
+        <!-- crossing arrows -->
+        <line class="d-arrow" x1="296" y1="98" x2="514" y2="98" marker-end="url(#ah)"/>
+        <text class="d-lab" x="406" y="92" text-anchor="middle">into · up · declare</text>
+
+        <line class="d-arrow" x1="296" y1="150" x2="514" y2="150" marker-end="url(#ah)"/>
+        <text class="d-lab" x="406" y="144" text-anchor="middle">edit(graph) → validate</text>
+
+        <line class="d-arrow" x1="296" y1="218" x2="514" y2="218" marker-end="url(#ah)"/>
+        <text class="d-lab" x="406" y="212" text-anchor="middle">journal · Law 5</text>
+
+        <line class="d-arrow hot" x1="296" y1="286" x2="514" y2="286" marker-end="url(#ahh)"/>
+        <text class="d-lab hot" x="406" y="280" text-anchor="middle">observed paths · Law 6</text>
+
+        <line class="d-arrow" x1="516" y1="314" x2="298" y2="314" marker-end="url(#ah)"/>
+        <text class="d-lab" x="406" y="308" text-anchor="middle">σ: path → blob id</text>
+
+        <line class="d-arrow" x1="516" y1="378" x2="298" y2="378" marker-end="url(#ah)"/>
+        <text class="d-lab" x="406" y="372" text-anchor="middle">effects · ask/1</text>
+
+        <line class="d-arrow" x1="296" y1="446" x2="514" y2="446" marker-end="url(#ah)"/>
+        <text class="d-lab" x="406" y="440" text-anchor="middle">putUnit(leaf)</text>
+
+        <!-- the world -->
+        <text class="d-cap dim" x="12" y="516">THE WORLD</text>
+        <rect class="d-box" x="28" y="534" width="128" height="40" rx="6"/>
+        <text class="d-s" x="92" y="558" text-anchor="middle">localStorage</text>
+        <rect class="d-box" x="168" y="534" width="128" height="40" rx="6"/>
+        <text class="d-s" x="232" y="558" text-anchor="middle">model API</text>
+        <line class="d-arrow" x1="92" y1="490" x2="92" y2="532" marker-end="url(#ah)"/>
+        <text class="d-lab" x="100" y="516">save</text>
+        <line class="d-arrow" x1="232" y1="492" x2="232" y2="532" marker-start="url(#ah)" marker-end="url(#ah)"/>
+        <text class="d-lab" x="240" y="516">POST · answer</text>
+        <text class="d-s" x="516" y="548">the core reaches none of this:</text>
+        <text class="d-s" x="516" y="566">no DOM, no network, no clock, no storage</text>
+      </svg>
+    </div>
+    <figcaption>The only thing presentation sends across is <b>which paths you are looking at</b> (amber), and it is not content: fold a pane and the hash stays put, but the value behind it stops computing, because unobserved means not alive. Novelty enters at exactly one arrow, the journal. The core touches nothing in the world. Saving, fetching and the model all belong to the head.</figcaption>
+  </figure>
+</section>
+
+<section aria-labelledby="end">
+  <div class="sechead">
+    <span class="eyebrow">03 · one gesture, end to end</span>
+    <h2 id="end">What each thing you do becomes</h2>
+  </div>
+  <div class="tbl">
+    <table>
+      <thead><tr><th>You do</th><th>The head</th><th>The core</th><th>Graph hash</th></tr></thead>
+      <tbody>
+        <tr><td>drag · name · zoom · view</td><td>Updates the presentation store and repaints classes, never rebuilding nodes (so double-click survives)</td><td>Nothing</td><td><span class="h still">still</span></td></tr>
+        <tr><td>fold a pane</td><td>Presentation only, but that path is no longer observed</td><td>The pane drops out of the live set, so it stops computing</td><td><span class="h still">still</span></td></tr>
+        <tr><td>num 20</td><td>Places the library leaf <code>number</code> and keeps 20 as a typed value at <code>number1</code></td><td><code>putUnit</code>; the next tick journals 20 at <code>number1#out</code></td><td><span class="h moves">moves</span></td></tr>
+        <tr><td>add number1 number2</td><td>One <code>edit()</code> with two wires</td><td>Flatten checks shapes and cycles; the tick computes 42 and memoises on content</td><td><span class="h moves">moves</span></td></tr>
+        <tr><td>wrap</td><td><code>collapse</code> reads the ports off the wires that crossed the selection</td><td><code>putDraft</code>: it exists and runs, with no identity yet</td><td><span class="h none">provisional</span></td></tr>
+        <tr><td>into · up</td><td>Pushes a liminal level; up keeps a draft a draft</td><td><code>melt</code>; <code>play</code> in a scratch store, memo off, real inputs as stubs</td><td><span class="h none">none inside</span></td></tr>
+        <tr><td>declare</td><td>Swaps the ticket for the hash and adds it to <i>mine</i></td><td><code>Store.declare</code> seals nested drafts first (Merkle leaves no choice)</td><td><span class="h moves">moves</span></td></tr>
+        <tr><td>run · step</td><td>Builds <i>observed</i> and the journal and paints σ incrementally</td><td>Five passes; effects return to the head</td><td><span class="h still">still</span></td></tr>
+        <tr><td>ai, then type</td><td>Wires six library units quietly; the pump sends the ask, and the answer lands as a reply</td><td><code>ask</code> is an effect; the reply is a source (Law 5), so it replays</td><td><span class="h moves">moves once</span></td></tr>
+        <tr><td>reload</td><td>Reads <code>eidola/1</code>: workspace, presentation and the key, kept apart</td><td><code>loadWorkspace</code> recomputes every id from content</td><td><span class="h still">same</span></td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section aria-labelledby="fixed">
+  <div class="sechead">
+    <span class="eyebrow">04 · this pass</span>
+    <h2 id="fixed">What the review found and fixed</h2>
+    <p class="muted">Each one was reproduced in a real browser before it was fixed, and each now has a check in <code>head/regress.mjs</code>. The existing 93 walkthrough checks, the core claims and the oracle all stay green. A second round on 14 Oct is at the end of this section.</p>
+  </div>
+  <div class="cols">
+    <div class="group">
+      <h3>It froze or ran away</h3>
+      <ul class="plain">
+        <li><b><code>ai</code> in an unscoped room froze the tab.</b> The context described its own prompt and reply, so every answer asked again. It is the AI-node freeze, arriving by reflection instead of by wire. Context now leaves out its own loop.</li>
+        <li><b>Building the assembly asked the model while it was being wired</b>, up to three paid calls. It now stays quiet until your first edit.</li>
+        <li><b>A question typed during an answer was dropped.</b> It now waits and goes next.</li>
+        <li><b>A guard against self-feeding:</b> three asks with nobody touching anything stops the run and says why.</li>
+      </ul>
+    </div>
+    <div class="group">
+      <h3>It lost things</h3>
+      <ul class="plain">
+        <li><b>Undo of a wrap left panes invisible</b>, with their values gone.</li>
+        <li><b>Wrapping dropped the names</b> you had given.</li>
+        <li><b>A deleted pane's name haunted the next pane to reuse it.</b></li>
+        <li><b>A refused edit inside a draft ate a root undo step.</b></li>
+        <li><b>Draft names drifted after a reload.</b></li>
+      </ul>
+    </div>
+    <div class="group">
+      <h3>It didn't do what it said</h3>
+      <ul class="plain">
+        <li><b>Clicking a value never opened an editor</b>, because the browser's focus landed after the repaint. Number fields now refuse words.</li>
+        <li><b>Pasting a number failed.</b></li>
+        <li><b>Seven suggested verbs were unknown.</b> Suggestions now come from the library itself, and the old names still work.</li>
+        <li><b>Enter turned <code>sum</code> into <code>sum5</code></b>, and <code>max2</code> read as a route break.</li>
+        <li><b>Coming up out of a draft sealed it.</b> Up now keeps it a draft; <code>declare</code> seals it.</li>
+      </ul>
+    </div>
+    <div class="group flow">
+      <h3>Then: the tour</h3>
+      <ul class="plain">
+        <li><b><code>tour</code> builds a view of five stations</b>, on demand, from library units and the head's own verbs. Nothing else sees it: building it there observes it only there, and the free view still opens empty.</li>
+        <li><b>Building it found a real gap.</b> A number you type inside a chip is novelty that belongs to one pane, so a second copy of the chip started blank. Constants now have a library leaf, <code>const</code>, that holds its value in config: content, in the hash, and it travels with the unit.</li>
+        <li><b>Notes</b> are captions kept in a view, never in the graph. The hash does not move.</li>
+        <li><b>35 checks</b> in <code>head/tour.mjs</code>, including a strict-CSP run of the whole tour.</li>
+      </ul>
+    </div>
+    <div class="group flow">
+      <h3>14 Oct: nothing smuggled</h3>
+      <ul class="plain">
+        <li><b>The kernel held vocabulary.</b> It named memory folds (“sum” is arithmetic) and defaulted to a temperature atlas. Folds are now step functions the body supplies, and the default atlas is empty; the temperature one is the spec's grading fixture.</li>
+        <li><b>Copies shared memory.</b> Two copies of one declared counter wrote to one log. Memory is now scoped by the occurrence that holds it, pinned by a new golden vector.</li>
+        <li><b>A source's behaviour lived in presentation.</b> Whether it was a clock or a typed number was a path-keyed record. Sources now declare a door (<code>emit:clock</code>, <code>emit:typed</code>…), so it is content and a copy behaves like the original.</li>
+        <li><b>Renaming could change a prompt.</b> The AI context now describes content only, at every depth, and wrapping the assembly no longer makes it describe itself.</li>
+        <li><b>History could change a hash,</b> a reload lost memory and re-asked the model, and redo inside a draft corrupted the root. Fixed with the rest: 43 checks in <code>head/audit.mjs</code>.</li>
+        <li><b>The workstation is retired</b> into <code>head/legacy/</code>: <code>view inspect</code> and <code>dump</code> do its job here.</li>
+      </ul>
+    </div>
+    <div class="group flow">
+      <h3>It runs in more places</h3>
+      <ul class="plain">
+        <li><b>The library is precompiled at build time</b> and keyed by its source text, so identity is unchanged. A page that forbids eval (this artifact frame, a browser extension) still runs everything it shipped with, and refuses new bodies with the reason.</li>
+        <li><b>The core's hosts report the real error</b> rather than "PrimHost cannot run host/1".</li>
+        <li><b><code>reset yes</code></b> works where dialogs are blocked, and native controls match the dark room.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section aria-labelledby="next">
+  <div class="sechead">
+    <span class="eyebrow">05 · worth doing next</span>
+    <h2 id="next">In the order I would take them</h2>
+  </div>
+  <ol class="next">
+    <li><div><b>Split the home furniture from the bare base</b><span class="why">The horizon, the free/media/systems views and the painted backgrounds are Home-suite furniture living in the base. Moving them out is how Home becomes a suite and the base becomes lighter.</span></div><span class="size">medium</span></li>
+    <li><div><b>An IndexedDB driver behind the persistence port</b><span class="why">Today the whole session is one JSON string in localStorage, rewritten after every edit, with a cap of about 5 MB. The port is synchronous and IndexedDB is not, which is the real design question.</span></div><span class="size">medium</span></li>
+    <li><div><b>Fill the library's gaps</b><span class="why"><code>lt</code>, <code>not</code>, <code>and</code>, <code>or</code>, <code>len</code>, <code>at</code> and <code>append</code> existed as prims but not yet as authored leaves.</span></div><span class="size">small</span></li>
+    <li><div><b>A host-provided ask</b><span class="why">Inside this artifact the model call is blocked. A host that offers <i>ask</i> as a capability would let the room talk without a pasted key, which is the tier model applied: capability providers, not versions.</span></div><span class="size">small</span></li>
+    <li><div><b>A worker host</b><span class="why">Bodies run in-page via <code>new Function</code>, so Novelty is convention. A worker makes it construction. The precompiled library already shows the shape of a host that will not evaluate code.</span></div><span class="size">large</span></li>
+    <li><div><b>Undo inside a draft, and a true liminal root</b><span class="why">Undo covers the surface only, and the top level is still a declared workspace.</span></div><span class="size">design</span></li>
+  </ol>
+  <p class="note">Limits of the live artifact: it is desktop-first; <code>fetch</code> and the model are blocked by the frame; and your room is saved in this browser only, under the artifact's own origin, separately from the HTML file.</p>
+</section>
+
+<section aria-labelledby="where">
+  <div class="sechead">
+    <span class="eyebrow">06 · where it lives</span>
+    <h2 id="where">Files and how to check them</h2>
+  </div>
+  <div class="where">
+    <div><b>The head</b><code>head/src/eidola.ts</code> with <code>library.ts</code>, <code>bg.ts</code> and <code>lens.ts</code>, and the shell <code>index-eidola.html</code>. Built by <code>build-eidola-base.mjs</code> into <code>dist/eidola-base.html</code> and the artifact form.</div>
+    <div><b>The core</b><code>core/src</code> — the machinery only. Its vocabulary lives in the library, outside it; <code>prims.ts</code> is a starter table behind <code>PrimHost</code>.</div>
+    <div><b>Everything at once</b>
+      <pre>./setup.sh   # once
+./check.sh   # core · oracle · both heads · grading</pre>
+    </div>
+  </div>
+</section>
+
+</div>
+</body></html>

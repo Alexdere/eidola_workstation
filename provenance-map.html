@@ -1,0 +1,1493 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Eidola provenance map</title>
+<style>
+ body{margin:0;font:14px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif;color:#111827;background:#fff}
+ header{padding:14px 20px;border-bottom:1px solid #e5e7eb}
+ h1{font-size:18px;margin:0 0 4px;font-weight:600} header p{margin:0;color:#4b5563;max-width:70em}
+ .legend{display:flex;flex-wrap:wrap;gap:6px 14px;margin-top:10px;font-size:12px;color:#374151}
+ .legend span{display:inline-flex;align-items:center;gap:6px}
+ .sw{display:inline-block;width:14px;height:11px;border:1.5px solid;border-radius:2px}
+ #wrap{display:grid;grid-template-columns:minmax(0,1fr) 320px}
+ #graph{overflow:auto;height:calc(100vh - 150px);border-right:1px solid #e5e7eb}
+ #graph svg{display:block} #graph g.node{cursor:pointer} #graph g.node.sel polygon,#graph g.node.sel ellipse,#graph g.node.sel path{stroke-width:3}
+ #side{padding:16px 18px;overflow:auto;height:calc(100vh - 150px);box-sizing:border-box}
+ #side h2{font-size:15px;margin:0 0 6px;font-weight:600} #side .k{font-size:12px;color:#6b7280;margin-bottom:10px}
+ #side p{margin:0 0 10px} #side code{font-size:12px;background:#f3f4f6;padding:1px 4px;border-radius:3px;word-break:break-all}
+ .zoom{position:sticky;top:0;left:0;padding:6px 10px;background:rgba(255,255,255,.9);font-size:12px}
+ .zoom button{font:inherit;margin-right:4px;padding:2px 8px;border:1px solid #d1d5db;border-radius:4px;background:#fff;cursor:pointer}
+ @media (max-width:800px){#wrap{grid-template-columns:1fr}#graph,#side{height:auto;border:0}}
+</style></head><body>
+<header><h1>Eidola: where we went</h1>
+<p>Read top to bottom: oldest at the top. Each grey frame is one era. Click any box for what happened to it and where that is written down. Red boxes are dead ends; the dashed red arrow points at what took their place. Yellow ovals are questions that were never closed and kept coming back; the arrow shows the latest place each one surfaced, and clicking shows all of them.</p>
+<div class="legend">
+ <span><i class="sw" style="background:#fff;border-color:#111827"></i>document in this repo</span>
+ <span><i class="sw" style="background:#e8eefc;border-color:#1d4ed8;border-style:dashed"></i>code or tree, not in this repo</span>
+ <span><i class="sw" style="background:#eef2ff;border-color:#4338ca;border-style:dashed"></i>published page, linked only</span>
+ <span><i class="sw" style="background:#fdecea;border-color:#b42318"></i>dead end</span>
+ <span><i class="sw" style="background:#fff4e0;border-color:#b25e09"></i>parked</span>
+ <span><i class="sw" style="background:#e6f6ee;border-color:#15803d"></i>decision that stands</span>
+ <span><i class="sw" style="background:#fbe9e2;border-color:#993c1d"></i>Grok's line</span>
+ <span><i class="sw" style="background:#fff8db;border-color:#a16207;border-radius:8px"></i>still open</span>
+</div></header>
+<div id="wrap"><div id="graph"><div class="zoom"><button data-z="0.8">smaller</button><button data-z="1.25">larger</button><button data-z="0">fit width</button></div><svg width="2827pt" height="2719pt"
+ viewBox="0.00 0.00 2827.20 2719.41" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(21.6 2697.81)">
+<title>provenance</title>
+<polygon fill="white" stroke="transparent" points="-21.6,21.6 -21.6,-2697.81 2805.6,-2697.81 2805.6,21.6 -21.6,21.6"/>
+<g id="clust1" class="cluster">
+<title>cluster_E0</title>
+<path fill="white" stroke="#d1d5db" d="M2306,-2182.21C2306,-2182.21 2764,-2182.21 2764,-2182.21 2770,-2182.21 2776,-2188.21 2776,-2194.21 2776,-2194.21 2776,-2656.21 2776,-2656.21 2776,-2662.21 2770,-2668.21 2764,-2668.21 2764,-2668.21 2306,-2668.21 2306,-2668.21 2300,-2668.21 2294,-2662.21 2294,-2656.21 2294,-2656.21 2294,-2194.21 2294,-2194.21 2294,-2188.21 2300,-2182.21 2306,-2182.21"/>
+<text text-anchor="middle" x="2438" y="-2654.61" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="12.00" fill="#374151">Before the project &#160;&#160;· &#160;&#160;up to 2026&#45;08&#45;20</text>
+</g>
+<g id="clust2" class="cluster">
+<title>cluster_E1</title>
+<path fill="white" stroke="#d1d5db" d="M1777,-1731.21C1777,-1731.21 2274,-1731.21 2274,-1731.21 2280,-1731.21 2286,-1737.21 2286,-1743.21 2286,-1743.21 2286,-2564.21 2286,-2564.21 2286,-2570.21 2280,-2576.21 2274,-2576.21 2274,-2576.21 1777,-2576.21 1777,-2576.21 1771,-2576.21 1765,-2570.21 1765,-2564.21 1765,-2564.21 1765,-1743.21 1765,-1743.21 1765,-1737.21 1771,-1731.21 1777,-1731.21"/>
+<text text-anchor="middle" x="1945" y="-2562.61" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="12.00" fill="#374151">The laws, on paper, then in Python &#160;&#160;· &#160;&#160;2026&#45;08&#45;21</text>
+</g>
+<g id="clust3" class="cluster">
+<title>cluster_E2</title>
+<path fill="white" stroke="#d1d5db" d="M1351,-948.21C1351,-948.21 1745,-948.21 1745,-948.21 1751,-948.21 1757,-954.21 1757,-960.21 1757,-960.21 1757,-2378.21 1757,-2378.21 1757,-2384.21 1751,-2390.21 1745,-2390.21 1745,-2390.21 1351,-2390.21 1351,-2390.21 1345,-2390.21 1339,-2384.21 1339,-2378.21 1339,-2378.21 1339,-960.21 1339,-960.21 1339,-954.21 1345,-948.21 1351,-948.21"/>
+<text text-anchor="middle" x="1543" y="-2376.61" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="12.00" fill="#374151">First light: TypeScript, an oracle, a screen &#160;&#160;· &#160;&#160;2026&#45;08&#45;22</text>
+</g>
+<g id="clust4" class="cluster">
+<title>cluster_E3</title>
+<path fill="white" stroke="#d1d5db" d="M2329,-1094.21C2329,-1094.21 2627,-1094.21 2627,-1094.21 2633,-1094.21 2639,-1100.21 2639,-1106.21 2639,-1106.21 2639,-1314.21 2639,-1314.21 2639,-1320.21 2633,-1326.21 2627,-1326.21 2627,-1326.21 2329,-1326.21 2329,-1326.21 2323,-1326.21 2317,-1320.21 2317,-1314.21 2317,-1314.21 2317,-1106.21 2317,-1106.21 2317,-1100.21 2323,-1094.21 2329,-1094.21"/>
+<text text-anchor="middle" x="2466.5" y="-1312.61" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="12.00" fill="#374151">Eidola 001: the calm head &#160;&#160;· &#160;&#160;2026&#45;08&#45;23</text>
+</g>
+<g id="clust5" class="cluster">
+<title>cluster_E4</title>
+<path fill="white" stroke="#d1d5db" d="M1777,-837.71C1777,-837.71 2115,-837.71 2115,-837.71 2121,-837.71 2127,-843.71 2127,-849.71 2127,-849.71 2127,-1387.21 2127,-1387.21 2127,-1393.21 2121,-1399.21 2115,-1399.21 2115,-1399.21 1777,-1399.21 1777,-1399.21 1771,-1399.21 1765,-1393.21 1765,-1387.21 1765,-1387.21 1765,-849.71 1765,-849.71 1765,-843.71 1771,-837.71 1777,-837.71"/>
+<text text-anchor="middle" x="1946" y="-1385.61" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="12.00" fill="#374151">The AI node, the misstep, the tiers &#160;&#160;· &#160;&#160;2026&#45;08&#45;25</text>
+</g>
+<g id="clust6" class="cluster">
+<title>cluster_E5</title>
+<path fill="white" stroke="#d1d5db" d="M2147,-835.21C2147,-835.21 2517,-835.21 2517,-835.21 2523,-835.21 2529,-841.21 2529,-847.21 2529,-847.21 2529,-1009.21 2529,-1009.21 2529,-1015.21 2523,-1021.21 2517,-1021.21 2517,-1021.21 2147,-1021.21 2147,-1021.21 2141,-1021.21 2135,-1015.21 2135,-1009.21 2135,-1009.21 2135,-847.21 2135,-847.21 2135,-841.21 2141,-835.21 2147,-835.21"/>
+<text text-anchor="middle" x="2332" y="-1007.61" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="12.00" fill="#374151">Which language fills which slot &#160;&#160;· &#160;&#160;2026&#45;08&#45;27 to 08&#45;28</text>
+</g>
+<g id="clust7" class="cluster">
+<title>cluster_E6</title>
+<path fill="white" stroke="#d1d5db" d="M888,-654.71C888,-654.71 1319,-654.71 1319,-654.71 1325,-654.71 1331,-660.71 1331,-666.71 1331,-666.71 1331,-1214.21 1331,-1214.21 1331,-1220.21 1325,-1226.21 1319,-1226.21 1319,-1226.21 888,-1226.21 888,-1226.21 882,-1226.21 876,-1220.21 876,-1214.21 876,-1214.21 876,-666.71 876,-666.71 876,-660.71 882,-654.71 888,-654.71"/>
+<text text-anchor="middle" x="1103.5" y="-1212.61" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="12.00" fill="#374151">The tree restored and the base audited &#160;&#160;· &#160;&#160;2026&#45;10&#45;13 to 10&#45;14</text>
+</g>
+<g id="clust8" class="cluster">
+<title>cluster_E7</title>
+<path fill="white" stroke="#d1d5db" d="M20,-196.35C20,-196.35 424,-196.35 424,-196.35 430,-196.35 436,-202.35 436,-208.35 436,-208.35 436,-718.21 436,-718.21 436,-724.21 430,-730.21 424,-730.21 424,-730.21 20,-730.21 20,-730.21 14,-730.21 8,-724.21 8,-718.21 8,-718.21 8,-208.35 8,-208.35 8,-202.35 14,-196.35 20,-196.35"/>
+<text text-anchor="middle" x="222" y="-716.61" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="12.00" fill="#374151">Alpha 0.1: the hard look and three iterations &#160;&#160;· &#160;&#160;2026&#45;11&#45;13</text>
+</g>
+<g id="clust9" class="cluster">
+<title>cluster_E8</title>
+<path fill="white" stroke="#d1d5db" d="M974,-98.64C974,-98.64 1384,-98.64 1384,-98.64 1390,-98.64 1396,-104.64 1396,-110.64 1396,-110.64 1396,-444.28 1396,-444.28 1396,-450.28 1390,-456.28 1384,-456.28 1384,-456.28 974,-456.28 974,-456.28 968,-456.28 962,-450.28 962,-444.28 962,-444.28 962,-110.64 962,-110.64 962,-104.64 968,-98.64 974,-98.64"/>
+<text text-anchor="middle" x="1179" y="-442.68" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="12.00" fill="#374151">Grok&#39;s v0.2 line, and the comparison &#160;&#160;· &#160;&#160;2026&#45;11&#45;14 to 11&#45;15</text>
+</g>
+<g id="clust10" class="cluster">
+<title>cluster_T</title>
+<path fill="white" stroke="#eab308" stroke-dasharray="5,2" d="M456,-8C456,-8 942,-8 942,-8 948,-8 954,-14 954,-20 954,-20 954,-550.71 954,-550.71 954,-556.71 948,-562.71 942,-562.71 942,-562.71 456,-562.71 456,-562.71 450,-562.71 444,-556.71 444,-550.71 444,-550.71 444,-20 444,-20 444,-14 450,-8 456,-8"/>
+<text text-anchor="middle" x="650.5" y="-549.11" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="12.00" fill="#713f12">Open the whole way &#160;&#160;· &#160;&#160;questions carried from era to era</text>
+</g>
+<!-- p_eidola0 -->
+<g id="n_p_eidola0" class="node">
+<title>p_eidola0</title>
+<g id="a_n_p_eidola0"><a xlink:title="Earlier Eidola node workspace, ~57 tests — &#160;[evidence: merged&#45;architecture.md §0, §6]">
+<path fill="#f3f4f6" stroke="#6b7280" stroke-dasharray="5,2" d="M2755.5,-2639.21C2755.5,-2639.21 2632.5,-2639.21 2632.5,-2639.21 2626.5,-2639.21 2620.5,-2633.21 2620.5,-2627.21 2620.5,-2627.21 2620.5,-2615.21 2620.5,-2615.21 2620.5,-2609.21 2626.5,-2603.21 2632.5,-2603.21 2632.5,-2603.21 2755.5,-2603.21 2755.5,-2603.21 2761.5,-2603.21 2767.5,-2609.21 2767.5,-2615.21 2767.5,-2615.21 2767.5,-2627.21 2767.5,-2627.21 2767.5,-2633.21 2761.5,-2639.21 2755.5,-2639.21"/>
+<text text-anchor="middle" x="2694" y="-2624.21" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#374151">Earlier Eidola</text>
+<text text-anchor="middle" x="2694" y="-2613.21" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#374151">node workspace, ~57 tests</text>
+</a>
+</g>
+</g>
+<!-- d_merged -->
+<g id="n_d_merged" class="node">
+<title>d_merged</title>
+<g id="a_n_d_merged"><a xlink:title="merged&#45;architecture — &#160;[evidence: file]">
+<polygon fill="#ffffff" stroke="#111827" stroke-width="1.8" points="2278,-2547.21 2164,-2547.21 2164,-2511.21 2278,-2511.21 2278,-2547.21"/>
+<text text-anchor="middle" x="2221" y="-2526.71" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#111827">merged&#45;architecture</text>
+</a>
+</g>
+</g>
+<!-- p_eidola0&#45;&gt;d_merged -->
+<g id="edge1" class="edge">
+<title>p_eidola0&#45;&gt;d_merged</title>
+<path fill="none" stroke="#9ca3af" d="M2620.33,-2604.79C2616.84,-2604.22 2613.39,-2603.69 2610,-2603.21 2592.28,-2600.68 2305.88,-2582.16 2289,-2576.21 2273.52,-2570.74 2258.21,-2560.89 2246.05,-2551.69"/>
+<polygon fill="#9ca3af" stroke="#9ca3af" points="2247.37,-2549.62 2240.34,-2547.26 2244.36,-2553.49 2247.37,-2549.62"/>
+</g>
+<!-- x_registry -->
+<g id="n_x_registry" class="node">
+<title>x_registry</title>
+<g id="a_n_x_registry"><a xlink:title="Coercion registry (finding 5) — Dissolved rather than fixed: a converting edge is an ordinary unit. Route agreement came back the next day as frames. [evidence: core&#45;findings.md, F3]">
+<polygon fill="#fdecea" stroke="#b42318" points="2268.5,-2493.21 2159.5,-2493.21 2159.5,-2457.21 2268.5,-2457.21 2268.5,-2493.21"/>
+<text text-anchor="middle" x="2214" y="-2478.21" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#7a271a">✕ Coercion registry</text>
+<text text-anchor="middle" x="2214" y="-2467.21" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#7a271a">(finding 5)</text>
+</a>
+</g>
+</g>
+<!-- p_eidola0&#45;&gt;x_registry -->
+<g id="edge22" class="edge">
+<title>p_eidola0&#45;&gt;x_registry</title>
+<path fill="none" stroke="#9ca3af" d="M2637.05,-2603.12C2546.2,-2575.87 2369.19,-2522.76 2275.53,-2494.66"/>
+<polygon fill="#9ca3af" stroke="#9ca3af" points="2276.07,-2492.27 2268.66,-2492.6 2274.66,-2496.96 2276.07,-2492.27"/>
+</g>
+<!-- p_hermione -->
+<g id="n_p_hermione" class="node">
+<title>p_hermione</title>
+<g id="a_n_p_hermione"><a xlink:title="Hermione / Vault — &#160;[evidence: merged&#45;architecture.md §6]">
+<path fill="#f3f4f6" stroke="#6b7280" stroke-dasharray="5,2" d="M2386,-2639.21C2386,-2639.21 2314,-2639.21 2314,-2639.21 2308,-2639.21 2302,-2633.21 2302,-2627.21 2302,-2627.21 2302,-2615.21 2302,-2615.21 2302,-2609.21 2308,-2603.21 2314,-2603.21 2314,-2603.21 2386,-2603.21 2386,-2603.21 2392,-2603.21 2398,-2609.21 2398,-2615.21 2398,-2615.21 2398,-2627.21 2398,-2627.21 2398,-2633.21 2392,-2639.21 2386,-2639.21"/>
+<text text-anchor="middle" x="2350" y="-2618.71" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#374151">Hermione / Vault</text>
+</a>
+</g>
+</g>
+<!-- p_hermione&#45;&gt;d_merged -->
+<g id="edge2" class="edge">
+<title>p_hermione&#45;&gt;d_merged</title>
+<path fill="none" stroke="#9ca3af" d="M2325.43,-2603.07C2304.36,-2588.36 2273.92,-2567.12 2251.33,-2551.37"/>
+<polygon fill="#9ca3af" stroke="#9ca3af" points="2252.62,-2549.28 2245.48,-2547.28 2249.82,-2553.3 2252.62,-2549.28"/>
+</g>
+<!-- p_ntdb -->
+<g id="n_p_ntdb" class="node">
+<title>p_ntdb</title>
+<g id="a_n_p_ntdb"><a xlink:title="NTDB — &#160;[evidence: merged&#45;architecture.md §6; one&#45;core.md]">
+<path fill="#f3f4f6" stroke="#6b7280" stroke-dasharray="5,2" d="M2460,-2639.21C2460,-2639.21 2430,-2639.21 2430,-2639.21 2424,-2639.21 2418,-2633.21 2418,-2627.21 2418,-2627.21 2418,-2615.21 2418,-2615.21 2418,-2609.21 2424,-2603.21 2430,-2603.21 2430,-2603.21 2460,-2603.21 2460,-2603.21 2466,-2603.21 2472,-2609.21 2472,-2615.21 2472,-2615.21 2472,-2627.21 2472,-2627.21 2472,-2633.21 2466,-2639.21 2460,-2639.21"/>
+<text text-anchor="middle" x="2445" y="-2618.71" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#374151">NTDB</text>
+</a>
+</g>
+</g>
+<!-- p_ntdb&#45;&gt;d_merged -->
+<g id="edge3" class="edge">
+<title>p_ntdb&#45;&gt;d_merged</title>
+<path fill="none" stroke="#9ca3af" d="M2417.78,-2606.93C2414.52,-2605.57 2411.21,-2604.3 2408,-2603.21 2382.32,-2594.5 2313.88,-2586.99 2289,-2576.21 2274.39,-2569.87 2259.58,-2560.31 2247.53,-2551.54"/>
+<polygon fill="#9ca3af" stroke="#9ca3af" points="2248.93,-2549.52 2241.85,-2547.31 2246,-2553.45 2248.93,-2549.52"/>
+</g>
+<!-- p_map -->
+<g id="n_p_map" class="node">
+<title>p_map</title>
+<g id="a_n_p_map"><a xlink:title="Globe / map thread &#39;graphmap&#39; — &#160;[evidence: merged&#45;architecture.md header]">
+<path fill="#f3f4f6" stroke="#6b7280" stroke-dasharray="5,2" d="M2588,-2639.21C2588,-2639.21 2504,-2639.21 2504,-2639.21 2498,-2639.21 2492,-2633.21 2492,-2627.21 2492,-2627.21 2492,-2615.21 2492,-2615.21 2492,-2609.21 2498,-2603.21 2504,-2603.21 2504,-2603.21 2588,-2603.21 2588,-2603.21 2594,-2603.21 2600,-2609.21 2600,-2615.21 2600,-2615.21 2600,-2627.21 2600,-2627.21 2600,-2633.21 2594,-2639.21 2588,-2639.21"/>
+<text text-anchor="middle" x="2546" y="-2624.21" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#374151">Globe / map thread</text>
+<text text-anchor="middle" x="2546" y="-2613.21" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#374151">&#39;graphmap&#39;</text>
+</a>
+</g>
+</g>
+<!-- p_map&#45;&gt;d_merged -->
+<g id="edge4" class="edge">
+<title>p_map&#45;&gt;d_merged</title>
+<path fill="none" stroke="#9ca3af" d="M2491.99,-2605.37C2488.62,-2604.59 2485.27,-2603.87 2482,-2603.21 2471.39,-2601.06 2299.11,-2580.09 2289,-2576.21 2273.91,-2570.41 2258.84,-2560.71 2246.74,-2551.72"/>
+<polygon fill="#9ca3af" stroke="#9ca3af" points="2248.1,-2549.68 2241.05,-2547.38 2245.13,-2553.57 2248.1,-2549.68"/>
+</g>
+<!-- p_album -->
+<g id="n_p_album" class="node">
+<title>p_album</title>
+<g id="a_n_p_album"><a xlink:title="Music thread, Aug 19 the Closure idea — &#160;[evidence: suite&#45;closure.md header]">
+<path fill="#f3f4f6" stroke="#6b7280" stroke-dasharray="5,2" d="M2407.5,-2226.21C2407.5,-2226.21 2314.5,-2226.21 2314.5,-2226.21 2308.5,-2226.21 2302.5,-2220.21 2302.5,-2214.21 2302.5,-2214.21 2302.5,-2202.21 2302.5,-2202.21 2302.5,-2196.21 2308.5,-2190.21 2314.5,-2190.21 2314.5,-2190.21 2407.5,-2190.21 2407.5,-2190.21 2413.5,-2190.21 2419.5,-2196.21 2419.5,-2202.21 2419.5,-2202.21 2419.5,-2214.21 2419.5,-2214.21 2419.5,-2220.21 2413.5,-2226.21 2407.5,-2226.21"/>
+<text text-anchor="middle" x="2361" y="-2211.21" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#374151">Music thread, Aug 19</text>
+<text text-anchor="middle" x="2361" y="-2200.21" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#374151">the Closure idea</text>
+</a>
+</g>
+</g>
+<!-- d_closure -->
+<g id="n_d_closure" class="node">
+<title>d_closure</title>
+<g id="a_n_d_closure"><a xlink:title="suite&#45;closure stress test — &#160;[evidence: file]">
+<polygon fill="#ffffff" stroke="#111827" stroke-width="1.8" points="2278,-2153.21 2200,-2153.21 2200,-2117.21 2278,-2117.21 2278,-2153.21"/>
+<text text-anchor="middle" x="2239" y="-2138.21" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#111827">suite&#45;closure</text>
+<text text-anchor="middle" x="2239" y="-2127.21" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#111827">stress test</text>
+</a>
+</g>
+</g>
+<!-- p_album&#45;&gt;d_closure -->
+<g id="edge5" class="edge">
+<title>p_album&#45;&gt;d_closure</title>
+<path fill="none" stroke="#9ca3af" d="M2331.78,-2190.2C2314.7,-2180.26 2293.01,-2167.64 2274.9,-2157.1"/>
+<polygon fill="#9ca3af" stroke="#9ca3af" points="2275.69,-2154.72 2268.41,-2153.32 2273.22,-2158.96 2275.69,-2154.72"/>
+</g>
+<!-- x_kernelframe -->
+<g id="n_x_kernelframe" class="node">
+<title>x_kernelframe</title>
+<g id="a_n_x_kernelframe"><a xlink:title="&#39;Eidola is graphmap&#39;s kernel&#39; — Replaced within minutes: the three old projects are one object seen from three sides. [evidence: one&#45;core.md line 4]">
+<polygon fill="#fdecea" stroke="#b42318" points="1992.5,-2436.71 1825.5,-2436.71 1825.5,-2400.71 1992.5,-2400.71 1992.5,-2436.71"/>
+<text text-anchor="middle" x="1909" y="-2416.21" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#7a271a">✕ &#39;Eidola is graphmap&#39;s kernel&#39;</text>
+</a>
+</g>
+</g>
+<!-- d_merged&#45;&gt;x_kernelframe -->
+<g id="edge6" class="edge">
+<title>d_merged&#45;&gt;x_kernelframe</title>
+<path fill="none" stroke="#9ca3af" d="M2168.62,-2511.18C2151.5,-2505.55 2132.41,-2499.19 2115,-2493.21 2063.12,-2475.39 2004.2,-2454.28 1962.7,-2439.26"/>
+<polygon fill="#9ca3af" stroke="#9ca3af" points="1963.35,-2436.89 1955.93,-2436.81 1961.68,-2441.5 1963.35,-2436.89"/>
+</g>
+<!-- k_graphmapapp -->
+<g id="n_k_graphmapapp" class="node">
+<title>k_graphmapapp</title>
+<g id="a_n_k_graphmapapp"><a xlink:title="graphmap as a map app (MapLibre, addresses, presence) — Designed, never built. Now a future suite. [evidence: merged&#45;architecture.md §11; status&#45;2026&#45;10&#45;14.md]">
+<polygon fill="#fff4e0" stroke="#b25e09" points="2185,-2439.21 2013,-2439.21 2013,-2398.21 2185,-2398.21 2185,-2439.21"/>
+<text text-anchor="middle" x="2099" y="-2427.21" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#7a4105">parked: graphmap as a map app</text>
+<text text-anchor="middle" x="2099" y="-2416.21" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#7a4105">(MapLibre, addresses,</text>
+<text text-anchor="middle" x="2099" y="-2405.21" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#7a4105">presence)</text>
+</a>
+</g>
+</g>
+<!-- d_merged&#45;&gt;k_graphmapapp -->
+<g id="edge8" class="edge">
+<title>d_merged&#45;&gt;k_graphmapapp</title>
+<path fill="none" stroke="#9ca3af" d="M2177.54,-2511.12C2167.89,-2506.18 2158.12,-2500.2 2150,-2493.21 2134.56,-2479.9 2121.54,-2460.92 2112.53,-2445.58"/>
+<polygon fill="#9ca3af" stroke="#9ca3af" points="2114.51,-2444.12 2108.91,-2439.25 2110.26,-2446.55 2114.51,-2444.12"/>
+</g>
+<!-- x_parenthash -->
+<g id="n_x_parenthash" class="node">
+<title>x_parenthash</title>
+<g id="a_n_x_parenthash"><a xlink:title="`parent_hash` inside a unit&#39;s identity — Would make identical things distinct. Lineage is kept beside the store. [evidence: liminal&#45;and&#45;head&#45;v0.1.md §1]">
+<polygon fill="#fdecea" stroke="#b42318" points="1706.5,-2361.21 1577.5,-2361.21 1577.5,-2325.21 1706.5,-2325.21 1706.5,-2361.21"/>
+<text text-anchor="middle" x="1642" y="-2346.21" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#7a271a">✕ `parent_hash` inside</text>
+<text text-anchor="middle" x="1642" y="-2335.21" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#7a271a">a unit&#39;s identity</text>
+</a>
+</g>
+</g>
+<!-- d_merged&#45;&gt;x_parenthash -->
+<g id="edge39" class="edge">
+<title>d_merged&#45;&gt;x_parenthash</title>
+<path fill="none" stroke="#9ca3af" d="M2163.83,-2521.88C2083.69,-2511.63 1934.5,-2487.5 1816,-2439.21 1764.69,-2418.3 1709.11,-2386.12 1674.91,-2365.11"/>
+<polygon fill="#9ca3af" stroke="#9ca3af" points="1676.03,-2362.92 1668.78,-2361.32 1673.45,-2367.09 1676.03,-2362.92"/>
+</g>
+<!-- d_onecore -->
+<g id="n_d_onecore" class="node">
+<title>d_onecore</title>
+<g id="a_n_d_onecore"><a xlink:title="one&#45;core three faces, one core — &#160;[evidence: file]">
+<polygon fill="#ffffff" stroke="#111827" stroke-width="1.8" points="2050.5,-2307.21 1933.5,-2307.21 1933.5,-2271.21 2050.5,-2271.21 2050.5,-2307.21"/>
+<text text-anchor="middle" x="1992" y="-2292.21" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#111827">one&#45;core</text>
+<text text-anchor="middle" x="1992" y="-2281.21" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#111827">three faces, one core</text>
+</a>
+</g>
+</g>
+<!-- x_kernelframe&#45;&gt;d_onecore -->
+<g id="edge7" class="edge">
+<title>x_kernelframe&#45;&gt;d_onecore</title>
+<path fill="none" stroke="#b42318" stroke-dasharray="5,2" d="M1920.19,-2400.51C1934.67,-2378.27 1959.98,-2339.4 1976.35,-2314.24"/>
+<polygon fill="#b42318" stroke="#b42318" points="1978.7,-2315.77 1980.72,-2307.54 1974.01,-2312.71 1978.7,-2315.77"/>
+<text text-anchor="middle" x="2015" y="-2341.31" font-family="Helvetica,sans-Serif" font-size="8.00" fill="#b42318">three faces of one core</text>
+</g>
+<!-- d_corespec -->
+<g id="n_d_corespec" class="node">
+<title>d_corespec</title>
+<g id="a_n_d_corespec"><a xlink:title="core&#45;spec tables, rule, loop — &#160;[evidence: file]">
+<polygon fill="#ffffff" stroke="#111827" stroke-width="1.8" points="2053,-2226.21 1957,-2226.21 1957,-2190.21 2053,-2190.21 2053,-2226.21"/>
+<text text-anchor="middle" x="2005" y="-2211.21" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#111827">core&#45;spec</text>
+<text text-anchor="middle" x="2005" y="-2200.21" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#111827">tables, rule, loop</text>
+</a>
+</g>
+</g>
+<!-- d_onecore&#45;&gt;d_corespec -->
+<g id="edge9" class="edge">
+<title>d_onecore&#45;&gt;d_corespec</title>
+<path fill="none" stroke="#9ca3af" d="M1994.82,-2271.06C1996.63,-2260.09 1999,-2245.68 2001,-2233.54"/>
+<polygon fill="#9ca3af" stroke="#9ca3af" points="2003.47,-2233.62 2002.18,-2226.31 1998.63,-2232.82 2003.47,-2233.62"/>
+</g>
+<!-- d_corespec&#45;&gt;d_closure -->
+<g id="edge10" class="edge">
+<title>d_corespec&#45;&gt;d_closure</title>
+<path fill="none" stroke="#9ca3af" d="M2053.2,-2192.58C2094.18,-2180.15 2152.62,-2162.42 2192.96,-2150.17"/>
+<polygon fill="#9ca3af" stroke="#9ca3af" points="2193.79,-2152.48 2199.78,-2148.11 2192.37,-2147.79 2193.79,-2152.48"/>
+</g>
+<!-- d_axioms -->
+<g id="n_d_axioms" class="node">
+<title>d_axioms</title>
+<g id="a_n_d_axioms"><a xlink:title="axioms A1&#45;A8 — &#160;[evidence: file]">
+<polygon fill="#ffffff" stroke="#111827" stroke-width="1.8" points="1968.5,-2153.21 1885.5,-2153.21 1885.5,-2117.21 1968.5,-2117.21 1968.5,-2153.21"/>
+<text text-anchor="middle" x="1927" y="-2132.71" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#111827">axioms A1&#45;A8</text>
+</a>
+</g>
+</g>
+<!-- d_corespec&#45;&gt;d_axioms -->
+<g id="edge13" class="edge">
+<title>d_corespec&#45;&gt;d_axioms</title>
+<path fill="none" stroke="#9ca3af" d="M1986.12,-2190.02C1975.58,-2180.43 1962.34,-2168.38 1951.07,-2158.11"/>
+<polygon fill="#9ca3af" stroke="#9ca3af" points="1952.53,-2156.13 1945.71,-2153.23 1949.24,-2159.76 1952.53,-2156.13"/>
+</g>
+<!-- x_cycles -->
+<g id="n_x_cycles" class="node">
+<title>x_cycles</title>
+<g id="a_n_x_cycles"><a xlink:title="Reject every cycle at wire time — A cycle is legal if it contains a delay. [evidence: core&#45;findings.md, F8]">
+<polygon fill="#fdecea" stroke="#b42318" points="2105,-2153.21 1989,-2153.21 1989,-2117.21 2105,-2117.21 2105,-2153.21"/>
+<text text-anchor="middle" x="2047" y="-2138.21" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#7a271a">✕ Reject every cycle</text>
+<text text-anchor="middle" x="2047" y="-2127.21" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#7a271a">at wire time</text>
+</a>
+</g>
+</g>
+<!-- d_corespec&#45;&gt;x_cycles -->
+<g id="edge24" class="edge">
+<title>d_corespec&#45;&gt;x_cycles</title>
+<path fill="none" stroke="#9ca3af" d="M2015.17,-2190.02C2020.58,-2180.86 2027.33,-2169.47 2033.21,-2159.52"/>
+<polygon fill="#9ca3af" stroke="#9ca3af" points="2035.47,-2160.51 2036.93,-2153.23 2031.25,-2158.01 2035.47,-2160.51"/>
+</g>
+<!-- d_findings -->
+<g id="n_d_findings" class="node">
+<title>d_findings</title>
+<g id="a_n_d_findings"><a xlink:title="core&#45;findings the ledger — &#160;[evidence: file]">
+<polygon fill="#ffffff" stroke="#111827" stroke-width="1.8" points="2086,-2072.21 2008,-2072.21 2008,-2036.21 2086,-2036.21 2086,-2072.21"/>
+<text text-anchor="middle" x="2047" y="-2057.21" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#111827">core&#45;findings</text>
+<text text-anchor="middle" x="2047" y="-2046.21" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#111827">the ledger</text>
+</a>
+</g>
+</g>
+<!-- d_closure&#45;&gt;d_findings -->
+<g id="edge12" class="edge">
+<title>d_closure&#45;&gt;d_findings</title>
+<path fill="none" stroke="#111827" d="M2222.49,-2117.18C2212.49,-2107.84 2198.99,-2096.84 2185,-2090.21 2148.93,-2073.1 2135.53,-2082.65 2097,-2072.21 2095.67,-2071.85 2094.33,-2071.47 2092.98,-2071.08"/>
+<polygon fill="#111827" stroke="#111827" points="2093.57,-2068.7 2086.16,-2069.04 2092.16,-2073.39 2093.57,-2068.7"/>
+</g>
+<!-- k_closure -->
+<g id="n_k_closure" class="node">
+<title>k_closure</title>
+<g id="a_n_k_closure"><a xlink:title="Closure, the music suite — Designed, never built. The audio clock was refused by the core on purpose. [evidence: suite&#45;closure.md; status&#45;2026&#45;10&#45;14.md]">
+<polygon fill="#fff4e0" stroke="#b25e09" points="2277.5,-2072.21 2106.5,-2072.21 2106.5,-2036.21 2277.5,-2036.21 2277.5,-2072.21"/>
+<text text-anchor="middle" x="2192" y="-2051.71" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#7a4105">parked: Closure, the music suite</text>
+</a>
+</g>
+</g>
+<!-- d_closure&#45;&gt;k_closure -->
+<g id="edge11" class="edge">
+<title>d_closure&#45;&gt;k_closure</title>
+<path fill="none" stroke="#9ca3af" d="M2229.98,-2116.89C2225.61,-2108.71 2220.19,-2098.86 2215,-2090.21 2212.69,-2086.36 2210.16,-2082.33 2207.65,-2078.44"/>
+<polygon fill="#9ca3af" stroke="#9ca3af" points="2209.63,-2076.99 2203.75,-2072.47 2205.53,-2079.67 2209.63,-2076.99"/>
+</g>
+<!-- d_axioms&#45;&gt;d_findings -->
+<g id="edge14" class="edge">
+<title>d_axioms&#45;&gt;d_findings</title>
+<path fill="none" stroke="#9ca3af" d="M1953.04,-2117.06C1971.2,-2105.11 1995.55,-2089.07 2014.92,-2076.33"/>
+<polygon fill="#9ca3af" stroke="#9ca3af" points="2016.51,-2078.21 2021.01,-2072.31 2013.82,-2074.12 2016.51,-2078.21"/>
+</g>
+<!-- d_axstatus -->
+<g id="n_d_axstatus" class="node">
+<title>d_axstatus</title>
+<g id="a_n_d_axstatus"><a xlink:title="axiom&#45;status — &#160;[evidence: file]">
+<polygon fill="#ffffff" stroke="#111827" stroke-width="1.8" points="1987.5,-2072.21 1908.5,-2072.21 1908.5,-2036.21 1987.5,-2036.21 1987.5,-2072.21"/>
+<text text-anchor="middle" x="1948" y="-2051.71" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#111827">axiom&#45;status</text>
+</a>
+</g>
+</g>
+<!-- d_axioms&#45;&gt;d_axstatus -->
+<g id="edge15" class="edge">
+<title>d_axioms&#45;&gt;d_axstatus</title>
+<path fill="none" stroke="#9ca3af" d="M1931.56,-2117.06C1934.5,-2105.99 1938.38,-2091.41 1941.62,-2079.19"/>
+<polygon fill="#9ca3af" stroke="#9ca3af" points="1944.02,-2079.71 1943.45,-2072.31 1939.29,-2078.45 1944.02,-2079.71"/>
+</g>
+<!-- x_expose -->
+<g id="n_x_expose" class="node">
+<title>x_expose</title>
+<g id="a_n_x_expose"><a xlink:title="`expose` field, wire kinds — Dissolved into the reserved names @in / @out; the kind belongs to the port. The value / event / trigger distinction that went with wire kinds returned in November as level vs event at the door. [evidence: implementation&#45;v0.1.md §1]">
+<polygon fill="#fdecea" stroke="#b42318" points="1872.5,-2018.21 1773.5,-2018.21 1773.5,-1982.21 1872.5,-1982.21 1872.5,-2018.21"/>
+<text text-anchor="middle" x="1823" y="-2003.21" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#7a271a">✕ `expose` field,</text>
+<text text-anchor="middle" x="1823" y="-1992.21" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#7a271a">wire kinds</text>
+</a>
+</g>
+</g>
+<!-- d_axioms&#45;&gt;x_expose -->
+<g id="edge26" class="edge">
+<title>d_axioms&#45;&gt;x_expose</title>
+<path fill="none" stroke="#9ca3af" d="M1885.44,-2128.32C1852.27,-2121.2 1807.85,-2105.68 1786,-2072.21 1777.25,-2058.81 1779.67,-2050.9 1786,-2036.21 1787.93,-2031.73 1790.74,-2027.56 1793.96,-2023.77"/>
+<polygon fill="#9ca3af" stroke="#9ca3af" points="1795.91,-2025.28 1798.93,-2018.5 1792.35,-2021.92 1795.91,-2025.28"/>
+</g>
+<!-- x_anames -->
+<g id="n_x_anames" class="node">
+<title>x_anames</title>
+<g id="a_n_x_anames"><a xlink:title="Names A1&#45;A8 — Renamed, not wrong: Laws 1&#45;8, ordered by depth. [evidence: the&#45;generator.md §10]">
+<polygon fill="#fdecea" stroke="#b42318" points="1888.5,-2072.21 1795.5,-2072.21 1795.5,-2036.21 1888.5,-2036.21 1888.5,-2072.21"/>
+<text text-anchor="middle" x="1842" y="-2051.71" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#7a271a">✕ Names A1&#45;A8</text>
+</a>
+</g>
+</g>
+<!-- d_axioms&#45;&gt;x_anames -->
+<g id="edge16" class="edge">
+<title>d_axioms&#45;&gt;x_anames</title>
+<path fill="none" stroke="#9ca3af" d="M1908.56,-2117.06C1895.97,-2105.37 1879.19,-2089.77 1865.62,-2077.16"/>
+<polygon fill="#9ca3af" stroke="#9ca3af" points="1867.2,-2075.28 1860.41,-2072.31 1863.87,-2078.87 1867.2,-2075.28"/>
+</g>
+<!-- d_generator -->
+<g id="n_d_generator" class="node">
+<title>d_generator</title>
+<g id="a_n_d_generator"><a xlink:title="the&#45;generator the eight laws — &#160;[evidence: file]">
+<polygon fill="#ffffff" stroke="#111827" stroke-width="1.8" points="1947,-1964.21 1863,-1964.21 1863,-1928.21 1947,-1928.21 1947,-1964.21"/>
+<text text-anchor="middle" x="1905" y="-1949.21" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#111827">the&#45;generator</text>
+<text text-anchor="middle" x="1905" y="-1938.21" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#111827">the eight laws</text>
+</a>
+</g>
+</g>
+<!-- d_axstatus&#45;&gt;d_generator -->
+<g id="edge18" class="edge">
+<title>d_axstatus&#45;&gt;d_generator</title>
+<path fill="none" stroke="#9ca3af" d="M1949.16,-2035.98C1949.47,-2021.04 1948.18,-1999.19 1940,-1982.21 1937.9,-1977.84 1935.02,-1973.69 1931.81,-1969.89"/>
+<polygon fill="#9ca3af" stroke="#9ca3af" points="1933.47,-1968.07 1926.93,-1964.57 1929.86,-1971.38 1933.47,-1968.07"/>
+</g>
+<!-- d_head -->
+<g id="n_d_head" class="node">
+<title>d_head</title>
+<g id="a_n_d_head"><a xlink:title="the&#45;head five head laws — &#160;[evidence: file]">
+<polygon fill="#ffffff" stroke="#111827" stroke-width="1.8" points="2215.5,-1829.21 2130.5,-1829.21 2130.5,-1793.21 2215.5,-1793.21 2215.5,-1829.21"/>
+<text text-anchor="middle" x="2173" y="-1814.21" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#111827">the&#45;head</text>
+<text text-anchor="middle" x="2173" y="-1803.21" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#111827">five head laws</text>
+</a>
+</g>
+</g>
+<!-- d_generator&#45;&gt;d_head -->
+<g id="edge19" class="edge">
+<title>d_generator&#45;&gt;d_head</title>
+<path fill="none" stroke="#9ca3af" d="M1939.49,-1928.09C1988.84,-1903.6 2079.44,-1858.64 2132.1,-1832.5"/>
+<polygon fill="#9ca3af" stroke="#9ca3af" points="2133.46,-1834.56 2138.64,-1829.26 2131.29,-1830.17 2133.46,-1834.56"/>
+</g>
+<!-- b_py -->
+<g id="n_b_py" class="node">
+<title>b_py</title>
+<g id="a_n_b_py"><a xlink:title="Python kernel v0.1 ~1,400 lines, 27 tests — &#160;[evidence: implementation&#45;v0.1.md]">
+<polygon fill="#e8eefc" stroke="#1d4ed8" stroke-dasharray="5,2" points="1965.5,-1883.21 1844.5,-1883.21 1844.5,-1847.21 1965.5,-1847.21 1965.5,-1883.21"/>
+<text text-anchor="middle" x="1905" y="-1868.21" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#1e3a8a">Python kernel v0.1</text>
+<text text-anchor="middle" x="1905" y="-1857.21" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#1e3a8a">~1,400 lines, 27 tests</text>
+</a>
+</g>
+</g>
+<!-- d_generator&#45;&gt;b_py -->
+<g id="edge20" class="edge">
+<title>d_generator&#45;&gt;b_py</title>
+<path fill="none" stroke="#9ca3af" d="M1905,-1928.06C1905,-1917.09 1905,-1902.68 1905,-1890.54"/>
+<polygon fill="#9ca3af" stroke="#9ca3af" points="1907.45,-1890.31 1905,-1883.31 1902.55,-1890.31 1907.45,-1890.31"/>
+</g>
+<!-- d_eight -->
+<g id="n_d_eight" class="node">
+<title>d_eight</title>
+<g id="a_n_d_eight"><a xlink:title="eight&#45;laws&#45;introduction — &#160;[evidence: file]">
+<polygon fill="#ffffff" stroke="#111827" stroke-width="1.8" points="1749,-1883.21 1621,-1883.21 1621,-1847.21 1749,-1847.21 1749,-1883.21"/>
+<text text-anchor="middle" x="1685" y="-1862.71" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#111827">eight&#45;laws&#45;introduction</text>
+</a>
+</g>
+</g>
+<!-- d_generator&#45;&gt;d_eight -->
+<g id="edge28" class="edge">
+<title>d_generator&#45;&gt;d_eight</title>
+<path fill="none" stroke="#9ca3af" d="M1862.89,-1932.02C1843.11,-1925.68 1819.25,-1917.81 1798,-1910.21 1776.81,-1902.62 1753.61,-1893.7 1733.77,-1885.88"/>
+<polygon fill="#9ca3af" stroke="#9ca3af" points="1734.59,-1883.56 1727.18,-1883.27 1732.79,-1888.12 1734.59,-1883.56"/>
+</g>
+<!-- d_001 -->
+<g id="n_d_001" class="node">
+<title>d_001</title>
+<g id="a_n_d_001"><a xlink:title="eidola&#45;001 — &#160;[evidence: file]">
+<polygon fill="#ffffff" stroke="#111827" stroke-width="1.8" points="2416,-1297.21 2350,-1297.21 2350,-1261.21 2416,-1261.21 2416,-1297.21"/>
+<text text-anchor="middle" x="2383" y="-1276.71" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#111827">eidola&#45;001</text>
+</a>
+</g>
+</g>
+<!-- d_head&#45;&gt;d_001 -->
+<g id="edge42" class="edge">
+<title>d_head&#45;&gt;d_001</title>
+<path fill="none" stroke="#9ca3af" d="M2215.9,-1804.55C2262.39,-1795.72 2330,-1773.84 2330,-1721.21 2330,-1721.21 2330,-1721.21 2330,-1424.21 2330,-1379.57 2352.71,-1331.67 2368.4,-1303.9"/>
+<polygon fill="#9ca3af" stroke="#9ca3af" points="2370.64,-1304.91 2372.02,-1297.63 2366.4,-1302.47 2370.64,-1304.91"/>
+</g>
+<!-- d_impl -->
+<g id="n_d_impl" class="node">
+<title>d_impl</title>
+<g id="a_n_d_impl"><a xlink:title="implementation&#45;v0.1 — &#160;[evidence: file]">
+<polygon fill="#ffffff" stroke="#111827" stroke-width="1.8" points="1890.5,-1775.21 1773.5,-1775.21 1773.5,-1739.21 1890.5,-1739.21 1890.5,-1775.21"/>
+<text text-anchor="middle" x="1832" y="-1754.71" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#111827">implementation&#45;v0.1</text>
+</a>
+</g>
+</g>
+<!-- b_py&#45;&gt;d_impl -->
+<g id="edge21" class="edge">
+<title>b_py&#45;&gt;d_impl</title>
+<path fill="none" stroke="#111827" d="M1893.27,-1847.17C1881,-1829.35 1861.65,-1801.26 1847.99,-1781.42"/>
+<polygon fill="#111827" stroke="#111827" points="1849.93,-1779.92 1843.94,-1775.55 1845.89,-1782.7 1849.93,-1779.92"/>
+</g>
+<!-- d_wrap -->
+<g id="n_d_wrap" class="node">
+<title>d_wrap</title>
+<g id="a_n_d_wrap"><a xlink:title="the&#45;wrap plan for a screen — &#160;[evidence: file]">
+<polygon fill="#ffffff" stroke="#111827" stroke-width="1.8" points="1747,-1702.21 1651,-1702.21 1651,-1666.21 1747,-1666.21 1747,-1702.21"/>
+<text text-anchor="middle" x="1699" y="-1687.21" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#111827">the&#45;wrap</text>
+<text text-anchor="middle" x="1699" y="-1676.21" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#111827">plan for a screen</text>
+</a>
+</g>
+</g>
+<!-- d_impl&#45;&gt;d_wrap -->
+<g id="edge29" class="edge">
+<title>d_impl&#45;&gt;d_wrap</title>
+<path fill="none" stroke="#9ca3af" d="M1800.14,-1739.2C1781.28,-1729.13 1757.26,-1716.31 1737.36,-1705.68"/>
+<polygon fill="#9ca3af" stroke="#9ca3af" points="1738.39,-1703.45 1731.06,-1702.32 1736.08,-1707.78 1738.39,-1703.45"/>
+</g>
+<!-- x_registry&#45;&gt;d_findings -->
+<g id="edge23" class="edge">
+<title>x_registry&#45;&gt;d_findings</title>
+<path fill="none" stroke="#b42318" stroke-dasharray="5,2" d="M2210.62,-2457.06C2200.02,-2404.84 2165.19,-2243.64 2115,-2117.21 2110.01,-2104.64 2110.08,-2100.21 2101,-2090.21 2096.67,-2085.44 2091.55,-2081.04 2086.22,-2077.09"/>
+<polygon fill="#b42318" stroke="#b42318" points="2087.56,-2074.61 2079.39,-2072.33 2084.36,-2079.2 2087.56,-2074.61"/>
+<text text-anchor="middle" x="2184.5" y="-2246.81" font-family="Helvetica,sans-Serif" font-size="8.00" fill="#b42318">replaced by</text>
+</g>
+<!-- x_cycles&#45;&gt;d_findings -->
+<g id="edge25" class="edge">
+<title>x_cycles&#45;&gt;d_findings</title>
+<path fill="none" stroke="#b42318" stroke-dasharray="5,2" d="M2047,-2117.06C2047,-2106.4 2047,-2092.5 2047,-2080.57"/>
+<polygon fill="#b42318" stroke="#b42318" points="2049.8,-2080.31 2047,-2072.31 2044.2,-2080.31 2049.8,-2080.31"/>
+<text text-anchor="middle" x="2071.5" y="-2092.81" font-family="Helvetica,sans-Serif" font-size="8.00" fill="#b42318">replaced by</text>
+</g>
+<!-- x_expose&#45;&gt;d_impl -->
+<g id="edge27" class="edge">
+<title>x_expose&#45;&gt;d_impl</title>
+<path fill="none" stroke="#b42318" stroke-dasharray="5,2" d="M1823.65,-1981.87C1825.21,-1939.93 1829.22,-1832.78 1831.05,-1783.59"/>
+<polygon fill="#b42318" stroke="#b42318" points="1833.86,-1783.48 1831.36,-1775.38 1828.26,-1783.27 1833.86,-1783.48"/>
+<text text-anchor="middle" x="1850.5" y="-1903.81" font-family="Helvetica,sans-Serif" font-size="8.00" fill="#b42318">replaced by</text>
+</g>
+<!-- x_anames&#45;&gt;d_generator -->
+<g id="edge17" class="edge">
+<title>x_anames&#45;&gt;d_generator</title>
+<path fill="none" stroke="#b42318" stroke-dasharray="5,2" d="M1861.08,-2036.19C1866.38,-2030.81 1871.83,-2024.59 1876,-2018.21 1885.26,-2004.05 1892.47,-1986.45 1897.39,-1972.32"/>
+<polygon fill="#b42318" stroke="#b42318" points="1900.14,-1972.93 1900.02,-1964.45 1894.83,-1971.15 1900.14,-1972.93"/>
+<text text-anchor="middle" x="1911.5" y="-1998.31" font-family="Helvetica,sans-Serif" font-size="8.00" fill="#b42318">Laws 1&#45;8</text>
+</g>
+<!-- b_ts -->
+<g id="n_b_ts" class="node">
+<title>b_ts</title>
+<g id="a_n_b_ts"><a xlink:title="TypeScript kernel + Python oracle + spec + fuzzer — &#160;[evidence: core&#45;ts&#45;v0.1.md]">
+<polygon fill="#e8eefc" stroke="#1d4ed8" stroke-dasharray="5,2" points="1609,-1629.21 1491,-1629.21 1491,-1588.21 1609,-1588.21 1609,-1629.21"/>
+<text text-anchor="middle" x="1550" y="-1617.21" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#1e3a8a">TypeScript kernel +</text>
+<text text-anchor="middle" x="1550" y="-1606.21" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#1e3a8a">Python oracle + spec</text>
+<text text-anchor="middle" x="1550" y="-1595.21" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#1e3a8a">+ fuzzer</text>
+</a>
+</g>
+</g>
+<!-- d_wrap&#45;&gt;b_ts -->
+<g id="edge30" class="edge">
+<title>d_wrap&#45;&gt;b_ts</title>
+<path fill="none" stroke="#9ca3af" d="M1664.44,-1666.16C1644.1,-1656.12 1618.11,-1643.3 1596.05,-1632.42"/>
+<polygon fill="#9ca3af" stroke="#9ca3af" points="1597,-1630.16 1589.64,-1629.26 1594.83,-1634.55 1597,-1630.16"/>
+</g>
+<!-- d_corets -->
+<g id="n_d_corets" class="node">
+<title>d_corets</title>
+<g id="a_n_d_corets"><a xlink:title="core&#45;ts&#45;v0.1 — &#160;[evidence: file]">
+<polygon fill="#ffffff" stroke="#111827" stroke-width="1.8" points="1530,-1443.21 1458,-1443.21 1458,-1407.21 1530,-1407.21 1530,-1443.21"/>
+<text text-anchor="middle" x="1494" y="-1422.71" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#111827">core&#45;ts&#45;v0.1</text>
+</a>
+</g>
+</g>
+<!-- b_ts&#45;&gt;d_corets -->
+<g id="edge31" class="edge">
+<title>b_ts&#45;&gt;d_corets</title>
+<path fill="none" stroke="#111827" d="M1546.23,-1587.93C1545.31,-1582.23 1544.46,-1575.99 1544,-1570.21 1542.06,-1545.84 1543.32,-1539.64 1544,-1515.21 1544.22,-1507.2 1544.78,-1505.21 1545,-1497.21 1545.44,-1481.21 1552.45,-1475.36 1545,-1461.21 1542.36,-1456.19 1538.65,-1451.76 1534.41,-1447.88"/>
+<polygon fill="#111827" stroke="#111827" points="1535.77,-1445.83 1528.81,-1443.27 1532.65,-1449.61 1535.77,-1445.83"/>
+</g>
+<!-- x_int -->
+<g id="n_x_int" class="node">
+<title>x_int</title>
+<g id="a_n_x_int"><a xlink:title="Integer rule in the encoding (reject &gt; 2^53) — Found by the fuzzer: the rule made the kernel refuse a product of two of its own values. [evidence: core&#45;ts&#45;v0.1.md §4]">
+<polygon fill="#fdecea" stroke="#b42318" points="1507,-1551.21 1369,-1551.21 1369,-1515.21 1507,-1515.21 1507,-1551.21"/>
+<text text-anchor="middle" x="1438" y="-1536.21" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#7a271a">✕ Integer rule in the</text>
+<text text-anchor="middle" x="1438" y="-1525.21" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#7a271a">encoding (reject &gt; 2^53)</text>
+</a>
+</g>
+</g>
+<!-- b_ts&#45;&gt;x_int -->
+<g id="edge32" class="edge">
+<title>b_ts&#45;&gt;x_int</title>
+<path fill="none" stroke="#9ca3af" d="M1520.28,-1588.2C1504.83,-1578.06 1485.94,-1565.66 1470.15,-1555.3"/>
+<polygon fill="#9ca3af" stroke="#9ca3af" points="1471.24,-1553.09 1464.04,-1551.3 1468.55,-1557.18 1471.24,-1553.09"/>
+</g>
+<!-- x_gather -->
+<g id="n_x_gather" class="node">
+<title>x_gather</title>
+<g id="a_n_x_gather"><a xlink:title="All&#45;or&#45;nothing input gathering — Reversed on Aug 25: a missing input is a missing key and the body decides. The oracle was not updated and drifted until October. [evidence: core&#45;ts&#45;v0.1.md §4; status&#45;2026&#45;10&#45;14.md]">
+<polygon fill="#fdecea" stroke="#b42318" points="1439.5,-992.21 1346.5,-992.21 1346.5,-956.21 1439.5,-956.21 1439.5,-992.21"/>
+<text text-anchor="middle" x="1393" y="-977.21" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#7a271a">✕ All&#45;or&#45;nothing</text>
+<text text-anchor="middle" x="1393" y="-966.21" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#7a271a">input gathering</text>
+</a>
+</g>
+</g>
+<!-- b_ts&#45;&gt;x_gather -->
+<g id="edge34" class="edge">
+<title>b_ts&#45;&gt;x_gather</title>
+<path fill="none" stroke="#9ca3af" d="M1554.68,-1588.08C1566.6,-1534.5 1594.94,-1381.68 1562,-1261.21 1532.39,-1152.9 1450.09,-1043.93 1412.35,-997.93"/>
+<polygon fill="#9ca3af" stroke="#9ca3af" points="1414.11,-996.22 1407.76,-992.38 1410.33,-999.34 1414.11,-996.22"/>
+</g>
+<!-- x_prims -->
+<g id="n_x_prims" class="node">
+<title>x_prims</title>
+<g id="a_n_x_prims"><a xlink:title="Primitive table inside the kernel — Added so two languages could agree. It made the kernel know what addition is. Named the misstep on Aug 25; the kernel lost its last vocabulary on Oct 14. [evidence: core&#45;ts&#45;v0.1.md §1; generated&#45;from&#45;core.md]">
+<polygon fill="#fdecea" stroke="#b42318" points="1552,-1297.21 1454,-1297.21 1454,-1261.21 1552,-1261.21 1552,-1297.21"/>
+<text text-anchor="middle" x="1503" y="-1282.21" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#7a271a">✕ Primitive table</text>
+<text text-anchor="middle" x="1503" y="-1271.21" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#7a271a">inside the kernel</text>
+</a>
+</g>
+</g>
+<!-- b_ts&#45;&gt;x_prims -->
+<g id="edge35" class="edge">
+<title>b_ts&#45;&gt;x_prims</title>
+<path fill="none" stroke="#9ca3af" d="M1550.46,-1588.15C1550.96,-1566.06 1551.71,-1529.06 1552,-1497.21 1552.14,-1481.21 1553.75,-1477.11 1552,-1461.21 1545.67,-1403.5 1524.38,-1338.37 1512.05,-1304.15"/>
+<polygon fill="#9ca3af" stroke="#9ca3af" points="1514.26,-1303.07 1509.56,-1297.33 1509.66,-1304.75 1514.26,-1303.07"/>
+</g>
+<!-- x_unitstate -->
+<g id="n_x_unitstate" class="node">
+<title>x_unitstate</title>
+<g id="a_n_x_unitstate"><a xlink:title="Memory shared by all copies of a unit — Two copies of one counter counted each other&#39;s ticks. Memory is scoped by the enclosing occurrence since Oct 14. [evidence: core&#45;ts&#45;v0.1.md §5; status&#45;2026&#45;10&#45;14.md]">
+<polygon fill="#fdecea" stroke="#b42318" points="1479,-1497.21 1347,-1497.21 1347,-1461.21 1479,-1461.21 1479,-1497.21"/>
+<text text-anchor="middle" x="1413" y="-1482.21" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#7a271a">✕ Memory shared by all</text>
+<text text-anchor="middle" x="1413" y="-1471.21" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#7a271a">copies of a unit</text>
+</a>
+</g>
+</g>
+<!-- b_ts&#45;&gt;x_unitstate -->
+<g id="edge36" class="edge">
+<title>b_ts&#45;&gt;x_unitstate</title>
+<path fill="none" stroke="#9ca3af" d="M1490.79,-1598.1C1440.82,-1588.65 1374.94,-1572.54 1359,-1551.21 1349.42,-1538.39 1351.36,-1529.26 1359,-1515.21 1361.74,-1510.17 1365.55,-1505.74 1369.89,-1501.89"/>
+<polygon fill="#9ca3af" stroke="#9ca3af" points="1371.69,-1503.59 1375.64,-1497.31 1368.64,-1499.75 1371.69,-1503.59"/>
+</g>
+<!-- b_ws -->
+<g id="n_b_ws" class="node">
+<title>b_ws</title>
+<g id="a_n_b_ws"><a xlink:title="&#39;Eidola Workspace&#39; page first head (app.ts) — &#160;[evidence: liminal&#45;and&#45;head&#45;v0.1.md; index/artifacts.md]">
+<path fill="#eef2ff" stroke="#4338ca" stroke-dasharray="5,2" d="M1715,-1551.21C1715,-1551.21 1605,-1551.21 1605,-1551.21 1599,-1551.21 1593,-1545.21 1593,-1539.21 1593,-1539.21 1593,-1527.21 1593,-1527.21 1593,-1521.21 1599,-1515.21 1605,-1515.21 1605,-1515.21 1715,-1515.21 1715,-1515.21 1721,-1515.21 1727,-1521.21 1727,-1527.21 1727,-1527.21 1727,-1539.21 1727,-1539.21 1727,-1545.21 1721,-1551.21 1715,-1551.21"/>
+<text text-anchor="middle" x="1660" y="-1536.21" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#312e81">&#39;Eidola Workspace&#39; page</text>
+<text text-anchor="middle" x="1660" y="-1525.21" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#312e81">first head (app.ts)</text>
+</a>
+</g>
+</g>
+<!-- b_ts&#45;&gt;b_ws -->
+<g id="edge37" class="edge">
+<title>b_ts&#45;&gt;b_ws</title>
+<path fill="none" stroke="#9ca3af" d="M1579.19,-1588.2C1594.36,-1578.06 1612.92,-1565.66 1628.43,-1555.3"/>
+<polygon fill="#9ca3af" stroke="#9ca3af" points="1629.96,-1557.22 1634.42,-1551.3 1627.24,-1553.15 1629.96,-1557.22"/>
+</g>
+<!-- x_int&#45;&gt;d_corets -->
+<g id="edge33" class="edge">
+<title>x_int&#45;&gt;d_corets</title>
+<path fill="none" stroke="#b42318" stroke-dasharray="5,2" d="M1464.33,-1514.96C1470.29,-1509.9 1476.03,-1503.9 1480,-1497.21 1488.12,-1483.51 1491.63,-1465.98 1493.11,-1451.77"/>
+<polygon fill="#b42318" stroke="#b42318" points="1495.93,-1451.61 1493.79,-1443.41 1490.35,-1451.16 1495.93,-1451.61"/>
+<text text-anchor="middle" x="1515.5" y="-1477.31" font-family="Helvetica,sans-Serif" font-size="8.00" fill="#b42318">replaced by</text>
+</g>
+<!-- b_oct -->
+<g id="n_b_oct" class="node">
+<title>b_oct</title>
+<g id="a_n_b_oct"><a xlink:title="Tree of Oct 14 graphmap&#45;2026&#45;10&#45;14.zip 67 claims — &#160;[evidence: status&#45;2026&#45;10&#45;14.md, last line]">
+<polygon fill="#e8eefc" stroke="#1d4ed8" stroke-dasharray="5,2" points="1322.5,-798.21 1181.5,-798.21 1181.5,-757.21 1322.5,-757.21 1322.5,-798.21"/>
+<text text-anchor="middle" x="1252" y="-786.21" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#1e3a8a">Tree of Oct 14</text>
+<text text-anchor="middle" x="1252" y="-775.21" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#1e3a8a">graphmap&#45;2026&#45;10&#45;14.zip</text>
+<text text-anchor="middle" x="1252" y="-764.21" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#1e3a8a">67 claims</text>
+</a>
+</g>
+</g>
+<!-- x_gather&#45;&gt;b_oct -->
+<g id="edge63" class="edge">
+<title>x_gather&#45;&gt;b_oct</title>
+<path fill="none" stroke="#b42318" stroke-dasharray="5,2" d="M1388.04,-955.79C1379.65,-928.29 1360.68,-873.94 1332,-835.21 1322.52,-822.4 1309.27,-811.41 1296.27,-802.61"/>
+<polygon fill="#b42318" stroke="#b42318" points="1297.75,-800.23 1289.52,-798.21 1294.7,-804.92 1297.75,-800.23"/>
+<text text-anchor="middle" x="1384.5" y="-861.81" font-family="Helvetica,sans-Serif" font-size="8.00" fill="#b42318">replaced by</text>
+</g>
+<!-- x_drift -->
+<g id="n_x_drift" class="node">
+<title>x_drift</title>
+<g id="a_n_x_drift"><a xlink:title="Oracle left behind: 1,064 disagreements — Six weeks of drift after the gather rule changed. Fixed, and a vector now pins it. [evidence: status&#45;2026&#45;10&#45;14.md]">
+<polygon fill="#fdecea" stroke="#b42318" points="1173.5,-881.71 1056.5,-881.71 1056.5,-845.71 1173.5,-845.71 1173.5,-881.71"/>
+<text text-anchor="middle" x="1115" y="-866.71" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#7a271a">✕ Oracle left behind:</text>
+<text text-anchor="middle" x="1115" y="-855.71" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#7a271a">1,064 disagreements</text>
+</a>
+</g>
+</g>
+<!-- x_gather&#45;&gt;x_drift -->
+<g id="edge62" class="edge">
+<title>x_gather&#45;&gt;x_drift</title>
+<path fill="none" stroke="#9ca3af" d="M1354.79,-956.12C1348.53,-953.42 1342.1,-950.7 1336,-948.21 1279.47,-925.15 1213.96,-900.67 1169.02,-884.22"/>
+<polygon fill="#9ca3af" stroke="#9ca3af" points="1169.68,-881.86 1162.27,-881.76 1168,-886.46 1169.68,-881.86"/>
+</g>
+<!-- d_generated -->
+<g id="n_d_generated" class="node">
+<title>d_generated</title>
+<g id="a_n_d_generated"><a xlink:title="generated&#45;from&#45;core grammar, not dictionary — &#160;[evidence: file]">
+<polygon fill="#ffffff" stroke="#111827" stroke-width="1.8" points="2104.5,-1194.71 1971.5,-1194.71 1971.5,-1158.71 2104.5,-1158.71 2104.5,-1194.71"/>
+<text text-anchor="middle" x="2038" y="-1179.71" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#111827">generated&#45;from&#45;core</text>
+<text text-anchor="middle" x="2038" y="-1168.71" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#111827">grammar, not dictionary</text>
+</a>
+</g>
+</g>
+<!-- x_prims&#45;&gt;d_generated -->
+<g id="edge49" class="edge">
+<title>x_prims&#45;&gt;d_generated</title>
+<path fill="none" stroke="#b42318" stroke-dasharray="5,2" d="M1552.37,-1268.93C1646.5,-1251.25 1852.14,-1212.62 1963.23,-1191.75"/>
+<polygon fill="#b42318" stroke="#b42318" points="1964.05,-1194.45 1971.39,-1190.22 1963.01,-1188.94 1964.05,-1194.45"/>
+<text text-anchor="middle" x="1746.5" y="-1236.81" font-family="Helvetica,sans-Serif" font-size="8.00" fill="#b42318">replaced by</text>
+</g>
+<!-- k_novocab -->
+<g id="n_k_novocab" class="node">
+<title>k_novocab</title>
+<g id="a_n_k_novocab"><a xlink:title="Kernel with no vocabulary: step folds, empty atlas, doors, scoped memory — &#160;[evidence: status&#45;2026&#45;10&#45;14.md]">
+<polygon fill="#e6f6ee" stroke="#15803d" points="1323,-1197.21 1179,-1197.21 1179,-1156.21 1323,-1156.21 1323,-1197.21"/>
+<text text-anchor="middle" x="1251" y="-1185.21" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#14532d">Kernel with no vocabulary:</text>
+<text text-anchor="middle" x="1251" y="-1174.21" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#14532d">step folds, empty atlas,</text>
+<text text-anchor="middle" x="1251" y="-1163.21" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#14532d">doors, scoped memory</text>
+</a>
+</g>
+</g>
+<!-- x_prims&#45;&gt;k_novocab -->
+<g id="edge65" class="edge">
+<title>x_prims&#45;&gt;k_novocab</title>
+<path fill="none" stroke="#b42318" stroke-dasharray="5,2" d="M1467.79,-1261.18C1447.05,-1251.83 1420.05,-1240.83 1395,-1234.21 1368.57,-1227.21 1359.87,-1235.06 1334,-1226.21 1316.9,-1220.36 1299.42,-1210.78 1284.93,-1201.67"/>
+<polygon fill="#b42318" stroke="#b42318" points="1286.32,-1199.24 1278.08,-1197.26 1283.29,-1203.94 1286.32,-1199.24"/>
+<text text-anchor="middle" x="1447.5" y="-1236.81" font-family="Helvetica,sans-Serif" font-size="8.00" fill="#b42318">replaced by</text>
+</g>
+<!-- x_unitstate&#45;&gt;k_novocab -->
+<g id="edge66" class="edge">
+<title>x_unitstate&#45;&gt;k_novocab</title>
+<path fill="none" stroke="#b42318" stroke-dasharray="5,2" d="M1403.83,-1461.19C1376.93,-1411.3 1298.12,-1265.12 1265.45,-1204.51"/>
+<polygon fill="#b42318" stroke="#b42318" points="1267.78,-1202.93 1261.52,-1197.22 1262.85,-1205.59 1267.78,-1202.93"/>
+<text text-anchor="middle" x="1395.5" y="-1350.31" font-family="Helvetica,sans-Serif" font-size="8.00" fill="#b42318">replaced by</text>
+</g>
+<!-- d_liminal -->
+<g id="n_d_liminal" class="node">
+<title>d_liminal</title>
+<g id="a_n_d_liminal"><a xlink:title="liminal&#45;and&#45;head&#45;v0.1 — &#160;[evidence: file]">
+<polygon fill="#ffffff" stroke="#111827" stroke-width="1.8" points="1749,-1443.21 1627,-1443.21 1627,-1407.21 1749,-1407.21 1749,-1443.21"/>
+<text text-anchor="middle" x="1688" y="-1422.71" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#111827">liminal&#45;and&#45;head&#45;v0.1</text>
+</a>
+</g>
+</g>
+<!-- b_ws&#45;&gt;d_liminal -->
+<g id="edge38" class="edge">
+<title>b_ws&#45;&gt;d_liminal</title>
+<path fill="none" stroke="#111827" d="M1664.5,-1515.17C1669.12,-1497.66 1676.37,-1470.23 1681.6,-1450.45"/>
+<polygon fill="#111827" stroke="#111827" points="1684,-1450.94 1683.42,-1443.55 1679.26,-1449.69 1684,-1450.94"/>
+</g>
+<!-- f_eidolahtml -->
+<g id="n_f_eidolahtml" class="node">
+<title>f_eidolahtml</title>
+<g id="a_n_f_eidolahtml"><a xlink:title="eidola.html workstation + AI node — &#160;[evidence: file]">
+<path fill="#eef2ff" stroke="#4338ca" stroke-width="1.8" d="M1935.5,-1370.21C1935.5,-1370.21 1836.5,-1370.21 1836.5,-1370.21 1830.5,-1370.21 1824.5,-1364.21 1824.5,-1358.21 1824.5,-1358.21 1824.5,-1346.21 1824.5,-1346.21 1824.5,-1340.21 1830.5,-1334.21 1836.5,-1334.21 1836.5,-1334.21 1935.5,-1334.21 1935.5,-1334.21 1941.5,-1334.21 1947.5,-1340.21 1947.5,-1346.21 1947.5,-1346.21 1947.5,-1358.21 1947.5,-1358.21 1947.5,-1364.21 1941.5,-1370.21 1935.5,-1370.21"/>
+<text text-anchor="middle" x="1886" y="-1355.21" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#312e81">eidola.html</text>
+<text text-anchor="middle" x="1886" y="-1344.21" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#312e81">workstation + AI node</text>
+</a>
+</g>
+</g>
+<!-- b_ws&#45;&gt;f_eidolahtml -->
+<g id="edge46" class="edge">
+<title>b_ws&#45;&gt;f_eidolahtml</title>
+<path fill="none" stroke="#9ca3af" d="M1681.67,-1515.04C1723.1,-1482.23 1813.43,-1410.68 1858.83,-1374.73"/>
+<polygon fill="#9ca3af" stroke="#9ca3af" points="1860.43,-1376.58 1864.4,-1370.32 1857.39,-1372.74 1860.43,-1376.58"/>
+</g>
+<!-- x_workstation -->
+<g id="n_x_workstation" class="node">
+<title>x_workstation</title>
+<g id="a_n_x_workstation"><a xlink:title="Workstation as a separate head — Retired to head/legacy. `view inspect` and `dump` in the base replace it. [evidence: eidola&#45;tiers.md; status&#45;2026&#45;10&#45;14.md]">
+<polygon fill="#fdecea" stroke="#b42318" points="1881,-992.21 1773,-992.21 1773,-956.21 1881,-956.21 1881,-992.21"/>
+<text text-anchor="middle" x="1827" y="-977.21" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#7a271a">✕ Workstation as a</text>
+<text text-anchor="middle" x="1827" y="-966.21" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#7a271a">separate head</text>
+</a>
+</g>
+</g>
+<!-- b_ws&#45;&gt;x_workstation -->
+<g id="edge54" class="edge">
+<title>b_ws&#45;&gt;x_workstation</title>
+<path fill="none" stroke="#9ca3af" d="M1592.73,-1524.02C1568.83,-1521.16 1541.72,-1517.98 1517,-1515.21 1498.01,-1513.08 1358.78,-1511.4 1346,-1497.21 1327.12,-1476.23 1296.5,-1444.11 1353,-1334.21 1376.71,-1288.09 1401.24,-1290.53 1444,-1261.21 1457.14,-1252.2 1461.75,-1252.05 1475,-1243.21 1601.63,-1158.71 1743.17,-1044.42 1800.63,-997.11"/>
+<polygon fill="#9ca3af" stroke="#9ca3af" points="1802.41,-998.82 1806.25,-992.47 1799.29,-995.03 1802.41,-998.82"/>
+</g>
+<!-- d_liminal&#45;&gt;d_001 -->
+<g id="edge41" class="edge">
+<title>d_liminal&#45;&gt;d_001</title>
+<path fill="none" stroke="#9ca3af" d="M1749.2,-1423.66C1853.54,-1422.25 2061.39,-1417.2 2132,-1399.21 2214.96,-1378.07 2303.57,-1329.02 2350.09,-1300.94"/>
+<polygon fill="#9ca3af" stroke="#9ca3af" points="2351.39,-1303.01 2356.1,-1297.28 2348.85,-1298.83 2351.39,-1303.01"/>
+</g>
+<!-- x_parenthash&#45;&gt;d_liminal -->
+<g id="edge40" class="edge">
+<title>x_parenthash&#45;&gt;d_liminal</title>
+<path fill="none" stroke="#b42318" stroke-dasharray="5,2" d="M1628.94,-2325.18C1616.61,-2307.37 1600,-2278.1 1600,-2249.71 1600,-2249.71 1600,-2249.71 1600,-1904.71 1600,-1797.15 1595.88,-1763.84 1641,-1666.21 1668.93,-1605.77 1714.31,-1613.8 1737,-1551.21 1749.85,-1515.75 1726.89,-1475.18 1708.25,-1450.13"/>
+<polygon fill="#b42318" stroke="#b42318" points="1710.23,-1448.12 1703.14,-1443.49 1705.8,-1451.54 1710.23,-1448.12"/>
+<text text-anchor="middle" x="1624.5" y="-1903.81" font-family="Helvetica,sans-Serif" font-size="8.00" fill="#b42318">replaced by</text>
+</g>
+<!-- b_001 -->
+<g id="n_b_001" class="node">
+<title>b_001</title>
+<g id="a_n_b_001"><a xlink:title="eidola&#45;001 head eidola.ts, ~600 lines — &#160;[evidence: eidola&#45;001.md §5]">
+<polygon fill="#e8eefc" stroke="#1d4ed8" stroke-dasharray="5,2" points="2440.5,-1194.71 2325.5,-1194.71 2325.5,-1158.71 2440.5,-1158.71 2440.5,-1194.71"/>
+<text text-anchor="middle" x="2383" y="-1179.71" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#1e3a8a">eidola&#45;001 head</text>
+<text text-anchor="middle" x="2383" y="-1168.71" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#1e3a8a">eidola.ts, ~600 lines</text>
+</a>
+</g>
+</g>
+<!-- d_001&#45;&gt;b_001 -->
+<g id="edge43" class="edge">
+<title>d_001&#45;&gt;b_001</title>
+<path fill="none" stroke="#9ca3af" d="M2383,-1261.16C2383,-1244.99 2383,-1220.51 2383,-1202.24"/>
+<polygon fill="#9ca3af" stroke="#9ca3af" points="2385.45,-1201.84 2383,-1194.84 2380.55,-1201.84 2385.45,-1201.84"/>
+</g>
+<!-- x_coords -->
+<g id="n_x_coords" class="node">
+<title>x_coords</title>
+<g id="a_n_x_coords"><a xlink:title="A1 / B3 coordinate grid — Panes are named from what they are (number1, clock1). No document records the change. [evidence: inferred: eidola&#45;001.md §1 against the v0.2 page]">
+<polygon fill="#fdecea" stroke="#b42318" points="2578.5,-1138.21 2441.5,-1138.21 2441.5,-1102.21 2578.5,-1102.21 2578.5,-1138.21"/>
+<text text-anchor="middle" x="2510" y="-1117.71" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#7a271a">✕ A1 / B3 coordinate grid</text>
+</a>
+</g>
+</g>
+<!-- d_001&#45;&gt;x_coords -->
+<g id="edge44" class="edge">
+<title>d_001&#45;&gt;x_coords</title>
+<path fill="none" stroke="#9ca3af" d="M2413.24,-1261C2426.47,-1252.12 2441.19,-1240.2 2451,-1226.21 2469.71,-1199.5 2455.71,-1183.86 2473,-1156.21 2475.77,-1151.77 2479.24,-1147.52 2482.93,-1143.6"/>
+<polygon fill="#9ca3af" stroke="#9ca3af" points="2484.83,-1145.16 2488.06,-1138.48 2481.37,-1141.69 2484.83,-1145.16"/>
+</g>
+<!-- k_limroot -->
+<g id="n_k_limroot" class="node">
+<title>k_limroot</title>
+<g id="a_n_k_limroot"><a xlink:title="Always&#45;liminal root — The top surface is still a declared workspace. [evidence: eidola&#45;001.md §5; status&#45;2026&#45;10&#45;14.md]">
+<polygon fill="#fff4e0" stroke="#b25e09" points="2631.5,-1194.71 2482.5,-1194.71 2482.5,-1158.71 2631.5,-1158.71 2631.5,-1194.71"/>
+<text text-anchor="middle" x="2557" y="-1174.21" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#7a4105">parked: Always&#45;liminal root</text>
+</a>
+</g>
+</g>
+<!-- d_001&#45;&gt;k_limroot -->
+<g id="edge45" class="edge">
+<title>d_001&#45;&gt;k_limroot</title>
+<path fill="none" stroke="#9ca3af" d="M2416.16,-1266.71C2432.25,-1260.6 2451.59,-1252.44 2468,-1243.21 2490.53,-1230.53 2514.01,-1213.05 2531.18,-1199.33"/>
+<polygon fill="#9ca3af" stroke="#9ca3af" points="2532.85,-1201.14 2536.76,-1194.84 2529.77,-1197.32 2532.85,-1201.14"/>
+</g>
+<!-- d_tiers -->
+<g id="n_d_tiers" class="node">
+<title>d_tiers</title>
+<g id="a_n_d_tiers"><a xlink:title="eidola&#45;tiers — &#160;[evidence: file]">
+<polygon fill="#ffffff" stroke="#111827" stroke-width="1.8" points="2073,-1084.21 2003,-1084.21 2003,-1048.21 2073,-1048.21 2073,-1084.21"/>
+<text text-anchor="middle" x="2038" y="-1063.71" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#111827">eidola&#45;tiers</text>
+</a>
+</g>
+</g>
+<!-- b_001&#45;&gt;d_tiers -->
+<g id="edge51" class="edge">
+<title>b_001&#45;&gt;d_tiers</title>
+<path fill="none" stroke="#9ca3af" d="M2328.71,-1158.63C2259.83,-1136.97 2142.49,-1100.07 2080.03,-1080.42"/>
+<polygon fill="#9ca3af" stroke="#9ca3af" points="2080.47,-1077.99 2073.05,-1078.23 2079,-1082.67 2080.47,-1077.99"/>
+</g>
+<!-- b_001&#45;&gt;b_oct -->
+<g id="edge59" class="edge">
+<title>b_001&#45;&gt;b_oct</title>
+<path fill="none" stroke="#9ca3af" d="M2440.51,-1162.71C2451.28,-1160.43 2462.47,-1158.16 2473,-1156.21 2562.31,-1139.62 2657,-1158.05 2657,-1067.21 2657,-1067.21 2657,-1067.21 2657,-862.71 2657,-789.51 2571.48,-826.47 2499,-816.21 2271.76,-784.02 1566.15,-779.42 1329.94,-778.8"/>
+<polygon fill="#9ca3af" stroke="#9ca3af" points="1329.76,-776.35 1322.75,-778.78 1329.74,-781.25 1329.76,-776.35"/>
+</g>
+<!-- x_coords&#45;&gt;b_oct -->
+<g id="edge73" class="edge">
+<title>x_coords&#45;&gt;b_oct</title>
+<path fill="none" stroke="#b42318" stroke-dasharray="5,2" d="M2525.39,-1102.2C2539.1,-1085.25 2557,-1057.81 2557,-1030.21 2557,-1030.21 2557,-1030.21 2557,-862.71 2557,-846.77 2548.28,-842.27 2534,-835.21 2426.57,-782.09 1594.11,-778.35 1331.26,-778.51"/>
+<polygon fill="#b42318" stroke="#b42318" points="1330.89,-775.71 1322.9,-778.51 1330.9,-781.31 1330.89,-775.71"/>
+<text text-anchor="middle" x="2591.5" y="-972.31" font-family="Helvetica,sans-Serif" font-size="8.00" fill="#b42318">names from kind</text>
+</g>
+<!-- d_ainode -->
+<g id="n_d_ainode" class="node">
+<title>d_ainode</title>
+<g id="a_n_d_ainode"><a xlink:title="the&#45;ai&#45;node — &#160;[evidence: file]">
+<polygon fill="#ffffff" stroke="#111827" stroke-width="1.8" points="1972.5,-992.21 1901.5,-992.21 1901.5,-956.21 1972.5,-956.21 1972.5,-992.21"/>
+<text text-anchor="middle" x="1937" y="-971.71" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#111827">the&#45;ai&#45;node</text>
+</a>
+</g>
+</g>
+<!-- x_coreai -->
+<g id="n_x_coreai" class="node">
+<title>x_coreai</title>
+<g id="a_n_x_coreai"><a xlink:title="`core.ai` source + head service — Lives only in the hand&#45;patched page. The base uses three ordinary units instead: ask, reply, context. [evidence: the&#45;ai&#45;node.md, Status; status&#45;2026&#45;10&#45;14.md]">
+<polygon fill="#fdecea" stroke="#b42318" points="1940,-881.71 1824,-881.71 1824,-845.71 1940,-845.71 1940,-881.71"/>
+<text text-anchor="middle" x="1882" y="-866.71" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#7a271a">✕ `core.ai` source +</text>
+<text text-anchor="middle" x="1882" y="-855.71" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#7a271a">head service</text>
+</a>
+</g>
+</g>
+<!-- d_ainode&#45;&gt;x_coreai -->
+<g id="edge48" class="edge">
+<title>d_ainode&#45;&gt;x_coreai</title>
+<path fill="none" stroke="#9ca3af" d="M1928.16,-955.77C1918.85,-937.4 1904.12,-908.34 1893.81,-888.01"/>
+<polygon fill="#9ca3af" stroke="#9ca3af" points="1895.98,-886.87 1890.63,-881.74 1891.61,-889.09 1895.98,-886.87"/>
+</g>
+<!-- x_freeze2 -->
+<g id="n_x_freeze2" class="node">
+<title>x_freeze2</title>
+<g id="a_n_x_freeze2"><a xlink:title="AI context describing its own loop — The August freeze again, arriving by reflection instead of by wire. [evidence: status&#45;2026&#45;10&#45;14.md]">
+<polygon fill="#fdecea" stroke="#b42318" points="1322.5,-881.71 1193.5,-881.71 1193.5,-845.71 1322.5,-845.71 1322.5,-881.71"/>
+<text text-anchor="middle" x="1258" y="-866.71" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#7a271a">✕ AI context describing</text>
+<text text-anchor="middle" x="1258" y="-855.71" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#7a271a">its own loop</text>
+</a>
+</g>
+</g>
+<!-- d_ainode&#45;&gt;x_freeze2 -->
+<g id="edge71" class="edge">
+<title>d_ainode&#45;&gt;x_freeze2</title>
+<path fill="none" stroke="#9ca3af" d="M1909.53,-956.1C1903.6,-953.04 1897.24,-950.19 1891,-948.21 1661.54,-875.18 1590.7,-922.67 1353,-884.21 1345.43,-882.98 1337.54,-881.57 1329.7,-880.09"/>
+<polygon fill="#9ca3af" stroke="#9ca3af" points="1329.85,-877.62 1322.51,-878.71 1328.92,-882.44 1329.85,-877.62"/>
+</g>
+<!-- f_eidolahtml&#45;&gt;d_ainode -->
+<g id="edge47" class="edge">
+<title>f_eidolahtml&#45;&gt;d_ainode</title>
+<path fill="none" stroke="#111827" d="M1892.31,-1334.09C1899.71,-1312.43 1911,-1273.83 1911,-1239.71 1911,-1239.71 1911,-1239.71 1911,-1065.21 1911,-1042.09 1919.01,-1016.9 1926.14,-999.06"/>
+<polygon fill="#111827" stroke="#111827" points="1928.5,-999.78 1928.92,-992.37 1923.97,-997.9 1928.5,-999.78"/>
+</g>
+<!-- x_coreai&#45;&gt;b_oct -->
+<g id="edge70" class="edge">
+<title>x_coreai&#45;&gt;b_oct</title>
+<path fill="none" stroke="#b42318" stroke-dasharray="5,2" d="M1823.81,-852.13C1766.89,-842.02 1677.68,-826.79 1600,-816.21 1507.82,-803.65 1401.43,-792.7 1330.8,-785.92"/>
+<polygon fill="#b42318" stroke="#b42318" points="1331.02,-783.13 1322.79,-785.16 1330.49,-788.71 1331.02,-783.13"/>
+<text text-anchor="middle" x="1701" y="-818.81" font-family="Helvetica,sans-Serif" font-size="8.00" fill="#b42318">ask / reply / context</text>
+</g>
+<!-- d_generated&#45;&gt;d_tiers -->
+<g id="edge50" class="edge">
+<title>d_generated&#45;&gt;d_tiers</title>
+<path fill="none" stroke="#9ca3af" d="M2038,-1158.27C2038,-1140.13 2038,-1111.6 2038,-1091.31"/>
+<polygon fill="#9ca3af" stroke="#9ca3af" points="2040.45,-1091.24 2038,-1084.24 2035.55,-1091.24 2040.45,-1091.24"/>
+</g>
+<!-- c_aug28 -->
+<g id="n_c_aug28" class="node">
+<title>c_aug28</title>
+<g id="a_n_c_aug28"><a xlink:title="Aug 28 session: oracle separated, year&#45;one plan — &#160;[evidence: index/chats.md]">
+<polygon fill="#f5f3ff" stroke="#6d28d9" stroke-dasharray="5,2" points="2248.5,-884.21 2155.5,-884.21 2155.5,-843.21 2254.5,-843.21 2254.5,-878.21 2248.5,-884.21"/>
+<polyline fill="none" stroke="#6d28d9" stroke-dasharray="5,2" points="2248.5,-884.21 2248.5,-878.21 "/>
+<polyline fill="none" stroke="#6d28d9" stroke-dasharray="5,2" points="2254.5,-878.21 2248.5,-878.21 "/>
+<text text-anchor="middle" x="2205" y="-872.21" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#4c1d95">Aug 28 session:</text>
+<text text-anchor="middle" x="2205" y="-861.21" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#4c1d95">oracle separated,</text>
+<text text-anchor="middle" x="2205" y="-850.21" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#4c1d95">year&#45;one plan</text>
+</a>
+</g>
+</g>
+<!-- d_generated&#45;&gt;c_aug28 -->
+<g id="edge57" class="edge">
+<title>d_generated&#45;&gt;c_aug28</title>
+<path fill="none" stroke="#9ca3af" d="M2091.05,-1158.65C2148.67,-1136.95 2237.73,-1093.35 2277,-1021.21 2292.51,-992.71 2288.3,-978.62 2277,-948.21 2268.49,-925.31 2250.58,-904.5 2234.76,-889.38"/>
+<polygon fill="#9ca3af" stroke="#9ca3af" points="2236.28,-887.45 2229.48,-884.48 2232.94,-891.04 2236.28,-887.45"/>
+</g>
+<!-- x_tiernames -->
+<g id="n_x_tiernames" class="node">
+<title>x_tiernames</title>
+<g id="a_n_x_tiernames"><a xlink:title="Names: eidola&#45;base / &#45;workstation / &#45;home — Replaced by core / base / home. &#39;Horizon&#39; names only the layout. [evidence: eidola&#45;tiers.md; status&#45;2026&#45;10&#45;14.md]">
+<polygon fill="#fdecea" stroke="#b42318" points="2074.5,-938.21 1945.5,-938.21 1945.5,-902.21 2074.5,-902.21 2074.5,-938.21"/>
+<text text-anchor="middle" x="2010" y="-923.21" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#7a271a">✕ Names: eidola&#45;base /</text>
+<text text-anchor="middle" x="2010" y="-912.21" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#7a271a">&#45;workstation / &#45;home</text>
+</a>
+</g>
+</g>
+<!-- d_tiers&#45;&gt;x_tiernames -->
+<g id="edge52" class="edge">
+<title>d_tiers&#45;&gt;x_tiernames</title>
+<path fill="none" stroke="#9ca3af" d="M2034.68,-1048.12C2029.71,-1022.57 2020.33,-974.31 2014.67,-945.22"/>
+<polygon fill="#9ca3af" stroke="#9ca3af" points="2017.06,-944.67 2013.32,-938.27 2012.25,-945.61 2017.06,-944.67"/>
+</g>
+<!-- d_tiers&#45;&gt;x_workstation -->
+<g id="edge53" class="edge">
+<title>d_tiers&#45;&gt;x_workstation</title>
+<path fill="none" stroke="#9ca3af" d="M2002.89,-1057.99C1972.56,-1050.98 1928.04,-1038.81 1892,-1021.21 1878.46,-1014.59 1864.67,-1005.27 1853.29,-996.75"/>
+<polygon fill="#9ca3af" stroke="#9ca3af" points="1854.62,-994.68 1847.57,-992.38 1851.65,-998.58 1854.62,-994.68"/>
+</g>
+<!-- d_coreimpl -->
+<g id="n_d_coreimpl" class="node">
+<title>d_coreimpl</title>
+<g id="a_n_d_coreimpl"><a xlink:title="core&#45;implementations — &#160;[evidence: file]">
+<polygon fill="#ffffff" stroke="#111827" stroke-width="1.8" points="2266.5,-992.21 2143.5,-992.21 2143.5,-956.21 2266.5,-956.21 2266.5,-992.21"/>
+<text text-anchor="middle" x="2205" y="-971.71" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#111827">core&#45;implementations</text>
+</a>
+</g>
+</g>
+<!-- d_tiers&#45;&gt;d_coreimpl -->
+<g id="edge55" class="edge">
+<title>d_tiers&#45;&gt;d_coreimpl</title>
+<path fill="none" stroke="#9ca3af" d="M2073.33,-1049.92C2091.18,-1041.89 2113.02,-1031.57 2132,-1021.21 2145.9,-1013.61 2160.76,-1004.45 2173.43,-996.3"/>
+<polygon fill="#9ca3af" stroke="#9ca3af" points="2174.91,-998.26 2179.46,-992.4 2172.25,-994.15 2174.91,-998.26"/>
+</g>
+<!-- d_status -->
+<g id="n_d_status" class="node">
+<title>d_status</title>
+<g id="a_n_d_status"><a xlink:title="status&#45;2026&#45;10&#45;14 — &#160;[evidence: file]">
+<polygon fill="#ffffff" stroke="#111827" stroke-width="1.8" points="1323,-701.21 1219,-701.21 1219,-665.21 1323,-665.21 1323,-701.21"/>
+<text text-anchor="middle" x="1271" y="-680.71" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#111827">status&#45;2026&#45;10&#45;14</text>
+</a>
+</g>
+</g>
+<!-- x_tiernames&#45;&gt;d_status -->
+<g id="edge69" class="edge">
+<title>x_tiernames&#45;&gt;d_status</title>
+<path fill="none" stroke="#b42318" stroke-dasharray="5,2" d="M2002.5,-902.14C1993.1,-882.81 1975.11,-851.82 1950,-835.21 1751.69,-703.95 1456.69,-685.28 1331.1,-683.65"/>
+<polygon fill="#b42318" stroke="#b42318" points="1331.11,-680.85 1323.08,-683.57 1331.05,-686.45 1331.11,-680.85"/>
+<text text-anchor="middle" x="1966.5" y="-818.81" font-family="Helvetica,sans-Serif" font-size="8.00" fill="#b42318">core / base / home</text>
+</g>
+<!-- x_workstation&#45;&gt;b_oct -->
+<g id="edge68" class="edge">
+<title>x_workstation&#45;&gt;b_oct</title>
+<path fill="none" stroke="#b42318" stroke-dasharray="5,2" d="M1783.4,-956.12C1776.27,-953.41 1768.94,-950.69 1762,-948.21 1605.71,-892.21 1420.3,-832.17 1321.76,-800.76"/>
+<polygon fill="#b42318" stroke="#b42318" points="1322.42,-798.03 1313.94,-798.27 1320.72,-803.37 1322.42,-798.03"/>
+<text text-anchor="middle" x="1601" y="-861.81" font-family="Helvetica,sans-Serif" font-size="8.00" fill="#b42318">view inspect</text>
+</g>
+<!-- d_coreimpl&#45;&gt;c_aug28 -->
+<g id="edge56" class="edge">
+<title>d_coreimpl&#45;&gt;c_aug28</title>
+<path fill="none" stroke="#9ca3af" d="M2205,-955.77C2205,-938.38 2205,-911.43 2205,-891.35"/>
+<polygon fill="#9ca3af" stroke="#9ca3af" points="2207.45,-891.3 2205,-884.3 2202.55,-891.3 2207.45,-891.3"/>
+</g>
+<!-- c_aug28&#45;&gt;b_oct -->
+<g id="edge58" class="edge">
+<title>c_aug28&#45;&gt;b_oct</title>
+<path fill="none" stroke="#9ca3af" d="M2159.28,-843.12C2150.38,-839.98 2141,-837.14 2132,-835.21 2062.34,-820.26 2043.11,-829.72 1972,-825.21 1738.28,-810.35 1461.91,-792.39 1329.85,-783.79"/>
+<polygon fill="#9ca3af" stroke="#9ca3af" points="1329.66,-781.32 1322.51,-783.31 1329.34,-786.21 1329.66,-781.32"/>
+</g>
+<!-- b_oct&#45;&gt;d_status -->
+<g id="edge60" class="edge">
+<title>b_oct&#45;&gt;d_status</title>
+<path fill="none" stroke="#111827" d="M1256.03,-757.09C1258.95,-742.87 1262.92,-723.56 1266.03,-708.38"/>
+<polygon fill="#111827" stroke="#111827" points="1268.48,-708.66 1267.49,-701.31 1263.68,-707.67 1268.48,-708.66"/>
+</g>
+<!-- a_base -->
+<g id="n_a_base" class="node">
+<title>a_base</title>
+<g id="a_n_a_base"><a xlink:title="&#39;Eidola · base&#39; page + &#39;Inside Eidola base&#39; + &#39;little universe&#39; doc — &#160;[evidence: index/artifacts.md]">
+<path fill="#eef2ff" stroke="#4338ca" stroke-dasharray="5,2" d="M1186.5,-703.71C1186.5,-703.71 1089.5,-703.71 1089.5,-703.71 1083.5,-703.71 1077.5,-697.71 1077.5,-691.71 1077.5,-691.71 1077.5,-674.71 1077.5,-674.71 1077.5,-668.71 1083.5,-662.71 1089.5,-662.71 1089.5,-662.71 1186.5,-662.71 1186.5,-662.71 1192.5,-662.71 1198.5,-668.71 1198.5,-674.71 1198.5,-674.71 1198.5,-691.71 1198.5,-691.71 1198.5,-697.71 1192.5,-703.71 1186.5,-703.71"/>
+<text text-anchor="middle" x="1138" y="-691.71" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#312e81">&#39;Eidola · base&#39; page +</text>
+<text text-anchor="middle" x="1138" y="-680.71" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#312e81">&#39;Inside Eidola base&#39; +</text>
+<text text-anchor="middle" x="1138" y="-669.71" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#312e81">&#39;little universe&#39; doc</text>
+</a>
+</g>
+</g>
+<!-- b_oct&#45;&gt;a_base -->
+<g id="edge61" class="edge">
+<title>b_oct&#45;&gt;a_base</title>
+<path fill="none" stroke="#9ca3af" d="M1227.82,-757.09C1210.29,-742.86 1186.47,-723.54 1167.77,-708.36"/>
+<polygon fill="#9ca3af" stroke="#9ca3af" points="1169.12,-706.3 1162.14,-703.79 1166.03,-710.11 1169.12,-706.3"/>
+</g>
+<!-- b_alpha -->
+<g id="n_b_alpha" class="node">
+<title>b_alpha</title>
+<g id="a_n_b_alpha"><a xlink:title="eidola&#45;alpha&#45;0.1.zip 72 claims — &#160;[evidence: hard&#45;look&#45;2026&#45;11&#45;13.md]">
+<polygon fill="#e8eefc" stroke="#1d4ed8" stroke-dasharray="5,2" points="428.5,-701.21 317.5,-701.21 317.5,-665.21 428.5,-665.21 428.5,-701.21"/>
+<text text-anchor="middle" x="373" y="-686.21" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#1e3a8a">eidola&#45;alpha&#45;0.1.zip</text>
+<text text-anchor="middle" x="373" y="-675.21" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#1e3a8a">72 claims</text>
+</a>
+</g>
+</g>
+<!-- b_oct&#45;&gt;b_alpha -->
+<g id="edge74" class="edge">
+<title>b_oct&#45;&gt;b_alpha</title>
+<path fill="none" stroke="#9ca3af" d="M1181.18,-769.25C1013.68,-751.63 595.29,-707.6 435.96,-690.83"/>
+<polygon fill="#9ca3af" stroke="#9ca3af" points="435.79,-688.35 428.57,-690.05 435.28,-693.22 435.79,-688.35"/>
+</g>
+<!-- g_base -->
+<g id="n_g_base" class="node">
+<title>g_base</title>
+<g id="a_n_g_base"><a xlink:title="Grok: branch base&#45;v0.2&#45;dev off ca3c530; patches, audit scripts — &#160;[evidence: base&#45;v0.2&#45;reaudit.pdf §0, §6]">
+<polygon fill="#fbe9e2" stroke="#993c1d" stroke-dasharray="5,2" points="1152.5,-427.28 1003.5,-427.28 1003.5,-386.28 1152.5,-386.28 1152.5,-427.28"/>
+<text text-anchor="middle" x="1078" y="-415.28" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#712b13">Grok: branch base&#45;v0.2&#45;dev</text>
+<text text-anchor="middle" x="1078" y="-404.28" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#712b13">off ca3c530; patches,</text>
+<text text-anchor="middle" x="1078" y="-393.28" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#712b13">audit scripts</text>
+</a>
+</g>
+</g>
+<!-- b_oct&#45;&gt;g_base -->
+<g id="edge82" class="edge">
+<title>b_oct&#45;&gt;g_base</title>
+<path fill="none" stroke="#9ca3af" d="M1181.39,-773.28C1121.76,-766.13 1046,-745.07 1046,-684.21 1046,-684.21 1046,-684.21 1046,-511.49 1046,-484.24 1056.22,-454.67 1065.1,-434.11"/>
+<polygon fill="#9ca3af" stroke="#9ca3af" points="1067.44,-434.88 1068.05,-427.49 1062.96,-432.89 1067.44,-434.88"/>
+</g>
+<!-- x_drift&#45;&gt;b_oct -->
+<g id="edge64" class="edge">
+<title>x_drift&#45;&gt;b_oct</title>
+<path fill="none" stroke="#b42318" stroke-dasharray="5,2" d="M1143.05,-845.5C1163.26,-833.12 1190.77,-816.25 1213.1,-802.56"/>
+<polygon fill="#b42318" stroke="#b42318" points="1214.79,-804.81 1220.15,-798.24 1211.86,-800.03 1214.79,-804.81"/>
+<text text-anchor="middle" x="1212.5" y="-818.81" font-family="Helvetica,sans-Serif" font-size="8.00" fill="#b42318">replaced by</text>
+</g>
+<!-- k_novocab&#45;&gt;b_oct -->
+<g id="edge67" class="edge">
+<title>k_novocab&#45;&gt;b_oct</title>
+<path fill="none" stroke="#9ca3af" d="M1178.77,-1169.09C1115.98,-1158.89 1035,-1132.99 1035,-1067.21 1035,-1067.21 1035,-1067.21 1035,-862.71 1035,-849.54 1036.18,-843.97 1046,-835.21 1081.11,-803.85 1132.05,-789.7 1174.49,-783.4"/>
+<polygon fill="#9ca3af" stroke="#9ca3af" points="1174.9,-785.81 1181.49,-782.42 1174.22,-780.96 1174.9,-785.81"/>
+</g>
+<!-- x_freeze2&#45;&gt;b_oct -->
+<g id="edge72" class="edge">
+<title>x_freeze2&#45;&gt;b_oct</title>
+<path fill="none" stroke="#b42318" stroke-dasharray="5,2" d="M1256.76,-845.3C1255.96,-834.11 1254.9,-819.31 1253.99,-806.51"/>
+<polygon fill="#b42318" stroke="#b42318" points="1256.77,-806.22 1253.41,-798.44 1251.19,-806.62 1256.77,-806.22"/>
+<text text-anchor="middle" x="1280.5" y="-818.81" font-family="Helvetica,sans-Serif" font-size="8.00" fill="#b42318">replaced by</text>
+</g>
+<!-- d_hard -->
+<g id="n_d_hard" class="node">
+<title>d_hard</title>
+<g id="a_n_d_hard"><a xlink:title="hard&#45;look eight findings — &#160;[evidence: file]">
+<polygon fill="#ffffff" stroke="#111827" stroke-width="1.8" points="427.5,-625.71 346.5,-625.71 346.5,-589.71 427.5,-589.71 427.5,-625.71"/>
+<text text-anchor="middle" x="387" y="-610.71" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#111827">hard&#45;look</text>
+<text text-anchor="middle" x="387" y="-599.71" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#111827">eight findings</text>
+</a>
+</g>
+</g>
+<!-- b_alpha&#45;&gt;d_hard -->
+<g id="edge75" class="edge">
+<title>b_alpha&#45;&gt;d_hard</title>
+<path fill="none" stroke="#111827" d="M376.25,-665.16C378.07,-655.58 380.38,-643.47 382.39,-632.92"/>
+<polygon fill="#111827" stroke="#111827" points="384.82,-633.25 383.72,-625.91 380.01,-632.33 384.82,-633.25"/>
+</g>
+<!-- x_fourhop -->
+<g id="n_x_fourhop" class="node">
+<title>x_fourhop</title>
+<g id="a_n_x_fourhop"><a xlink:title="Frame routes: four hops, two different trees — Replaced in 0.1a by one exact atlas. Still present in Grok&#39;s page. [evidence: hard&#45;look&#45;2026&#45;11&#45;13.md, finding 4]">
+<polygon fill="#fdecea" stroke="#b42318" points="341.5,-530.49 196.5,-530.49 196.5,-494.49 341.5,-494.49 341.5,-530.49"/>
+<text text-anchor="middle" x="269" y="-515.49" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#7a271a">✕ Frame routes: four hops,</text>
+<text text-anchor="middle" x="269" y="-504.49" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#7a271a">two different trees</text>
+</a>
+</g>
+</g>
+<!-- d_hard&#45;&gt;x_fourhop -->
+<g id="edge77" class="edge">
+<title>d_hard&#45;&gt;x_fourhop</title>
+<path fill="none" stroke="#9ca3af" d="M365.36,-589.61C346.02,-574.33 317.58,-551.87 296.61,-535.3"/>
+<polygon fill="#9ca3af" stroke="#9ca3af" points="297.92,-533.21 290.91,-530.8 294.88,-537.06 297.92,-533.21"/>
+</g>
+<!-- d_mvp -->
+<g id="n_d_mvp" class="node">
+<title>d_mvp</title>
+<g id="a_n_d_mvp"><a xlink:title="mvp&#45;plan — &#160;[evidence: file]">
+<polygon fill="#ffffff" stroke="#111827" stroke-width="1.8" points="422.5,-530.49 361.5,-530.49 361.5,-494.49 422.5,-494.49 422.5,-530.49"/>
+<text text-anchor="middle" x="392" y="-509.99" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#111827">mvp&#45;plan</text>
+</a>
+</g>
+</g>
+<!-- d_hard&#45;&gt;d_mvp -->
+<g id="edge76" class="edge">
+<title>d_hard&#45;&gt;d_mvp</title>
+<path fill="none" stroke="#9ca3af" d="M387.92,-589.61C388.69,-575.12 389.82,-554.15 390.69,-537.9"/>
+<polygon fill="#9ca3af" stroke="#9ca3af" points="393.14,-537.92 391.07,-530.8 388.25,-537.66 393.14,-537.92"/>
+</g>
+<!-- d_compare -->
+<g id="n_d_compare" class="node">
+<title>d_compare</title>
+<g id="a_n_d_compare"><a xlink:title="v0.2 against our line — &#160;[evidence: file]">
+<polygon fill="#ffffff" stroke="#111827" stroke-width="1.8" points="1084,-142.64 970,-142.64 970,-106.64 1084,-106.64 1084,-142.64"/>
+<text text-anchor="middle" x="1027" y="-122.14" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#111827">v0.2 against our line</text>
+</a>
+</g>
+</g>
+<!-- d_hard&#45;&gt;d_compare -->
+<g id="edge89" class="edge">
+<title>d_hard&#45;&gt;d_compare</title>
+<path fill="none" stroke="#9ca3af" d="M427.72,-606.18C551.42,-604.23 916.84,-595.71 958,-562.71 975.84,-548.4 973,-536.36 973,-513.49 973,-513.49 973,-513.49 973,-221.35 973,-193.52 990.54,-166.32 1005.63,-148.07"/>
+<polygon fill="#9ca3af" stroke="#9ca3af" points="1007.53,-149.62 1010.21,-142.71 1003.8,-146.44 1007.53,-149.62"/>
+</g>
+<!-- t_tag -->
+<g id="n_t_tag" class="node">
+<title>t_tag</title>
+<g id="a_n_t_tag"><a xlink:title="Hash tag still says &#39;graphmap&#39; — &#160;[evidence: hard&#45;look finding 6]">
+<ellipse fill="#fff8db" stroke="#a16207" cx="526" cy="-512.49" rx="74.49" ry="21.43"/>
+<text text-anchor="middle" x="526" y="-515.49" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#713f12">Hash tag still says</text>
+<text text-anchor="middle" x="526" y="-504.49" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#713f12">&#39;graphmap&#39;</text>
+</a>
+</g>
+</g>
+<!-- d_hard&#45;&gt;t_tag -->
+<g id="edge101" class="edge">
+<title>d_hard&#45;&gt;t_tag</title>
+<path fill="none" stroke="#ca8a04" stroke-dasharray="5,2" d="M412.49,-589.61C435.03,-574.5 468.05,-552.35 492.68,-535.84"/>
+<polygon fill="#ca8a04" stroke="#ca8a04" points="493.98,-537.49 497.8,-532.4 491.65,-534 493.98,-537.49"/>
+</g>
+<!-- b_01a -->
+<g id="n_b_01a" class="node">
+<title>b_01a</title>
+<g id="a_n_b_01a"><a xlink:title="0.1a: self&#45;test, seams, exact atlas, guarded host 107 claims — &#160;[evidence: mvp&#45;plan&#45;2026&#45;11&#45;13.md]">
+<polygon fill="#e8eefc" stroke="#1d4ed8" stroke-dasharray="5,2" points="427,-427.28 289,-427.28 289,-386.28 427,-386.28 427,-427.28"/>
+<text text-anchor="middle" x="358" y="-415.28" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#1e3a8a">0.1a: self&#45;test, seams,</text>
+<text text-anchor="middle" x="358" y="-404.28" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#1e3a8a">exact atlas, guarded host</text>
+<text text-anchor="middle" x="358" y="-393.28" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#1e3a8a">107 claims</text>
+</a>
+</g>
+</g>
+<!-- x_fourhop&#45;&gt;b_01a -->
+<g id="edge78" class="edge">
+<title>x_fourhop&#45;&gt;b_01a</title>
+<path fill="none" stroke="#b42318" stroke-dasharray="5,2" d="M283.7,-494.37C297.89,-477.83 319.57,-452.56 335.86,-433.58"/>
+<polygon fill="#b42318" stroke="#b42318" points="338.07,-435.3 341.16,-427.41 333.82,-431.66 338.07,-435.3"/>
+<text text-anchor="middle" x="331.5" y="-466.88" font-family="Helvetica,sans-Serif" font-size="8.00" fill="#b42318">exact atlas</text>
+</g>
+<!-- b_01bc -->
+<g id="n_b_01bc" class="node">
+<title>b_01bc</title>
+<g id="a_n_b_01bc"><a xlink:title="0.1b: journal, doors, health 0.1c: chipsets 123 claims — &#160;[evidence: handoff&#45;2026&#45;11&#45;13.md]">
+<polygon fill="#e8eefc" stroke="#1d4ed8" stroke-dasharray="5,2" points="427.5,-340.57 282.5,-340.57 282.5,-299.57 427.5,-299.57 427.5,-340.57"/>
+<text text-anchor="middle" x="355" y="-328.57" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#1e3a8a">0.1b: journal, doors, health</text>
+<text text-anchor="middle" x="355" y="-317.57" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#1e3a8a">0.1c: chipsets</text>
+<text text-anchor="middle" x="355" y="-306.57" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#1e3a8a">123 claims</text>
+</a>
+</g>
+</g>
+<!-- b_01a&#45;&gt;b_01bc -->
+<g id="edge80" class="edge">
+<title>b_01a&#45;&gt;b_01bc</title>
+<path fill="none" stroke="#9ca3af" d="M357.3,-386.13C356.9,-374.69 356.38,-360.11 355.94,-347.66"/>
+<polygon fill="#9ca3af" stroke="#9ca3af" points="358.39,-347.52 355.69,-340.61 353.49,-347.69 358.39,-347.52"/>
+</g>
+<!-- t_worker -->
+<g id="n_t_worker" class="node">
+<title>t_worker</title>
+<g id="a_n_t_worker"><a xlink:title="Novelty by construction (worker host) — &#160;[evidence: core&#45;ts&#45;v0.1.md §8; mvp&#45;plan]">
+<ellipse fill="#fff8db" stroke="#a16207" cx="545" cy="-320.07" rx="92.76" ry="21.43"/>
+<text text-anchor="middle" x="545" y="-323.07" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#713f12">Novelty by construction</text>
+<text text-anchor="middle" x="545" y="-312.07" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#713f12">(worker host)</text>
+</a>
+</g>
+</g>
+<!-- b_01a&#45;&gt;t_worker -->
+<g id="edge95" class="edge">
+<title>b_01a&#45;&gt;t_worker</title>
+<path fill="none" stroke="#ca8a04" stroke-dasharray="5,2" d="M401.37,-386.13C430.6,-372.89 469.12,-355.44 498.9,-341.95"/>
+<polygon fill="#ca8a04" stroke="#ca8a04" points="500.14,-343.69 504.74,-339.3 498.41,-339.87 500.14,-343.69"/>
+<text text-anchor="middle" x="485.5" y="-361.88" font-family="Helvetica,sans-Serif" font-size="8.00" fill="#a16207">guarded host</text>
+</g>
+<!-- d_mvp&#45;&gt;b_01a -->
+<g id="edge79" class="edge">
+<title>d_mvp&#45;&gt;b_01a</title>
+<path fill="none" stroke="#9ca3af" d="M386.39,-494.37C381.01,-477.97 372.82,-453 366.62,-434.08"/>
+<polygon fill="#9ca3af" stroke="#9ca3af" points="368.94,-433.3 364.44,-427.41 364.29,-434.82 368.94,-433.3"/>
+</g>
+<!-- d_handoff -->
+<g id="n_d_handoff" class="node">
+<title>d_handoff</title>
+<g id="a_n_d_handoff"><a xlink:title="handoff work packages A3&#45;G4 — &#160;[evidence: file]">
+<polygon fill="#ffffff" stroke="#111827" stroke-width="1.8" points="422,-240.35 302,-240.35 302,-204.35 422,-204.35 422,-240.35"/>
+<text text-anchor="middle" x="362" y="-225.35" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#111827">handoff</text>
+<text text-anchor="middle" x="362" y="-214.35" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#111827">work packages A3&#45;G4</text>
+</a>
+</g>
+</g>
+<!-- b_01bc&#45;&gt;d_handoff -->
+<g id="edge81" class="edge">
+<title>b_01bc&#45;&gt;d_handoff</title>
+<path fill="none" stroke="#111827" d="M356.45,-299.23C357.54,-284.36 359.03,-263.92 360.2,-248"/>
+<polygon fill="#111827" stroke="#111827" points="362.67,-247.75 360.74,-240.59 357.79,-247.39 362.67,-247.75"/>
+</g>
+<!-- d_handoff&#45;&gt;d_compare -->
+<g id="edge88" class="edge">
+<title>d_handoff&#45;&gt;d_compare</title>
+<path fill="none" stroke="#9ca3af" d="M398.89,-204.22C411.38,-199.1 425.57,-194.02 439,-190.85 664.77,-137.58 731.1,-189.12 959,-145.85 961.36,-145.4 963.75,-144.91 966.16,-144.37"/>
+<polygon fill="#9ca3af" stroke="#9ca3af" points="967.18,-146.65 973.43,-142.66 966.05,-141.88 967.18,-146.65"/>
+</g>
+<!-- t_store -->
+<g id="n_t_store" class="node">
+<title>t_store</title>
+<g id="a_n_t_store"><a xlink:title="Storage that holds a day — &#160;[evidence: liminal&#45;and&#45;head&#45;v0.1.md §8; handoff B3]">
+<ellipse fill="#fff8db" stroke="#a16207" cx="867" cy="-124.64" rx="78.76" ry="18"/>
+<text text-anchor="middle" x="867" y="-122.14" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#713f12">Storage that holds a day</text>
+</a>
+</g>
+</g>
+<!-- d_handoff&#45;&gt;t_store -->
+<g id="edge96" class="edge">
+<title>d_handoff&#45;&gt;t_store</title>
+<path fill="none" stroke="#ca8a04" stroke-dasharray="5,2" d="M367.67,-204.26C373.14,-190.74 382.85,-172.71 398,-163.85 434.48,-142.51 736.12,-151.56 778,-145.85 788.73,-144.39 800.07,-142.27 810.94,-139.94"/>
+<polygon fill="#ca8a04" stroke="#ca8a04" points="811.51,-141.97 816.92,-138.64 810.61,-137.87 811.51,-141.97"/>
+<text text-anchor="middle" x="403.5" y="-166.45" font-family="Helvetica,sans-Serif" font-size="8.00" fill="#a16207">B3</text>
+</g>
+<!-- t_home -->
+<g id="n_t_home" class="node">
+<title>t_home</title>
+<g id="a_n_t_home"><a xlink:title="Home: one thing used daily — &#160;[evidence: status&#45;2026&#45;10&#45;14.md; handoff C1]">
+<ellipse fill="#fff8db" stroke="#a16207" cx="520" cy="-124.64" rx="67.76" ry="21.43"/>
+<text text-anchor="middle" x="520" y="-127.64" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#713f12">Home: one thing</text>
+<text text-anchor="middle" x="520" y="-116.64" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#713f12">used daily</text>
+</a>
+</g>
+</g>
+<!-- d_handoff&#45;&gt;t_home -->
+<g id="edge97" class="edge">
+<title>d_handoff&#45;&gt;t_home</title>
+<path fill="none" stroke="#ca8a04" stroke-dasharray="5,2" d="M339.8,-204.22C327.11,-192.36 315.6,-176.5 326,-163.85 341.47,-145.04 399.42,-135.34 447.99,-130.43"/>
+<polygon fill="#ca8a04" stroke="#ca8a04" points="448.4,-132.5 454.16,-129.83 447.99,-128.32 448.4,-132.5"/>
+<text text-anchor="middle" x="331.5" y="-166.45" font-family="Helvetica,sans-Serif" font-size="8.00" fill="#a16207">C1</text>
+</g>
+<!-- t_effect -->
+<g id="n_t_effect" class="node">
+<title>t_effect</title>
+<g id="a_n_t_effect"><a xlink:title="Effect memory lives outside the state — &#160;[evidence: hard&#45;look finding 2; handoff B1]">
+<ellipse fill="#fff8db" stroke="#a16207" cx="688" cy="-124.64" rx="79.81" ry="21.43"/>
+<text text-anchor="middle" x="688" y="-127.64" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#713f12">Effect memory lives</text>
+<text text-anchor="middle" x="688" y="-116.64" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#713f12">outside the state</text>
+</a>
+</g>
+</g>
+<!-- d_handoff&#45;&gt;t_effect -->
+<g id="edge99" class="edge">
+<title>d_handoff&#45;&gt;t_effect</title>
+<path fill="none" stroke="#ca8a04" stroke-dasharray="5,2" d="M356.45,-204.28C353.47,-191.51 352.16,-174.47 362,-163.85 379.87,-144.56 571.99,-149.74 598,-145.85 606.83,-144.53 616.09,-142.83 625.17,-140.97"/>
+<polygon fill="#ca8a04" stroke="#ca8a04" points="625.66,-143.01 631.1,-139.72 624.8,-138.9 625.66,-143.01"/>
+<text text-anchor="middle" x="367.5" y="-166.45" font-family="Helvetica,sans-Serif" font-size="8.00" fill="#a16207">B1</text>
+</g>
+<!-- f_v02 -->
+<g id="n_f_v02" class="node">
+<title>f_v02</title>
+<g id="a_n_f_v02"><a xlink:title="eidola&#45;base&#45;v0.2&#45;dev.html 28 new units — &#160;[evidence: file]">
+<polygon fill="#fbe9e2" stroke="#993c1d" stroke-width="1.8" points="1147,-338.07 1005,-338.07 1005,-302.07 1147,-302.07 1147,-338.07"/>
+<text text-anchor="middle" x="1076" y="-323.07" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#712b13">eidola&#45;base&#45;v0.2&#45;dev.html</text>
+<text text-anchor="middle" x="1076" y="-312.07" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#712b13">28 new units</text>
+</a>
+</g>
+</g>
+<!-- g_base&#45;&gt;f_v02 -->
+<g id="edge83" class="edge">
+<title>g_base&#45;&gt;f_v02</title>
+<path fill="none" stroke="#9ca3af" d="M1077.54,-386.13C1077.25,-374.04 1076.88,-358.44 1076.58,-345.54"/>
+<polygon fill="#9ca3af" stroke="#9ca3af" points="1079.02,-345.25 1076.41,-338.31 1074.12,-345.37 1079.02,-345.25"/>
+</g>
+<!-- f_reaudit -->
+<g id="n_f_reaudit" class="node">
+<title>f_reaudit</title>
+<g id="a_n_f_reaudit"><a xlink:title="base&#45;v0.2&#45;reaudit.pdf — &#160;[evidence: file]">
+<polygon fill="#fbe9e2" stroke="#993c1d" stroke-width="1.8" points="1286.5,-338.07 1167.5,-338.07 1167.5,-302.07 1286.5,-302.07 1286.5,-338.07"/>
+<text text-anchor="middle" x="1227" y="-317.57" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#712b13">base&#45;v0.2&#45;reaudit.pdf</text>
+</a>
+</g>
+</g>
+<!-- g_base&#45;&gt;f_reaudit -->
+<g id="edge84" class="edge">
+<title>g_base&#45;&gt;f_reaudit</title>
+<path fill="none" stroke="#9ca3af" d="M1117.71,-386.12C1128.6,-380.53 1140.34,-374.32 1151,-368.28 1165.53,-360.05 1181.27,-350.4 1194.63,-341.98"/>
+<polygon fill="#9ca3af" stroke="#9ca3af" points="1195.98,-344.02 1200.59,-338.21 1193.36,-339.88 1195.98,-344.02"/>
+</g>
+<!-- f_probes -->
+<g id="n_f_probes" class="node">
+<title>f_probes</title>
+<g id="a_n_f_probes"><a xlink:title="probes + output — &#160;[evidence: file]">
+<polygon fill="#ffffff" stroke="#111827" stroke-width="1.8" points="1243.5,-240.35 1150.5,-240.35 1150.5,-204.35 1243.5,-204.35 1243.5,-240.35"/>
+<text text-anchor="middle" x="1197" y="-219.85" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#111827">probes + output</text>
+</a>
+</g>
+</g>
+<!-- f_v02&#45;&gt;f_probes -->
+<g id="edge85" class="edge">
+<title>f_v02&#45;&gt;f_probes</title>
+<path fill="none" stroke="#9ca3af" d="M1133.49,-302.03C1145.5,-296.62 1157.42,-289.67 1167,-280.85 1176.97,-271.68 1184.2,-258.42 1189.06,-246.94"/>
+<polygon fill="#9ca3af" stroke="#9ca3af" points="1191.34,-247.85 1191.65,-240.44 1186.78,-246.03 1191.34,-247.85"/>
+</g>
+<!-- x_grok4 -->
+<g id="n_x_grok4" class="node">
+<title>x_grok4</title>
+<g id="a_n_x_grok4"><a xlink:title="To rework on merge: time from tick count, equality by JSON text, ∅ patched per unit, queue in the head — Not wrong where they stand; each has a better home once the two lines meet. [evidence: v0.2&#45;grok&#45;against&#45;our&#45;line&#45;2026&#45;11&#45;14.md §3]">
+<polygon fill="#fdecea" stroke="#b42318" points="1130,-253.85 1004,-253.85 1004,-190.85 1130,-190.85 1130,-253.85"/>
+<text text-anchor="middle" x="1067" y="-241.85" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#7a271a">✕ To rework on merge:</text>
+<text text-anchor="middle" x="1067" y="-230.85" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#7a271a">time from tick count,</text>
+<text text-anchor="middle" x="1067" y="-219.85" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#7a271a">equality by JSON text,</text>
+<text text-anchor="middle" x="1067" y="-208.85" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#7a271a">∅ patched per unit,</text>
+<text text-anchor="middle" x="1067" y="-197.85" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#7a271a">queue in the head</text>
+</a>
+</g>
+</g>
+<!-- f_v02&#45;&gt;x_grok4 -->
+<g id="edge90" class="edge">
+<title>f_v02&#45;&gt;x_grok4</title>
+<path fill="none" stroke="#9ca3af" d="M1118.85,-302.06C1131.39,-294.31 1140.26,-284.11 1134,-271.85 1131.67,-267.28 1128.68,-263.04 1125.26,-259.13"/>
+<polygon fill="#9ca3af" stroke="#9ca3af" points="1126.97,-257.37 1120.36,-253.99 1123.42,-260.75 1126.97,-257.37"/>
+</g>
+<!-- t_f1 -->
+<g id="n_t_f1" class="node">
+<title>t_f1</title>
+<g id="a_n_t_f1"><a xlink:title="F1 &#160;time relative to a frame — &#160;[evidence: core&#45;findings.md; status; comparison §3.3]">
+<ellipse fill="#fff8db" stroke="#a16207" cx="556" cy="-222.35" rx="67.76" ry="21.43"/>
+<text text-anchor="middle" x="556" y="-225.35" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#713f12">F1 &#160;time relative</text>
+<text text-anchor="middle" x="556" y="-214.35" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#713f12">to a frame</text>
+</a>
+</g>
+</g>
+<!-- f_v02&#45;&gt;t_f1 -->
+<g id="edge92" class="edge">
+<title>f_v02&#45;&gt;t_f1</title>
+<path fill="none" stroke="#ca8a04" stroke-dasharray="5,2" d="M1004.91,-306.39C989.77,-303.8 973.87,-301.17 959,-298.85 814.91,-276.44 775.1,-290.66 634,-253.85 622.5,-250.85 610.39,-246.66 599.23,-242.34"/>
+<polygon fill="#ca8a04" stroke="#ca8a04" points="599.84,-240.32 593.49,-240.07 598.3,-244.23 599.84,-240.32"/>
+<text text-anchor="middle" x="813" y="-274.45" font-family="Helvetica,sans-Serif" font-size="8.00" fill="#a16207">seconds door</text>
+</g>
+<!-- t_f5 -->
+<g id="n_t_f5" class="node">
+<title>t_f5</title>
+<g id="a_n_t_f5"><a xlink:title="F5 &#160;folds that do not reread the log — &#160;[evidence: core&#45;findings.md; handoff B2; comparison §3.2]">
+<ellipse fill="#fff8db" stroke="#a16207" cx="724" cy="-222.35" rx="79.81" ry="21.43"/>
+<text text-anchor="middle" x="724" y="-225.35" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#713f12">F5 &#160;folds that do not</text>
+<text text-anchor="middle" x="724" y="-214.35" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#713f12">reread the log</text>
+</a>
+</g>
+</g>
+<!-- f_v02&#45;&gt;t_f5 -->
+<g id="edge93" class="edge">
+<title>f_v02&#45;&gt;t_f5</title>
+<path fill="none" stroke="#ca8a04" stroke-dasharray="5,2" d="M1049.65,-302.03C1032.06,-291.52 1008.01,-278.76 985,-271.85 911.81,-249.87 888.65,-270.22 814,-253.85 800.58,-250.91 786.38,-246.66 773.31,-242.26"/>
+<polygon fill="#ca8a04" stroke="#ca8a04" points="773.75,-240.19 767.39,-240.23 772.39,-244.16 773.75,-240.19"/>
+<text text-anchor="middle" x="1032.5" y="-274.45" font-family="Helvetica,sans-Serif" font-size="8.00" fill="#a16207">scan, every</text>
+</g>
+<!-- f_reaudit&#45;&gt;d_compare -->
+<g id="edge87" class="edge">
+<title>f_reaudit&#45;&gt;d_compare</title>
+<path fill="none" stroke="#9ca3af" d="M1246.47,-301.8C1251.91,-295.78 1257.13,-288.58 1260,-280.85 1278.13,-232.12 1293.66,-203.49 1260,-163.85 1238.74,-138.82 1152.81,-130.15 1091.5,-127.17"/>
+<polygon fill="#9ca3af" stroke="#9ca3af" points="1091.25,-124.71 1084.15,-126.84 1091.03,-129.6 1091.25,-124.71"/>
+</g>
+<!-- t_f9 -->
+<g id="n_t_f9" class="node">
+<title>t_f9</title>
+<g id="a_n_t_f9"><a xlink:title="F9 &#160;a port that carries a unit — &#160;[evidence: core&#45;findings.md; comparison §2]">
+<ellipse fill="#fff8db" stroke="#a16207" cx="883" cy="-222.35" rx="59.29" ry="21.43"/>
+<text text-anchor="middle" x="883" y="-225.35" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#713f12">F9 &#160;a port that</text>
+<text text-anchor="middle" x="883" y="-214.35" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#713f12">carries a unit</text>
+</a>
+</g>
+</g>
+<!-- f_reaudit&#45;&gt;t_f9 -->
+<g id="edge94" class="edge">
+<title>f_reaudit&#45;&gt;t_f9</title>
+<path fill="none" stroke="#ca8a04" stroke-dasharray="5,2" d="M1168.2,-302.01C1164.41,-300.93 1160.65,-299.87 1157,-298.85 1112.66,-286.47 1101.92,-281.94 1057,-271.85 1012.94,-261.96 1000.34,-266.53 957,-253.85 946.08,-250.66 934.58,-246.39 923.99,-242.06"/>
+<polygon fill="#ca8a04" stroke="#ca8a04" points="924.55,-240.02 918.21,-239.66 922.94,-243.9 924.55,-240.02"/>
+<text text-anchor="middle" x="1120" y="-274.45" font-family="Helvetica,sans-Serif" font-size="8.00" fill="#a16207">Life, per&#45;row</text>
+</g>
+<!-- f_probes&#45;&gt;d_compare -->
+<g id="edge86" class="edge">
+<title>f_probes&#45;&gt;d_compare</title>
+<path fill="none" stroke="#111827" d="M1188.42,-204.13C1181.17,-191.27 1169.64,-174.2 1155,-163.85 1136.2,-150.57 1112.73,-141.84 1091.05,-136.14"/>
+<polygon fill="#111827" stroke="#111827" points="1091.47,-133.72 1084.08,-134.39 1090.27,-138.47 1091.47,-133.72"/>
+</g>
+<!-- t_obs -->
+<g id="n_t_obs" class="node">
+<title>t_obs</title>
+<g id="a_n_t_obs"><a xlink:title="What you watch decides what is remembered — &#160;[evidence: hard&#45;look finding 1; comparison §3.1]">
+<ellipse fill="#fff8db" stroke="#a16207" cx="851" cy="-37.21" rx="94.51" ry="21.43"/>
+<text text-anchor="middle" x="851" y="-40.21" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#713f12">What you watch decides</text>
+<text text-anchor="middle" x="851" y="-29.21" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#713f12">what is remembered</text>
+</a>
+</g>
+</g>
+<!-- d_compare&#45;&gt;t_obs -->
+<g id="edge98" class="edge">
+<title>d_compare&#45;&gt;t_obs</title>
+<path fill="none" stroke="#ca8a04" stroke-dasharray="5,2" d="M991.81,-106.56C963.85,-92.99 924.62,-73.95 894.66,-59.41"/>
+<polygon fill="#ca8a04" stroke="#ca8a04" points="895.5,-57.48 889.18,-56.75 893.66,-61.26 895.5,-57.48"/>
+<text text-anchor="middle" x="959" y="-79.03" font-family="Helvetica,sans-Serif" font-size="8.00" fill="#a16207">events</text>
+</g>
+<!-- t_twocore -->
+<g id="n_t_twocore" class="node">
+<title>t_twocore</title>
+<g id="a_n_t_twocore"><a xlink:title="Two&#45;core guarantee stops at authored bodies — &#160;[evidence: generated&#45;from&#45;core.md; hard&#45;look; comparison §3.4]">
+<ellipse fill="#fff8db" stroke="#a16207" cx="637" cy="-37.21" rx="98.99" ry="21.43"/>
+<text text-anchor="middle" x="637" y="-40.21" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#713f12">Two&#45;core guarantee stops</text>
+<text text-anchor="middle" x="637" y="-29.21" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#713f12">at authored bodies</text>
+</a>
+</g>
+</g>
+<!-- d_compare&#45;&gt;t_twocore -->
+<g id="edge100" class="edge">
+<title>d_compare&#45;&gt;t_twocore</title>
+<path fill="none" stroke="#ca8a04" stroke-dasharray="5,2" d="M983.82,-106.54C975.65,-103.66 967.12,-100.88 959,-98.64 953.09,-97.01 809,-70.15 715.6,-52.8"/>
+<polygon fill="#ca8a04" stroke="#ca8a04" points="715.8,-50.7 709.52,-51.67 715.03,-54.83 715.8,-50.7"/>
+</g>
+<!-- x_grok4&#45;&gt;d_compare -->
+<g id="edge91" class="edge">
+<title>x_grok4&#45;&gt;d_compare</title>
+<path fill="none" stroke="#b42318" stroke-dasharray="5,2" d="M1054.23,-190.81C1048.79,-177.79 1042.53,-162.8 1037.38,-150.48"/>
+<polygon fill="#b42318" stroke="#b42318" points="1039.85,-149.12 1034.18,-142.82 1034.68,-151.28 1039.85,-149.12"/>
+<text text-anchor="middle" x="1070.5" y="-166.45" font-family="Helvetica,sans-Serif" font-size="8.00" fill="#b42318">replaced by</text>
+</g>
+</g>
+</svg>
+</div>
+<aside id="side"><h2>Click a box</h2><p class="k">Nothing selected.</p></aside></div>
+<script>
+const INFO = {"n_p_eidola0": {"title": "Earlier Eidola node workspace, ~57 tests", "kind": "prior", "era": "Before the project", "here": false, "note": "", "src": "merged-architecture.md §0, §6", "replaced": "", "shows": "", "files": []}, "n_p_hermione": {"title": "Hermione / Vault", "kind": "prior", "era": "Before the project", "here": false, "note": "", "src": "merged-architecture.md §6", "replaced": "", "shows": "", "files": []}, "n_p_ntdb": {"title": "NTDB", "kind": "prior", "era": "Before the project", "here": false, "note": "", "src": "merged-architecture.md §6; one-core.md", "replaced": "", "shows": "", "files": []}, "n_p_map": {"title": "Globe / map thread 'graphmap'", "kind": "prior", "era": "Before the project", "here": false, "note": "", "src": "merged-architecture.md header", "replaced": "", "shows": "", "files": []}, "n_p_album": {"title": "Music thread, Aug 19 the Closure idea", "kind": "prior", "era": "Before the project", "here": false, "note": "", "src": "suite-closure.md header", "replaced": "", "shows": "", "files": []}, "n_d_merged": {"title": "merged-architecture", "kind": "doc", "era": "The laws, on paper, then in Python", "here": true, "note": "", "src": "file", "replaced": "", "shows": "", "files": ["archive/2026-08-21_laws-on-paper/merged-architecture.md"]}, "n_x_kernelframe": {"title": "'Eidola is graphmap's kernel'", "kind": "dead", "era": "The laws, on paper, then in Python", "here": false, "note": "Replaced within minutes: the three old projects are one object seen from three sides.", "src": "one-core.md line 4", "replaced": "three faces of one core", "shows": "", "files": []}, "n_d_onecore": {"title": "one-core three faces, one core", "kind": "doc", "era": "The laws, on paper, then in Python", "here": true, "note": "", "src": "file", "replaced": "", "shows": "", "files": ["archive/2026-08-21_laws-on-paper/one-core.md"]}, "n_d_corespec": {"title": "core-spec tables, rule, loop", "kind": "doc", "era": "The laws, on paper, then in Python", "here": true, "note": "", "src": "file", "replaced": "", "shows": "", "files": ["archive/2026-08-21_laws-on-paper/core-spec.md"]}, "n_d_closure": {"title": "suite-closure stress test", "kind": "doc", "era": "The laws, on paper, then in Python", "here": true, "note": "", "src": "file", "replaced": "", "shows": "", "files": ["archive/2026-08-21_laws-on-paper/suite-closure.md"]}, "n_d_axioms": {"title": "axioms A1-A8", "kind": "doc", "era": "The laws, on paper, then in Python", "here": true, "note": "", "src": "file", "replaced": "", "shows": "", "files": ["archive/2026-08-21_laws-on-paper/axioms.md"]}, "n_d_findings": {"title": "core-findings the ledger", "kind": "doc", "era": "The laws, on paper, then in Python", "here": true, "note": "", "src": "file", "replaced": "", "shows": "", "files": ["archive/2026-08-21_laws-on-paper/core-findings.md"]}, "n_d_axstatus": {"title": "axiom-status", "kind": "doc", "era": "The laws, on paper, then in Python", "here": true, "note": "", "src": "file", "replaced": "", "shows": "", "files": ["archive/2026-08-21_laws-on-paper/axiom-status.md"]}, "n_d_generator": {"title": "the-generator the eight laws", "kind": "doc", "era": "The laws, on paper, then in Python", "here": true, "note": "", "src": "file", "replaced": "", "shows": "", "files": ["archive/2026-08-21_laws-on-paper/the-generator.md"]}, "n_d_head": {"title": "the-head five head laws", "kind": "doc", "era": "The laws, on paper, then in Python", "here": true, "note": "", "src": "file", "replaced": "", "shows": "", "files": ["archive/2026-08-21_laws-on-paper/the-head.md"]}, "n_b_py": {"title": "Python kernel v0.1 ~1,400 lines, 27 tests", "kind": "build", "era": "The laws, on paper, then in Python", "here": false, "note": "", "src": "implementation-v0.1.md", "replaced": "", "shows": "", "files": []}, "n_d_impl": {"title": "implementation-v0.1", "kind": "doc", "era": "The laws, on paper, then in Python", "here": true, "note": "", "src": "file", "replaced": "", "shows": "", "files": ["archive/2026-08-21_laws-on-paper/implementation-v0.1.md"]}, "n_x_registry": {"title": "Coercion registry (finding 5)", "kind": "dead", "era": "The laws, on paper, then in Python", "here": false, "note": "Dissolved rather than fixed: a converting edge is an ordinary unit. Route agreement came back the next day as frames.", "src": "core-findings.md, F3", "replaced": "F3: a converting edge is an ordinary unit; agreement returned as frames", "shows": "", "files": []}, "n_x_cycles": {"title": "Reject every cycle at wire time", "kind": "dead", "era": "The laws, on paper, then in Python", "here": false, "note": "A cycle is legal if it contains a delay.", "src": "core-findings.md, F8", "replaced": "F8: legal if it contains a delay", "shows": "", "files": []}, "n_x_expose": {"title": "`expose` field, wire kinds", "kind": "dead", "era": "The laws, on paper, then in Python", "here": false, "note": "Dissolved into the reserved names @in / @out; the kind belongs to the port. The value / event / trigger distinction that went with wire kinds returned in November as level vs event at the door.", "src": "implementation-v0.1.md §1", "replaced": "@in / @out; the kind lives on the port", "shows": "", "files": []}, "n_x_anames": {"title": "Names A1-A8", "kind": "dead", "era": "The laws, on paper, then in Python", "here": false, "note": "Renamed, not wrong: Laws 1-8, ordered by depth.", "src": "the-generator.md §10", "replaced": "Laws 1-8", "shows": "", "files": []}, "n_k_graphmapapp": {"title": "graphmap as a map app (MapLibre, addresses, presence)", "kind": "parked", "era": "The laws, on paper, then in Python", "here": false, "note": "Designed, never built. Now a future suite.", "src": "merged-architecture.md §11; status-2026-10-14.md", "replaced": "", "shows": "", "files": []}, "n_k_closure": {"title": "Closure, the music suite", "kind": "parked", "era": "The laws, on paper, then in Python", "here": false, "note": "Designed, never built. The audio clock was refused by the core on purpose.", "src": "suite-closure.md; status-2026-10-14.md", "replaced": "", "shows": "", "files": []}, "n_d_eight": {"title": "eight-laws-introduction", "kind": "doc", "era": "First light: TypeScript, an oracle, a screen", "here": true, "note": "", "src": "file", "replaced": "", "shows": "", "files": ["archive/2026-08-22_first-light/eight-laws-introduction.md"]}, "n_d_wrap": {"title": "the-wrap plan for a screen", "kind": "doc", "era": "First light: TypeScript, an oracle, a screen", "here": true, "note": "", "src": "file", "replaced": "", "shows": "", "files": ["archive/2026-08-22_first-light/the-wrap.md"]}, "n_b_ts": {"title": "TypeScript kernel + Python oracle + spec + fuzzer", "kind": "build", "era": "First light: TypeScript, an oracle, a screen", "here": false, "note": "", "src": "core-ts-v0.1.md", "replaced": "", "shows": "", "files": []}, "n_d_corets": {"title": "core-ts-v0.1", "kind": "doc", "era": "First light: TypeScript, an oracle, a screen", "here": true, "note": "", "src": "file", "replaced": "", "shows": "", "files": ["archive/2026-08-22_first-light/core-ts-v0.1.md"]}, "n_x_int": {"title": "Integer rule in the encoding (reject > 2^53)", "kind": "dead", "era": "First light: TypeScript, an oracle, a screen", "here": false, "note": "Found by the fuzzer: the rule made the kernel refuse a product of two of its own values.", "src": "core-ts-v0.1.md §4", "replaced": "every 64-bit float is a value", "shows": "", "files": []}, "n_x_gather": {"title": "All-or-nothing input gathering", "kind": "dead", "era": "First light: TypeScript, an oracle, a screen", "here": false, "note": "Reversed on Aug 25: a missing input is a missing key and the body decides. The oracle was not updated and drifted until October.", "src": "core-ts-v0.1.md §4; status-2026-10-14.md", "replaced": "a missing input is a missing key", "shows": "", "files": []}, "n_x_prims": {"title": "Primitive table inside the kernel", "kind": "dead", "era": "First light: TypeScript, an oracle, a screen", "here": false, "note": "Added so two languages could agree. It made the kernel know what addition is. Named the misstep on Aug 25; the kernel lost its last vocabulary on Oct 14.", "src": "core-ts-v0.1.md §1; generated-from-core.md", "replaced": "behaviour lives in the library; kernel with no vocabulary", "shows": "", "files": []}, "n_x_unitstate": {"title": "Memory shared by all copies of a unit", "kind": "dead", "era": "First light: TypeScript, an oracle, a screen", "here": false, "note": "Two copies of one counter counted each other's ticks. Memory is scoped by the enclosing occurrence since Oct 14.", "src": "core-ts-v0.1.md §5; status-2026-10-14.md", "replaced": "memory scoped by occurrence", "shows": "", "files": []}, "n_b_ws": {"title": "'Eidola Workspace' page first head (app.ts)", "kind": "page", "era": "First light: TypeScript, an oracle, a screen", "here": false, "note": "", "src": "liminal-and-head-v0.1.md; index/artifacts.md", "replaced": "", "shows": "", "files": []}, "n_d_liminal": {"title": "liminal-and-head-v0.1", "kind": "doc", "era": "First light: TypeScript, an oracle, a screen", "here": true, "note": "", "src": "file", "replaced": "", "shows": "", "files": ["archive/2026-08-22_first-light/liminal-and-head-v0.1.md", "archive/2026-08-22_first-light/liminal-and-head-v0.1.duplicate-upload.md"]}, "n_x_parenthash": {"title": "`parent_hash` inside a unit's identity", "kind": "dead", "era": "First light: TypeScript, an oracle, a screen", "here": false, "note": "Would make identical things distinct. Lineage is kept beside the store.", "src": "liminal-and-head-v0.1.md §1", "replaced": "lineage kept beside the store", "shows": "", "files": []}, "n_d_001": {"title": "eidola-001", "kind": "doc", "era": "Eidola 001: the calm head", "here": true, "note": "", "src": "file", "replaced": "", "shows": "", "files": ["archive/2026-08-23_eidola-001/eidola-001.md"]}, "n_b_001": {"title": "eidola-001 head eidola.ts, ~600 lines", "kind": "build", "era": "Eidola 001: the calm head", "here": false, "note": "", "src": "eidola-001.md §5", "replaced": "", "shows": "", "files": []}, "n_x_coords": {"title": "A1 / B3 coordinate grid", "kind": "dead", "era": "Eidola 001: the calm head", "here": false, "note": "Panes are named from what they are (number1, clock1). No document records the change.", "src": "inferred: eidola-001.md §1 against the v0.2 page", "replaced": "names from kind", "shows": "", "files": []}, "n_k_limroot": {"title": "Always-liminal root", "kind": "parked", "era": "Eidola 001: the calm head", "here": false, "note": "The top surface is still a declared workspace.", "src": "eidola-001.md §5; status-2026-10-14.md", "replaced": "", "shows": "", "files": []}, "n_d_ainode": {"title": "the-ai-node", "kind": "doc", "era": "The AI node, the misstep, the tiers", "here": true, "note": "", "src": "file", "replaced": "", "shows": "", "files": ["archive/2026-08-25_tiers-and-the-ai-node/the-ai-node.md"]}, "n_f_eidolahtml": {"title": "eidola.html workstation + AI node", "kind": "page", "era": "The AI node, the misstep, the tiers", "here": true, "note": "", "src": "file", "replaced": "", "shows": "", "files": ["archive/2026-08-25_tiers-and-the-ai-node/eidola.html"]}, "n_x_coreai": {"title": "`core.ai` source + head service", "kind": "dead", "era": "The AI node, the misstep, the tiers", "here": false, "note": "Lives only in the hand-patched page. The base uses three ordinary units instead: ask, reply, context.", "src": "the-ai-node.md, Status; status-2026-10-14.md", "replaced": "ask / reply / context", "shows": "", "files": []}, "n_d_generated": {"title": "generated-from-core grammar, not dictionary", "kind": "doc", "era": "The AI node, the misstep, the tiers", "here": true, "note": "", "src": "file", "replaced": "", "shows": "", "files": ["archive/2026-08-25_tiers-and-the-ai-node/generated-from-core.md"]}, "n_d_tiers": {"title": "eidola-tiers", "kind": "doc", "era": "The AI node, the misstep, the tiers", "here": true, "note": "", "src": "file", "replaced": "", "shows": "", "files": ["archive/2026-08-25_tiers-and-the-ai-node/eidola-tiers.md"]}, "n_x_tiernames": {"title": "Names: eidola-base / -workstation / -home", "kind": "dead", "era": "The AI node, the misstep, the tiers", "here": false, "note": "Replaced by core / base / home. 'Horizon' names only the layout.", "src": "eidola-tiers.md; status-2026-10-14.md", "replaced": "core / base / home", "shows": "", "files": []}, "n_x_workstation": {"title": "Workstation as a separate head", "kind": "dead", "era": "The AI node, the misstep, the tiers", "here": false, "note": "Retired to head/legacy. `view inspect` and `dump` in the base replace it.", "src": "eidola-tiers.md; status-2026-10-14.md", "replaced": "view inspect", "shows": "", "files": []}, "n_d_coreimpl": {"title": "core-implementations", "kind": "doc", "era": "Which language fills which slot", "here": true, "note": "", "src": "file", "replaced": "", "shows": "", "files": ["archive/2026-08-28_which-language/core-implementations.md"]}, "n_c_aug28": {"title": "Aug 28 session: oracle separated, year-one plan", "kind": "chat", "era": "Which language fills which slot", "here": false, "note": "", "src": "index/chats.md", "replaced": "", "shows": "", "files": []}, "n_b_oct": {"title": "Tree of Oct 14 graphmap-2026-10-14.zip 67 claims", "kind": "build", "era": "The tree restored and the base audited", "here": false, "note": "", "src": "status-2026-10-14.md, last line", "replaced": "", "shows": "", "files": []}, "n_x_drift": {"title": "Oracle left behind: 1,064 disagreements", "kind": "dead", "era": "The tree restored and the base audited", "here": false, "note": "Six weeks of drift after the gather rule changed. Fixed, and a vector now pins it.", "src": "status-2026-10-14.md", "replaced": "oracle updated; a test vector pins it", "shows": "", "files": []}, "n_k_novocab": {"title": "Kernel with no vocabulary: step folds, empty atlas, doors, scoped memory", "kind": "decision", "era": "The tree restored and the base audited", "here": false, "note": "", "src": "status-2026-10-14.md", "replaced": "", "shows": "", "files": []}, "n_x_freeze2": {"title": "AI context describing its own loop", "kind": "dead", "era": "The tree restored and the base audited", "here": false, "note": "The August freeze again, arriving by reflection instead of by wire.", "src": "status-2026-10-14.md", "replaced": "context leaves out its own loop", "shows": "", "files": []}, "n_d_status": {"title": "status-2026-10-14", "kind": "doc", "era": "The tree restored and the base audited", "here": true, "note": "", "src": "file", "replaced": "", "shows": "", "files": ["archive/2026-10-14_base-audit/status-2026-10-14.md"]}, "n_a_base": {"title": "'Eidola · base' page + 'Inside Eidola base' + 'little universe' doc", "kind": "page", "era": "The tree restored and the base audited", "here": false, "note": "", "src": "index/artifacts.md", "replaced": "", "shows": "", "files": []}, "n_b_alpha": {"title": "eidola-alpha-0.1.zip 72 claims", "kind": "build", "era": "Alpha 0.1: the hard look and three iterations", "here": false, "note": "", "src": "hard-look-2026-11-13.md", "replaced": "", "shows": "", "files": []}, "n_d_hard": {"title": "hard-look eight findings", "kind": "doc", "era": "Alpha 0.1: the hard look and three iterations", "here": true, "note": "", "src": "file", "replaced": "", "shows": "", "files": ["archive/2026-11-13_alpha-review/hard-look-2026-11-13.md"]}, "n_x_fourhop": {"title": "Frame routes: four hops, two different trees", "kind": "dead", "era": "Alpha 0.1: the hard look and three iterations", "here": false, "note": "Replaced in 0.1a by one exact atlas. Still present in Grok's page.", "src": "hard-look-2026-11-13.md, finding 4", "replaced": "exact atlas", "shows": "", "files": []}, "n_b_01a": {"title": "0.1a: self-test, seams, exact atlas, guarded host 107 claims", "kind": "build", "era": "Alpha 0.1: the hard look and three iterations", "here": false, "note": "", "src": "mvp-plan-2026-11-13.md", "replaced": "", "shows": "", "files": []}, "n_d_mvp": {"title": "mvp-plan", "kind": "doc", "era": "Alpha 0.1: the hard look and three iterations", "here": true, "note": "", "src": "file", "replaced": "", "shows": "", "files": ["archive/2026-11-13_alpha-review/mvp-plan-2026-11-13.md"]}, "n_b_01bc": {"title": "0.1b: journal, doors, health 0.1c: chipsets 123 claims", "kind": "build", "era": "Alpha 0.1: the hard look and three iterations", "here": false, "note": "", "src": "handoff-2026-11-13.md", "replaced": "", "shows": "", "files": []}, "n_d_handoff": {"title": "handoff work packages A3-G4", "kind": "doc", "era": "Alpha 0.1: the hard look and three iterations", "here": true, "note": "", "src": "file", "replaced": "", "shows": "", "files": ["archive/2026-11-13_alpha-review/handoff-2026-11-13.md"]}, "n_g_base": {"title": "Grok: branch base-v0.2-dev off ca3c530; patches, audit scripts", "kind": "external", "era": "Grok's v0.2 line, and the comparison", "here": false, "note": "", "src": "base-v0.2-reaudit.pdf §0, §6", "replaced": "", "shows": "", "files": []}, "n_f_v02": {"title": "eidola-base-v0.2-dev.html 28 new units", "kind": "external", "era": "Grok's v0.2 line, and the comparison", "here": true, "note": "", "src": "file", "replaced": "", "shows": "", "files": ["archive/2026-11-14_grok-v0.2/eidola-base-v0.2-dev.html"]}, "n_f_reaudit": {"title": "base-v0.2-reaudit.pdf", "kind": "external", "era": "Grok's v0.2 line, and the comparison", "here": true, "note": "", "src": "file", "replaced": "", "shows": "", "files": ["archive/2026-11-14_grok-v0.2/base-v0.2-reaudit.pdf"]}, "n_f_probes": {"title": "probes + output", "kind": "doc", "era": "Grok's v0.2 line, and the comparison", "here": true, "note": "", "src": "file", "replaced": "", "shows": "", "files": ["archive/2026-11-14_grok-v0.2/probes/engine.mjs", "archive/2026-11-14_grok-v0.2/probes/head.mjs", "archive/2026-11-14_grok-v0.2/probes/package.json", "archive/2026-11-14_grok-v0.2/probes/output.txt"]}, "n_d_compare": {"title": "v0.2 against our line", "kind": "doc", "era": "Grok's v0.2 line, and the comparison", "here": true, "note": "", "src": "file", "replaced": "", "shows": "", "files": ["archive/2026-11-14_grok-v0.2/v0.2-grok-against-our-line-2026-11-14.md"]}, "n_x_grok4": {"title": "To rework on merge: time from tick count, equality by JSON text, ∅ patched per unit, queue in the head", "kind": "dead", "era": "Grok's v0.2 line, and the comparison", "here": false, "note": "Not wrong where they stand; each has a better home once the two lines meet.", "src": "v0.2-grok-against-our-line-2026-11-14.md §3", "replaced": "the carry-over order, comparison section 5", "shows": "", "files": []}, "n_t_f1": {"title": "F1  time relative to a frame", "kind": "open", "era": "Open the whole way", "here": false, "note": "", "src": "core-findings.md; status; comparison §3.3", "replaced": "", "shows": "core-findings the ledger  →  eidola-base-v0.2-dev.html 28 new units (seconds door)", "files": []}, "n_t_f5": {"title": "F5  folds that do not reread the log", "kind": "open", "era": "Open the whole way", "here": false, "note": "", "src": "core-findings.md; handoff B2; comparison §3.2", "replaced": "", "shows": "core-findings the ledger  →  Kernel with no vocabulary: step folds, empty atlas, doors, scoped memory  →  handoff work packages A3-G4 (B2)  →  eidola-base-v0.2-dev.html 28 new units (scan, every)", "files": []}, "n_t_f9": {"title": "F9  a port that carries a unit", "kind": "open", "era": "Open the whole way", "here": false, "note": "", "src": "core-findings.md; comparison §2", "replaced": "", "shows": "core-findings the ledger  →  base-v0.2-reaudit.pdf (Life, per-row)", "files": []}, "n_t_worker": {"title": "Novelty by construction (worker host)", "kind": "open", "era": "Open the whole way", "here": false, "note": "", "src": "core-ts-v0.1.md §8; mvp-plan", "replaced": "", "shows": "core-ts-v0.1  →  0.1a: self-test, seams, exact atlas, guarded host 107 claims (guarded host)", "files": []}, "n_t_store": {"title": "Storage that holds a day", "kind": "open", "era": "Open the whole way", "here": false, "note": "", "src": "liminal-and-head-v0.1.md §8; handoff B3", "replaced": "", "shows": "liminal-and-head-v0.1  →  0.1b: journal, doors, health 0.1c: chipsets 123 claims (journal)  →  handoff work packages A3-G4 (B3)", "files": []}, "n_t_home": {"title": "Home: one thing used daily", "kind": "open", "era": "Open the whole way", "here": false, "note": "", "src": "status-2026-10-14.md; handoff C1", "replaced": "", "shows": "Aug 28 session: oracle separated, year-one plan  →  handoff work packages A3-G4 (C1)", "files": []}, "n_t_obs": {"title": "What you watch decides what is remembered", "kind": "open", "era": "Open the whole way", "here": false, "note": "", "src": "hard-look finding 1; comparison §3.1", "replaced": "", "shows": "hard-look eight findings  →  v0.2 against our line (events)", "files": []}, "n_t_effect": {"title": "Effect memory lives outside the state", "kind": "open", "era": "Open the whole way", "here": false, "note": "", "src": "hard-look finding 2; handoff B1", "replaced": "", "shows": "hard-look eight findings  →  handoff work packages A3-G4 (B1)", "files": []}, "n_t_twocore": {"title": "Two-core guarantee stops at authored bodies", "kind": "open", "era": "Open the whole way", "here": false, "note": "", "src": "generated-from-core.md; hard-look; comparison §3.4", "replaced": "", "shows": "generated-from-core grammar, not dictionary  →  hard-look eight findings  →  v0.2 against our line", "files": []}, "n_t_tag": {"title": "Hash tag still says 'graphmap'", "kind": "open", "era": "Open the whole way", "here": false, "note": "", "src": "hard-look finding 6", "replaced": "", "shows": "hard-look eight findings", "files": []}};
+const KIND = {prior:"before the project",doc:"document",build:"code / tree",page:"published page",chat:"chat session",decision:"decision that stands",dead:"dead end",parked:"parked",open:"still open",external:"Grok's line"};
+const side = document.getElementById("side"), svg = document.querySelector("#graph svg");
+const esc = s => String(s).replace(/[&<>]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;"}[c]));
+let W = parseFloat(svg.getAttribute("width")), H = parseFloat(svg.getAttribute("height")), z = 1;
+function size(){ svg.setAttribute("width", W * z + "pt"); svg.setAttribute("height", H * z + "pt"); }
+document.querySelector(".zoom").addEventListener("click", e => { const b = e.target.closest("button"); if (!b) return;
+  const f = parseFloat(b.dataset.z); z = f ? z * f : (document.getElementById("graph").clientWidth - 20) / (W * 96 / 72); size(); });
+svg.querySelectorAll("g.node").forEach(g => g.addEventListener("click", () => {
+  const d = INFO[g.id]; if (!d) return;
+  svg.querySelectorAll("g.node.sel").forEach(x => x.classList.remove("sel")); g.classList.add("sel");
+  side.innerHTML = "<h2>" + esc(d.title) + "</h2><p class='k'>" + esc(KIND[d.kind]) + " · " + esc(d.era) + (["dead","parked","open","decision"].includes(d.kind) ? "" : d.here ? " · in this repo" : " · not in this repo") + "</p>" +
+    (d.note ? "<p>" + esc(d.note) + "</p>" : "") +
+    (d.replaced ? "<p><b>What took its place:</b> " + esc(d.replaced) + "</p>" : "") +
+    (d.shows ? "<p><b>Where it shows up:</b> " + esc(d.shows) + "</p>" : "") +
+    "<p><b>Evidence:</b> " + esc(d.src) + "</p>" +
+    (d.files.length ? "<p><b>Files:</b><br>" + d.files.map(f => "<code>" + esc(f) + "</code>").join("<br>") + "</p>" : "");
+}));
+</script></body></html>
