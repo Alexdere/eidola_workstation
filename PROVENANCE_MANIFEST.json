@@ -1,0 +1,566 @@
+{
+  "schema": "provenance-manifest/1",
+  "hash_algorithm": "CVE/1+SHA-256 (domain: graphmap/cve1\\0)",
+  "project": {
+    "title": "eidola_workstation",
+    "author": "Alexdere",
+    "license": "AGPL-3.0-or-later",
+    "version": "0.1.0",
+    "repository_url": "https://github.com/Alexdere/eidola_workstation",
+    "doi": null
+  },
+  "git": {
+    "remote_url": "https://github.com/Alexdere/eidola_workstation.git",
+    "branch": "main",
+    "parent_commit": "e763aabae764a6700c3a612429651538436311c3",
+    "milestone_tags": []
+  },
+  "summary": {
+    "file_count": 108,
+    "total_bytes": 26378917
+  },
+  "content_cve1_root": "17e43238e6dbd7c815d8fc42b5c97449b232399535fd871caf91fb4af028a7a8",
+  "note": "content_cve1_root is a pure deterministic function of the sorted `files` inventory (excluding PROVENANCE_MANIFEST.json and detached timestamp proofs). Committing this manifest never invalidates the root.",
+  "files": [
+    {
+      "path": ".github/workflows/provenance-release.yml",
+      "bytes": 2338,
+      "sha256": "cf3fbf5852bb8064e6410c8b43224cf08411f70f09728e4b02920491d9cdb2b5"
+    },
+    {
+      "path": ".zenodo.json",
+      "bytes": 604,
+      "sha256": "91c3ed55bb9c06678dd3e1565ed2563468a016d22aef64e5c46266e0789948fa"
+    },
+    {
+      "path": "CITATION.cff",
+      "bytes": 709,
+      "sha256": "756e1b7640c7b1f1106df39693e6f5b2f3e65d5ff9049b26bfbfa0a8286fcdc7"
+    },
+    {
+      "path": "COMMERCIAL_LICENSE.md",
+      "bytes": 1514,
+      "sha256": "a7f9b7844a59c17686d6a11d8935e574fdf6a71ab27655b1e794cc25b9fc4bfb"
+    },
+    {
+      "path": "CONTRIBUTING.md",
+      "bytes": 1475,
+      "sha256": "44f8db72060927e1f85d80ca3682037d42b2693de0aa261c8a1b8b1ef39677d5"
+    },
+    {
+      "path": "EIDOLA-UNIFIED-ARCHITECTURE_ag.md",
+      "bytes": 16078,
+      "sha256": "dbf06e7d505435ea4ef06a958ce32f33c1a2becc3e8be34041f5b655d5874a83"
+    },
+    {
+      "path": "LICENSE",
+      "bytes": 34524,
+      "sha256": "8d56b405468aad11f87ab5763f901e276e08d9646ff5c8481b1762b6b789e9ed"
+    },
+    {
+      "path": "NOTICE",
+      "bytes": 617,
+      "sha256": "53349e41e4e1d51e0c8cbc4ec272c6b12b7c0d287b5403939add35cb385bd2fa"
+    },
+    {
+      "path": "NTDB copy/68cb47e6-c257-4b0e-9b25-96d3e328fb21.md",
+      "bytes": 21203,
+      "sha256": "6bab19a25b9d46242fabb5691c7c2a2d0f1d9ac2da3149dbd607e615ac3bd90b"
+    },
+    {
+      "path": "NTDB copy/91b86689-905c-415d-890a-18dbe7f23b15.txt",
+      "bytes": 44333,
+      "sha256": "dbee5a596794ef20f29c38846ec7c5929b40f743b0792912591d99f91035deb2"
+    },
+    {
+      "path": "NTDB copy/91e23348-b6c7-4a61-9499-e5a64c9e82d4.txt",
+      "bytes": 142916,
+      "sha256": "1e3d63f7d5ef7c605d91a22902e35fde2b38492c7f95a51ec34bf5e73b155bf5"
+    },
+    {
+      "path": "NTDB copy/Fresh Perspective On The Idea - 2026-08-07.md",
+      "bytes": 40377,
+      "sha256": "4d61ae62be3786c12f59d953b7c4eea995879f36955f971a62f2eae827b874e4"
+    },
+    {
+      "path": "NTDB copy/NTDB - Analysis, Expansion and Test Plan - 2026-08-07.md",
+      "bytes": 34009,
+      "sha256": "345489d12faa1a9a37a5a91b3d26fdcdcabf6d95a10b8aa3edf59ee58377468c"
+    },
+    {
+      "path": "NTDB copy/NTDB - Exploring the Space - 2026-08-07.md",
+      "bytes": 25025,
+      "sha256": "7f3408983c05386dfbbcf100c658004f506606e6b9dc0c7d38e470c20060a4c3"
+    },
+    {
+      "path": "NTDB copy/NTDB - The Product Dream - 2026-08-07.md",
+      "bytes": 17594,
+      "sha256": "6c886f7c0afa12b6a4e798f5fec9d468ee969c34fbaf584b50a7fd9187d404de"
+    },
+    {
+      "path": "NTDB copy/Vault Feedback into Hermione - 2026-08-07.md",
+      "bytes": 14743,
+      "sha256": "64aea659f830e0c8bf2e828b574a9b5198e29de6c091bebfa6453a6977eb91c2"
+    },
+    {
+      "path": "NTDB copy/adgchat.txt",
+      "bytes": 87764,
+      "sha256": "b654b1b3ea5668830ef40ae9c395650555e106244b49e93cabcfd27278168928"
+    },
+    {
+      "path": "NTDB copy/bf6ea2e7-1956-45b3-810e-c1a66a8024e0.txt",
+      "bytes": 4652,
+      "sha256": "7aaf0dba4c4d07127574f6bb44dd6b76e5cd162497c86f5ee2f3e1f1e5e77f2c"
+    },
+    {
+      "path": "NTDB copy/hermione/EXPLAINED.md",
+      "bytes": 14867,
+      "sha256": "3a12e4deaf3483823a9981b55bc8bf652b1d2390e33e319240f692a03b6fadad"
+    },
+    {
+      "path": "NTDB copy/hermione/GENERATIONS.md",
+      "bytes": 8624,
+      "sha256": "94cc7aaf21f34e8abee4f480932099b16e8bf11ea097dcd6aeeaadc85b49f4b2"
+    },
+    {
+      "path": "NTDB copy/hermione/README.md",
+      "bytes": 9788,
+      "sha256": "9f82c3f0b9c0feba08a21b38baa8dd7640b3579c537f1ceac49f35ee28642676"
+    },
+    {
+      "path": "NTDB copy/hermione/hermione/__init__.py",
+      "bytes": 410,
+      "sha256": "7405db2435d7df1307899121d28cf587b01db793a15d1db8224d706293c543fc"
+    },
+    {
+      "path": "NTDB copy/hermione/hermione/ask.py",
+      "bytes": 14083,
+      "sha256": "a6634dd57a9c648fedac14ce4e281b5b71837d5af9607c57e2287665f81f170b"
+    },
+    {
+      "path": "NTDB copy/hermione/hermione/chunk.py",
+      "bytes": 2385,
+      "sha256": "2955434d40a38a397a58d481d4115647ad4d6f75de886724bda7815eb9611c5b"
+    },
+    {
+      "path": "NTDB copy/hermione/hermione/clerk.py",
+      "bytes": 7121,
+      "sha256": "7dd974a252953fab5a17286cf85dadda40bb330af3418b26257bbecbd5524292"
+    },
+    {
+      "path": "NTDB copy/hermione/hermione/cli.py",
+      "bytes": 9204,
+      "sha256": "83f1c5d28094da4c918f4126f357b84f480c69b8b0ba24438030b396f25a5fbd"
+    },
+    {
+      "path": "NTDB copy/hermione/hermione/config.py",
+      "bytes": 3652,
+      "sha256": "d680b9734139c0b373730a51626c3627b8d12d78ff22cdfaecd68af0bb7df196"
+    },
+    {
+      "path": "NTDB copy/hermione/hermione/corpus.py",
+      "bytes": 2912,
+      "sha256": "08f4661635bde9d9fd854494dda1bccb12ff4a30bee6acf039fba0d374176aa1"
+    },
+    {
+      "path": "NTDB copy/hermione/hermione/cortex/__init__.py",
+      "bytes": 125,
+      "sha256": "d1cb8be4efa9afb40a2d33e266e43ab8a67930d9bec85283d1c92d7598271d33"
+    },
+    {
+      "path": "NTDB copy/hermione/hermione/cortex/bloom.py",
+      "bytes": 3285,
+      "sha256": "917482b4d731b2ec2b74cce686b60a5bc25745e45ef3aa36977b5c7b0f2e0fd5"
+    },
+    {
+      "path": "NTDB copy/hermione/hermione/cortex/encoder.py",
+      "bytes": 2972,
+      "sha256": "b439c712d3e5ccc93f8424bc2e07d686be01cdf5ebfd4e9c19286699b06e2fde"
+    },
+    {
+      "path": "NTDB copy/hermione/hermione/cortex/index.py",
+      "bytes": 13613,
+      "sha256": "6049a0adc17312fd63019b8ed5fc24617dd90f67003df2b72a578322ea47beaa"
+    },
+    {
+      "path": "NTDB copy/hermione/hermione/extract.py",
+      "bytes": 4768,
+      "sha256": "5f61edff116fac0e46ba9015018652cfa1df70954a3bd631561b6140f3377c61"
+    },
+    {
+      "path": "NTDB copy/hermione/hermione/ledger.py",
+      "bytes": 10794,
+      "sha256": "cae8bd54cc195344671ef96134f52c75fa12677b57e0dbd7e2b82ea43cad9726"
+    },
+    {
+      "path": "NTDB copy/hermione/hermione/race.py",
+      "bytes": 8131,
+      "sha256": "8132f494ec28bfd74488bd9eb63a50c839198d9932102d56afe9cc6e901b0dd0"
+    },
+    {
+      "path": "NTDB copy/hermione/hermione/runtime.py",
+      "bytes": 15793,
+      "sha256": "8d657fec97bda34bae52d5644b29379a3d7c922e0dbc5a3513383e595667e553"
+    },
+    {
+      "path": "NTDB copy/hermione/pyproject.toml",
+      "bytes": 468,
+      "sha256": "55dc45dab1992fd2eae54e1f60191d81cc33f872061ce4e3168ff65088d26a4d"
+    },
+    {
+      "path": "NTDB copy/hermione/tests/test_core.py",
+      "bytes": 13035,
+      "sha256": "300050b25e2c45ed76002021e2ba313286af9ea66294cf48ce6ebd52e1dcceb4"
+    },
+    {
+      "path": "NTDB copy/hermione/tests/test_iter1.py",
+      "bytes": 12898,
+      "sha256": "6120b66224bcdc3d218bcffb2a64d0d1fbf2f7c8afe16b2722cdec0f55f2eea8"
+    },
+    {
+      "path": "NTDB copy/saddle collatz.txt",
+      "bytes": 21429,
+      "sha256": "286512bd4d1b827018e5a1caaeae48f595341e7b4cc6336f92a3566ce1ed7297"
+    },
+    {
+      "path": "NTDB copy/saddlechat1.txt",
+      "bytes": 45220,
+      "sha256": "074088b8b7b60be957735102875a3afa23c9d147f55d0adba6cb0dcd44660cf1"
+    },
+    {
+      "path": "NTDB copy/work 13aug.txt",
+      "bytes": 14311,
+      "sha256": "4c33559db3f451af57a60670de7ee9428ea0205a091c67ac94911f553dee3876"
+    },
+    {
+      "path": "NTDB copy/work11aug1.txt",
+      "bytes": 26570,
+      "sha256": "4b6f1c574110f41c83136e84d3139c710b73da9c3fd7c227c97f5eeb17d3fb20"
+    },
+    {
+      "path": "NTDB copy/work12aug1a.txt",
+      "bytes": 9158,
+      "sha256": "6890248d2913f29ab750c6a01b085fa3711c57473627d5565bacaead430c22b2"
+    },
+    {
+      "path": "eidola-ai-guide_ag.md",
+      "bytes": 9915,
+      "sha256": "11aaa51ef1ed0fb75983242fa40cde2456f8e0407b56c8b7e5c5a8525736b581"
+    },
+    {
+      "path": "eidola-alpha-0.1.zip",
+      "bytes": 829652,
+      "sha256": "572d0b6ed1cbd23261a93ce8817548a95dccbbc88ffe1d22e3690913f76b33e9"
+    },
+    {
+      "path": "eidola-bridge-server_ag.mjs",
+      "bytes": 5747,
+      "sha256": "82cb5e6bde87413a43d36239163599853c1fcfa0c9ffa7431bb1113f2f06d8d6"
+    },
+    {
+      "path": "eidola-council.html",
+      "bytes": 220456,
+      "sha256": "cce8b4d691d715ffc44dd0845241644a4bcd8ae8c2b659d1a717844a9a928b40"
+    },
+    {
+      "path": "eidola-home-v4_ag.html",
+      "bytes": 1200134,
+      "sha256": "5cd55a3a8bc4187ea8e99a237abe60eb79887306a0448d8dda924d257b545b7b"
+    },
+    {
+      "path": "eidola-unified_ag.zip",
+      "bytes": 2372017,
+      "sha256": "59875765c5c3fe16713b90afe04f9fcb5d5399512736b4468c8d3f4df7ccfa97"
+    },
+    {
+      "path": "graphmap 2 copy 2/README.md",
+      "bytes": 5384,
+      "sha256": "e790d52f957a7d7ce17929972f7b72bf122d28fd47551ee00f060acb1592b201"
+    },
+    {
+      "path": "graphmap 2 copy 2/core/package-lock.json",
+      "bytes": 61913,
+      "sha256": "e11704834e9054102a9c0f95422260c4ab77cf0b09389fd56bb26beae1616db4"
+    },
+    {
+      "path": "graphmap 2 copy 2/core/package.json",
+      "bytes": 415,
+      "sha256": "eb7e757c1395db8268764324ff4a1ed07ce06981548f27c6797f8cb8b4a79b80"
+    },
+    {
+      "path": "graphmap 2 copy 2/core/src/canon.ts",
+      "bytes": 4712,
+      "sha256": "9a8a69c9949288ac9628b2213a8f4ed4484ae758f4587498c8700ccd6e7b119a"
+    },
+    {
+      "path": "graphmap 2 copy 2/core/src/caps.ts",
+      "bytes": 1960,
+      "sha256": "9ad3e377eda5b929405c8c9510e6faca8ebbb43d08e2533afa7d276086ff218e"
+    },
+    {
+      "path": "graphmap 2 copy 2/core/src/engine.ts",
+      "bytes": 12419,
+      "sha256": "c74ea634a2b2cd9f781c172b30097dee43be56b8422d2fe3634fd2d5a6f25294"
+    },
+    {
+      "path": "graphmap 2 copy 2/core/src/flatten.ts",
+      "bytes": 9619,
+      "sha256": "0a4f80e4b853dfd5840dbd08de35756819d9fa47f5f3835df8b503ceba4c4864"
+    },
+    {
+      "path": "graphmap 2 copy 2/core/src/frames.ts",
+      "bytes": 5987,
+      "sha256": "32b1b2ff367fc067523905e321a0f90fb952ee23fdf01371cd80c4204741c4f5"
+    },
+    {
+      "path": "graphmap 2 copy 2/core/src/hosts.ts",
+      "bytes": 2861,
+      "sha256": "81076eed1bb9bd40411f93410b10505871e5a2e3a46ad1ddad47d2e77c5f5d9d"
+    },
+    {
+      "path": "graphmap 2 copy 2/core/src/index.ts",
+      "bytes": 374,
+      "sha256": "3829c69b33e380a32c6ed20c7fe5c23242358fef544402cba22c678efd618a90"
+    },
+    {
+      "path": "graphmap 2 copy 2/core/src/liminal.ts",
+      "bytes": 9574,
+      "sha256": "70c5a46d1107f6ca272023948a3ffe84c9ebbd1fd7da80162c663e1a8a8c5c9e"
+    },
+    {
+      "path": "graphmap 2 copy 2/core/src/model.ts",
+      "bytes": 4313,
+      "sha256": "b3fc90724a0bfd846f1945172625e37efc10ae6f470b65e404731b3ae151043f"
+    },
+    {
+      "path": "graphmap 2 copy 2/core/src/ports.ts",
+      "bytes": 2890,
+      "sha256": "758a14afb886b7acc8053c3124c79f6930508b5475a67292a0e3ff8ecf5eafda"
+    },
+    {
+      "path": "graphmap 2 copy 2/core/src/prims.ts",
+      "bytes": 8821,
+      "sha256": "f9f3151c58f0cdafbcc12e4ee851c0f5bea2478c5001dd222d2d188f8eae7fc5"
+    },
+    {
+      "path": "graphmap 2 copy 2/core/src/sha256.ts",
+      "bytes": 3251,
+      "sha256": "ef3455bb9f0b93343057446a3a7cbda310d5de202e965c838bafd1468de01da4"
+    },
+    {
+      "path": "graphmap 2 copy 2/core/src/store.ts",
+      "bytes": 5278,
+      "sha256": "8954e438c47fba523171c96b9b9318553a730cd6f1cccda36c683732c8d1e973"
+    },
+    {
+      "path": "graphmap 2 copy 2/core/src/vspec.ts",
+      "bytes": 2057,
+      "sha256": "bffa618357ea1f2d50a6ffab7a2a2d91e406e20e41544e8c030597601c47bbe2"
+    },
+    {
+      "path": "graphmap 2 copy 2/core/src/workspace.ts",
+      "bytes": 5884,
+      "sha256": "29915428670a30f5ddceee759e193c1fe0ea6ed8289e77bf6067774d70e626cf"
+    },
+    {
+      "path": "graphmap 2 copy 2/core/test/authored.test.ts",
+      "bytes": 3311,
+      "sha256": "04a4bf0f668d96e5547e9c93f593903c9331f87d9c666599035e4e8df94050b5"
+    },
+    {
+      "path": "graphmap 2 copy 2/core/test/drafts.test.ts",
+      "bytes": 4659,
+      "sha256": "cf41d5db12161997c2ed0ad78f5bbad106721cbabef5366e385a9272393d8e44"
+    },
+    {
+      "path": "graphmap 2 copy 2/core/test/helpers.ts",
+      "bytes": 1036,
+      "sha256": "0b865ec535e4fec5f1c0a6f77fe82f2f7c42f2c35830df9f5c5d2252d6a4c3eb"
+    },
+    {
+      "path": "graphmap 2 copy 2/core/test/laws.test.ts",
+      "bytes": 17893,
+      "sha256": "fcbe0dd9c82d6bd6334f5b347f27c50c7cbcd2696fb119ed7a306ed393c5b14e"
+    },
+    {
+      "path": "graphmap 2 copy 2/core/test/liminal.test.ts",
+      "bytes": 7776,
+      "sha256": "b690d6a788912a487cb86817b4ff1cb8b3c39a436789ca4229a41449754ec12c"
+    },
+    {
+      "path": "graphmap 2 copy 2/core/tools/gen-vectors.ts",
+      "bytes": 8355,
+      "sha256": "fddc30b8cef25de6b503f1ddd916fc1f3f5f9179fa80966e90cde4e4169e7ce7"
+    },
+    {
+      "path": "graphmap 2 copy 2/core/tools/run.ts",
+      "bytes": 2143,
+      "sha256": "e292eccdfc5e54dcfb3b1557dc22aa3601fd38f1633f5a957c5218726a9b0815"
+    },
+    {
+      "path": "graphmap 2 copy 2/core/tsconfig.json",
+      "bytes": 288,
+      "sha256": "53cd224fa4961c749d3406d55288e0d0bbd284822be00ff1386549c5b2727004"
+    },
+    {
+      "path": "graphmap 2 copy 2/head/index.html",
+      "bytes": 11721,
+      "sha256": "0f91b4c9f47078cc32ed38ec3ef34fbf7de0e62be796062e4999eb18fe0de90c"
+    },
+    {
+      "path": "graphmap 2 copy 2/head/smoke.mjs",
+      "bytes": 8374,
+      "sha256": "879b4fe12dbb675a07cd531e75db8e1682571547d8f6c2b253f8e3ef45c32f8c"
+    },
+    {
+      "path": "graphmap 2 copy 2/oracle/conform.py",
+      "bytes": 3387,
+      "sha256": "a843f2346c19a98593935cb15343178deaef36f5652add216d2c46d5ee7ffd8d"
+    },
+    {
+      "path": "graphmap 2 copy 2/oracle/grade.py",
+      "bytes": 9840,
+      "sha256": "c3cde086d7ea0ce0f67e7889d52351c5e80f68c1ef3e26b19ee23924dec6efe5"
+    },
+    {
+      "path": "graphmap 2 copy 2/oracle/graphmap_oracle/__init__.py",
+      "bytes": 693,
+      "sha256": "9e17d2f8632d39d7f54963d0f025f372947689f226172e0da3dca85c480729c9"
+    },
+    {
+      "path": "graphmap 2 copy 2/oracle/graphmap_oracle/canon.py",
+      "bytes": 3391,
+      "sha256": "017901a01459839826e3c426533a41b2c7a58b280035d913c16b151edf2e76d4"
+    },
+    {
+      "path": "graphmap 2 copy 2/oracle/graphmap_oracle/engine.py",
+      "bytes": 7614,
+      "sha256": "3ade72cf3a20e176d46805d87ad47e8aeed2712f8c304ec44a62b934eb1f8229"
+    },
+    {
+      "path": "graphmap 2 copy 2/oracle/graphmap_oracle/flatten.py",
+      "bytes": 8577,
+      "sha256": "8998a1b634c738febd613a67dd617e79f95888363cf05ae6e0e8a2f7207e9143"
+    },
+    {
+      "path": "graphmap 2 copy 2/oracle/graphmap_oracle/frames.py",
+      "bytes": 3867,
+      "sha256": "f33a6ea4f9297b6f75a3e33843d3c38df6b530ab51b0e0bdb1100fcb2aa4b946"
+    },
+    {
+      "path": "graphmap 2 copy 2/oracle/graphmap_oracle/model.py",
+      "bytes": 2339,
+      "sha256": "3e988f3db91e062d348f167d2fddd9bc4364f9f59af5282d0dd0573b727615a1"
+    },
+    {
+      "path": "graphmap 2 copy 2/oracle/graphmap_oracle/prims.py",
+      "bytes": 8371,
+      "sha256": "3c8c4f17023f2d43efaf52bc3c083e1ed66491ed9b36f5565712fa57d14c48a2"
+    },
+    {
+      "path": "graphmap 2 copy 2/oracle/graphmap_oracle/workspace.py",
+      "bytes": 3193,
+      "sha256": "98c073476b738ebc45eafe2cf8d940b1ea314feab5652a872cf9eb206b1c050b"
+    },
+    {
+      "path": "graphmap 2 copy 2/oracle/run.py",
+      "bytes": 1315,
+      "sha256": "d5e339ba2040ffaf3fa7ee8e3c140f7e1529e41923986d337a68ea5797153a3c"
+    },
+    {
+      "path": "graphmap 2 copy 2/oracle/test_oracle.py",
+      "bytes": 4090,
+      "sha256": "9bc41f20e6356103cc5f89145f7ecc1392d9d61cb72e6dbc02c2dc6b998269b6"
+    },
+    {
+      "path": "graphmap 2 copy 2/spec/CANON.md",
+      "bytes": 6139,
+      "sha256": "1ee49762bf6e6e7d6ac7f33bbc34e5460bb9cd519bcf839c435608c95e6119f9"
+    },
+    {
+      "path": "graphmap 2 copy 2/spec/CORE-FORMAT.md",
+      "bytes": 15607,
+      "sha256": "152bb51a044768173c616fb524fc5aff3e3c9f4e8cf5ea315a1d26b28912f28c"
+    },
+    {
+      "path": "graphmap 2 copy 2/spec/vectors/canon.json",
+      "bytes": 6791,
+      "sha256": "46c5ef469d31efaa3ce27e3947695c3b4eba3043aafd943dfb33befa53f086e2"
+    },
+    {
+      "path": "graphmap 2 copy 2/spec/vectors/scenarios.json",
+      "bytes": 11227,
+      "sha256": "5bd76927132540bf29b44cf92b3c023061b7c934475a16279c8daa59dd4a1453"
+    },
+    {
+      "path": "graphmap 2 copy 2/spec/vectors/ticks.json",
+      "bytes": 13312,
+      "sha256": "c018553bf340009b1f17148ede3391eead7ca4e723cf8d2681562d7a2cabd324"
+    },
+    {
+      "path": "graphmap 2 copy 2/spec/vectors/units.json",
+      "bytes": 2625,
+      "sha256": "d747d13adef848de773a4e681b30e3ab061faf5a37469c499f969d76f9f7c5da"
+    },
+    {
+      "path": "inside-eidola-base.html",
+      "bytes": 31939,
+      "sha256": "e0cb2dfb5b77cb618bc18e6dd9127d7d3c88a88eaf57fa29d3df0ca982a2f7e5"
+    },
+    {
+      "path": "panes and pipes copy/63f9dc39-8055-48e2-b872-955786b7a645 (1).png",
+      "bytes": 1884108,
+      "sha256": "56065623faa5efa302927ac6a0709074f458b6b310e743011db5793114f5efb5"
+    },
+    {
+      "path": "panes and pipes copy/68cb47e6-c257-4b0e-9b25-96d3e328fb21.md",
+      "bytes": 21203,
+      "sha256": "6bab19a25b9d46242fabb5691c7c2a2d0f1d9ac2da3149dbd607e615ac3bd90b"
+    },
+    {
+      "path": "panes and pipes copy/9fda307b-c8ba-423d-94f1-911e7d6d2605.png",
+      "bytes": 2073860,
+      "sha256": "ad8d50a9130726afec78315c9659336714e8efdb7806728352395b1ab74dd64f"
+    },
+    {
+      "path": "panes and pipes copy/Screenshot 2026-08-04 at 23.45.35 (2).png",
+      "bytes": 6866819,
+      "sha256": "99778772c53fe7ca3bfe37eb4d3dae1f7d06da8c6a7a8648acc91efe8d5ac47e"
+    },
+    {
+      "path": "panes and pipes copy/Screenshot 2026-08-04 at 23.45.35.png",
+      "bytes": 7430843,
+      "sha256": "7e6263fb02ce80c333d7d1a44c5f0f55ce2a2e33b191deeccccd03d40b52a657"
+    },
+    {
+      "path": "panes and pipes copy/WHERE_WE_ARE.md",
+      "bytes": 16616,
+      "sha256": "1686482304bf3f503743eaa663b151dca0ef7d8ae02665a08716faa5b19b5e80"
+    },
+    {
+      "path": "panes and pipes copy/c8f9fd13-ca72-4715-8839-fe41237ce251.png",
+      "bytes": 2103951,
+      "sha256": "3c6b965f2bb8b6797fb1806c6b11781f6348607bfb5b2c924ecc8f9a8014073b"
+    },
+    {
+      "path": "panes and pipes copy/eidola.zip",
+      "bytes": 68002,
+      "sha256": "09c5031f85d6c5d4475271cdac60e74575f220352cc44cb939d95fc55212e3bf"
+    },
+    {
+      "path": "provenance-map.html",
+      "bytes": 126531,
+      "sha256": "29d0dc1074969a50354f30fa9d151eeaace08ca0587b824f03e9b8d68d662a10"
+    },
+    {
+      "path": "tools/provenance_kit/cve1_hash.mjs",
+      "bytes": 3681,
+      "sha256": "1868018bd4a9e920cd17a73797c3e6fa96a64d705826e23cfa32b2e0b993d424"
+    },
+    {
+      "path": "tools/provenance_kit/stamp_repo.mjs",
+      "bytes": 21706,
+      "sha256": "712bfb5f1e1e68af628c00cc0e58354d191c0ed9e5401c956625e9cec72c158b"
+    }
+  ]
+}

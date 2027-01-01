@@ -1,0 +1,20 @@
+{
+  "title": "eidola_workstation",
+  "upload_type": "software",
+  "description": "eidola_workstation — open-source research and software by Alexdere. Dual-licensed: free under GNU AGPL-3.0-or-later (LICENSE); separate commercial license available per COMMERCIAL_LICENSE.md.",
+  "creators": [
+    {
+      "name": "Alexdere"
+    }
+  ],
+  "license": "AGPL-3.0-or-later",
+  "access_right": "open",
+  "related_identifiers": [
+    {
+      "scheme": "url",
+      "identifier": "https://github.com/Alexdere/eidola_workstation",
+      "relation": "isSupplementTo",
+      "resource_type": "software"
+    }
+  ]
+}

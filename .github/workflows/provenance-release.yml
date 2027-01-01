@@ -1,0 +1,69 @@
+name: Provenance & Release Timestamp
+
+on:
+  push:
+    tags:
+      - "v*"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  provenance-release:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Setup Node.js 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Verify CVE/1 PROVENANCE_MANIFEST.json
+        run: node tools/provenance_kit/stamp_repo.mjs --verify
+
+      - name: Generate SHA256SUMS.txt
+        run: |
+          sha256sum PROVENANCE_MANIFEST.json LICENSE COMMERCIAL_LICENSE.md NOTICE CITATION.cff .zenodo.json > SHA256SUMS.txt
+          cat SHA256SUMS.txt
+
+      - name: Request RFC-3161 FreeTSA timestamp receipt
+        continue-on-error: true
+        run: |
+          openssl ts -query -data PROVENANCE_MANIFEST.json -no_nonce -sha256 -cert -out PROVENANCE_MANIFEST.json.tsq
+          curl -fsSL -H "Content-Type: application/timestamp-query" \
+            --data-binary @PROVENANCE_MANIFEST.json.tsq \
+            https://freetsa.org/tsr -o PROVENANCE_MANIFEST.json.tsr
+          ls -lh PROVENANCE_MANIFEST.json.tsq PROVENANCE_MANIFEST.json.tsr
+
+      - name: Stamp OpenTimestamps Bitcoin-anchored receipt
+        continue-on-error: true
+        run: |
+          python3 -m pip install --quiet opentimestamps-client
+          ots stamp PROVENANCE_MANIFEST.json
+          ls -lh PROVENANCE_MANIFEST.json.ots
+
+      - name: Publish or attach provenance artifacts to GitHub Release
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          TAG="${GITHUB_REF_NAME}"
+          if [[ "${GITHUB_REF_TYPE}" != "tag" ]]; then
+            echo "workflow_dispatch run (not a tag): skipping GitHub Release upload."
+            exit 0
+          fi
+          ASSETS=(PROVENANCE_MANIFEST.json SHA256SUMS.txt)
+          for f in PROVENANCE_MANIFEST.json.tsq PROVENANCE_MANIFEST.json.tsr PROVENANCE_MANIFEST.json.ots; do
+            [[ -f "$f" ]] && ASSETS+=("$f")
+          done
+          if gh release view "$TAG" >/dev/null 2>&1; then
+            gh release upload "$TAG" "${ASSETS[@]}" --clobber
+          else
+            gh release create "$TAG" "${ASSETS[@]}" \
+              --title "$TAG" \
+              --generate-notes
+          fi

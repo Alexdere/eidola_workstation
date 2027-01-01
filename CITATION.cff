@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+title: "eidola_workstation"
+message: "If you use, benchmark, or build upon this repository, please cite it using the metadata below."
+type: software
+# Entity-style author validates cleanly on GitHub CFF 1.2.0.
+authors:
+  - name: "Alexdere"
+    alias: "Alexdere"
+    website: "https://github.com/Alexdere"
+repository-code: "https://github.com/Alexdere/eidola_workstation"
+url: "https://github.com/Alexdere/eidola_workstation"
+license: "AGPL-3.0-or-later"
+version: "0.1.0"
+date-released: "2027-01-01"
+# After enabling Zenodo and publishing a GitHub Release, uncomment and fill:
+# doi: "10.5281/zenodo.XXXXXXX"
+abstract: "eidola_workstation — open-source research and software by Alexdere."
